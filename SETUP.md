@@ -1,0 +1,3 @@
+# 部署说明
+建议将仓库改为私有。Settings → Secrets and variables → Actions → New repository secret，添加 DEEPSEEK_API_KEY、SMTP_USER、SMTP_PASSWORD、MAIL_TO。Gmail 使用应用专用密码，不是登录密码。其他邮箱可在 Variables 中设置 SMTP_HOST、SMTP_PORT（SSL），以及 DEEPSEEK_MODEL（默认 deepseek-chat，若不可用请改为账户支持的模型）。
+Actions → Monitor → Run workflow，勾选 test_email 可测试邮件。每6小时自动运行，时间可能延迟。首次运行建立基线并报告疑似优惠，后续比较文本变化。无邮件配置时仅预览，不将候选标记为已发送。抓取失败保留旧数据。当前仅静态公开网页，未覆盖登录后专属优惠、社区、动态页面或地区差异。候选需人工核实。
