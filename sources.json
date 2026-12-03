@@ -1,0 +1,54 @@
+[
+  {
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/pricing"
+  },
+  {
+    "name": "OpenAI API",
+    "url": "https://openai.com/api/pricing/"
+  },
+  {
+    "name": "Claude",
+    "url": "https://claude.com/pricing"
+  },
+  {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news"
+  },
+  {
+    "name": "Google AI",
+    "url": "https://one.google.com/about/google-ai-plans/"
+  },
+  {
+    "name": "Gemini API",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  {
+    "name": "xAI",
+    "url": "https://x.ai/news"
+  },
+  {
+    "name": "DeepSeek",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  {
+    "name": "OpenRouter",
+    "url": "https://openrouter.ai/models"
+  },
+  {
+    "name": "Kimi",
+    "url": "https://platform.moonshot.cn/docs/pricing/chat"
+  },
+  {
+    "name": "MiniMax",
+    "url": "https://platform.minimax.io/"
+  },
+  {
+    "name": "GLM",
+    "url": "https://open.bigmodel.cn/"
+  },
+  {
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai/pro"
+  }
+]
