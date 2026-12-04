@@ -169,6 +169,8 @@ class State:
 
 
 def page_changes(source, previous, current):
+    if previous is None and source.get("baseline_only"):
+        return []
     new = {normalize(line): line for line in current}
     old = {normalize(line): line for line in (previous or [])}
     added = {key: new[key] for key in new.keys() - old.keys()}

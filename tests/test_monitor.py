@@ -153,6 +153,11 @@ class StateTest(unittest.TestCase):
         self.assertEqual([entry.title for entry in entries], ["Free API credits"])
         self.assertEqual(page_changes(PAGE, ["Ｐｒｏ $20/month"], ["Pro  $20/month"]), [])
 
+    def test_new_pricing_document_only_seeds_its_initial_baseline(self):
+        source = dict(PAGE, baseline_only=True)
+        self.assertEqual(page_changes(source, None, ["Free API credits"]), [])
+        self.assertEqual(len(page_changes(source, ["Pro $20/month"], ["Pro $10/month"])), 1)
+
 
 class ReportingTest(unittest.TestCase):
     def setUp(self):
