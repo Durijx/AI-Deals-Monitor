@@ -1,141 +1,998 @@
 {
-  "https://chatgpt.com/pricing": [
-    "Does OpenAI offer a discount for nonprofits?",
-    "Dots include extended usage for a limited time.",
-    "Yes. Through OpenAI for Nonprofits, nonprofits can now access up to a 75% discount on ChatGPT Business or ChatGPT Enterprise. Contact our sales team⁠ to get started."
+  "delivered": {
+    "05c469ac0f34ba4f6b6cf43f688963eeb48797dffcc48b8abe22985468334c96": "2026-12-04",
+    "2d4ca30eff2cb4ce7cd350d514c33f8c2bbacc5075bd2b645e4730af841444c5": "2026-12-04",
+    "5b01ef99cef37eb6fd49cb7803f382e6c27d955188803cd7be89d95da1c6d600": "2026-12-04",
+    "604038e588090ad37a696f624c8cc17090e7fb2b596b6a4a0412cafa00dbb382": "2026-12-04",
+    "613ffa1e59cee63a008b9f7f7e8896c51f01dc6a929074a4cd052b3867c424bf": "2026-12-04",
+    "73362793060e8517ac1b6691bcbed37b9604fb58e54fee05e94500e729249aa3": "2026-12-04",
+    "85b41b8b1cbb3911ee542e441a8d00a405e80c1ed6451f34af0439db97f275da": "2026-12-04",
+    "a78cbc4eeffcc146d26cd2264240087cb3fc9c1a49a55347f38df8555bbccb92": "2026-12-04",
+    "c2e7c99fe36d273c209808c72b680c43e46584249c3b6c9bc827287a36bf8fc0": "2026-12-04",
+    "e32a9b417653d18bdb2842410fa4b30804dffeea4c28810d312011b55e003e48": "2026-12-04",
+    "e577b8faaaac79757ee92595ac3d04e8dd6628d9cd6dd50b253b864fb377e5cb": "2026-12-04",
+    "ea90bb75fb257d2551f52fafc0256985a21dce1cbbfc5d21102ce08a6f45fc84": "2026-12-04"
+  },
+  "pending": [
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Amazon Ergo Amazon Ergo 1.26T tokens Finance (#39) Programming (#21) Science (#50) Technology (#36) Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it. by amazon Dec 1, 2026 1.05M context $0.85/M input tokens $2.65/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "5e8534dda2c1349398be664f3723e3a3c28c3b56c5da4658f022ff40a6d23dcf"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Black Forest Labs: FLUX 3.1 Image FLUX 3.1 Image 59.9M tokens FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included. by black-forest-labs Dec 3, 2026 from $0.0075/ima",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "81630cce778071076a59e85f62dfe2c8550bfd8f26abe3b92b7736f91b110cc5"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "ByteDance Seed: Seed Audio 1.5 Seed Audio 1.5 490K tokens Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads. by bytedance-seed Dec 2, 2026 from $0.15/minute",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "26162293b1b7ca292d111157bceb4fe472cd5f5dea8945be31a344501b699359"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Fish Audio: S3 Pro (free) S3 Pro (free) Free variant 20.3M tokens S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro. by fish-audio Nov 30, 2026 $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "0e1244b13317237043e7689436079e602aa364965df2dcedf9d4c3aab3203974"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Fish Audio: Transcribe 2 Pro (free) Transcribe 2 Pro (free) Free variant 82.3M characters Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro. by fish-audio Dec 1, 2026 $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "810f077d5bc3249a1258f3cff6785df84edf7915a9f0ef490626ce4541b78f7c"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "LiquidAI: d1.3-ultra d1.3-ultra 32.6B tokens Trivia (#38) d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making. by liquid Nov 30, 2026 $0.042/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "301abe762a0a7b014a632b2ab54cfba0d03baf09600c97f3e06d5e53707c75ed"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "MiniMax: MiniMax M4 MiniMax M4 289B tokens MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled. by minimax Dec 3, 2026 1M context $0.80/M input tokens $3.10/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "31d81c3a73db2297ce72466f0b448d94ce341ca46af5a0bd760e4e427857c1ea"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Qwen: Qwen-Audio-3.1-TTS Flash Qwen-Audio-3.1-TTS Flash 9.93M tokens Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants. by qwen Dec 2, 2026 $0.23/M input tokens $1.87/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "cfcf8d44193ad3b6029d60cd36baf2f115817a07d3c1968219aae5e1c9e85970"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Qwen: Qwen-Audio-3.1-TTS Plus Qwen-Audio-3.1-TTS Plus 1.07M tokens Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications. by qwen Dec 2, 2026 $30/M characters",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "437cfb0ad4ac7bfa881c1cd02328bfdd235d853af095f96dd346db29b035b8b3"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Qwen: Qwen4 35B A3B Qwen4 35B A3B 3.7B tokens Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off. by qwen Dec 4, 2026 1.05M context $0.04/M input tokens $0.30/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "b4fe9e7e38753d7930ef7a984b0baee76fad33794053167e81851bcd2d2862d6"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Recraft: Recraft V2 Recraft V2 1.77M tokens Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following image_config parameters: style (applies an artistic style), rgb_colors (sets a color palette), and background_rgb_color (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported. by recraft Dec 3, 2026 $0.022/image",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "2560fa3aeda52f3f707cd89451ec63360d77f55c9d2b39be037ef464d9084fde"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 59.6B tokens Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "2beededb8cd7b2db00150bb789302a1390ed7150a5304f259c1dd3c953f68aa9"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "ScaleDown: Toolcall (free) Toolcall (free) Free variant 284B tokens Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported. by scaledown Dec 1, 2026 1M context $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "459836937ec69fbd202f6f35a91926fb5c53d6b8b75c27a19b7c21a542a8dbea"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "added",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Z.ai: GLM 5.4 GLM 5.4 488B tokens Programming (#32) Science (#49) Technology (#28) GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. by z-ai Dec 2, 2026 1.05M context $1.20/M input tokens $4/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "1baa1dff8798528860b0733a3a34c81479b465c2a77e90acc7e2364c72ccc624"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Amazon Ergo Amazon Ergo 1.25T tokens Finance (#39) Programming (#21) Science (#50) Technology (#36) Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it. by amazon Dec 1, 2026 1.05M context $0.85/M input tokens $2.65/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "672b22df6a81cc0b1cb8e730f5e44fad092a280517dbab9398e25f85728198e2"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Black Forest Labs: FLUX 3.1 Image FLUX 3.1 Image 56M tokens FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included. by black-forest-labs Dec 3, 2026 from $0.0075/image",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "226b3b9a985e262e1732fdd721b218e22b69828f49a73a914800c6af9c3a0544"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "ByteDance Seed: Seed Audio 1.5 Seed Audio 1.5 478K tokens Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads. by bytedance-seed Dec 2, 2026 from $0.15/minute",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "6c384c83c10bce56e6542d06922d8651b8cf64319f319598b07a74a0fc21b042"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Fish Audio: S3 Pro (free) S3 Pro (free) Free variant 20.2M tokens S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro. by fish-audio Nov 30, 2026 $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "1a2136200e3acfe5292b73c58a0d03e55473cf4bebc84de0e41a50de7eda2353"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Fish Audio: Transcribe 2 Pro (free) Transcribe 2 Pro (free) Free variant 82.1M characters Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro. by fish-audio Dec 1, 2026 $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "9d549e256414d17c05d3deb14e7c424183672f5d3b5c480c48e37a9d371e886a"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "LiquidAI: d1.3-ultra d1.3-ultra 32.4B tokens Trivia (#38) d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making. by liquid Nov 30, 2026 $0.042/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "2d56d0eb4a0d681b3002a1ac9a709df7fb1e3fcc72d6162db99009f0038a6cc1"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "MiniMax: MiniMax M4 MiniMax M4 285B tokens MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled. by minimax Dec 3, 2026 1M context $0.80/M input tokens $3.10/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "99c996cf321cde0f56f129c7605edc66473a55db065751b442840903f4973208"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Qwen: Qwen-Audio-3.1-TTS Flash Qwen-Audio-3.1-TTS Flash 9.92M tokens Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants. by qwen Dec 2, 2026 $0.23/M input tokens $1.87/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "47575b4ea9a6422cc126678139ad0a335674d0f8a52830997a47f847336d9c8b"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Qwen: Qwen-Audio-3.1-TTS Plus Qwen-Audio-3.1-TTS Plus 1.05M tokens Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications. by qwen Dec 2, 2026 $30/M characters",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "5cb2a3aad681edaf53651c7f5a01a4f648fca7220fbbf1019d1f7777d76a1fd1"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Qwen: Qwen4 35B A3B Qwen4 35B A3B 1.88B tokens Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off. by qwen Dec 4, 2026 1.05M context $0.04/M input tokens $0.30/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "f2e3e9cdc2a0164cd16b5eb2c992c956b8379acf153157ec2f61b5d68e39d44f"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Recraft: Recraft V2 Recraft V2 1.71M tokens Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following image_config parameters: style (applies an artistic style), rgb_colors (sets a color palette), and background_rgb_color (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported. by recraft Dec 3, 2026 $0.022/image",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "164c0ecedad5f384b99cffb9eaf3dcc9f73dfa98ea9d4f3ec86e93e77c363c56"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 58.3B tokens Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "53af99798c2ea1f9e3186588546d566d16f2b3af673455a0b8528b8e8d8e0583"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "ScaleDown: Toolcall (free) Toolcall (free) Free variant 281B tokens Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported. by scaledown Dec 1, 2026 1M context $0/M input tokens $0/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "2eef6e9010cb16d533c34c2e063cd9d0cc8d4b7adabf448f1eca454b89fdc267"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "removed",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "Z.ai: GLM 5.4 GLM 5.4 486B tokens Programming (#32) Science (#49) Technology (#28) GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. by z-ai Dec 2, 2026 1.05M context $1.20/M input tokens $4/M output tokens",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "654c7a95c2d915ac0e32ffc93a84ce72d74a64368c5dc436a6320499c5c3756b"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "",
+          "source": "Mistral",
+          "source_type": "official",
+          "title": "Are there discounts for students?",
+          "url": "https://mistral.ai/pricing/"
+        }
+      ],
+      "keys": [
+        "1cae3794d05c825adc56e199cb19e5fbaf7116c08c0ac51e965af0844198fa84"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": true,
+          "detail": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "discussion_url": "",
+          "previous": "",
+          "source": "OpenAI News",
+          "source_type": "official",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "keys": [
+        "87b13a5723e8f05d9f904e2d778f33a4bc7601baa9fd35758dbd0c4d1a18d8b8",
+        "88321ea12eb70232e58d3fc5a8f74e815720f943c47435fa4efbd29e2f807d8b"
+      ]
+    }
   ],
-  "https://claude.com/pricing": [
-    "$0",
-    "$0.01 / MTok",
-    "$0.05 / MTok",
-    "$0.05 per hour per container",
-    "$0.08 per session-hour for active runtime",
-    "$0.10 / MTok",
-    "$0.125 / MTok",
-    "$0.20 / MTok",
-    "$0.25 / MTok",
-    "$0.30 / MTok",
-    "$0.50 / MTok",
-    "$0.625 / MTok",
-    "$1 / MTok",
-    "$1.25 / MTok",
-    "$10 / 1K searches",
-    "$10 / MTok",
-    "$100",
-    "$100 a month in API credits to build on the Claude Platform † New",
-    "$12.50 / MTok",
-    "$15 / MTok",
-    "$17",
-    "$2 / MTok",
-    "$2.50 / MTok",
-    "$20",
-    "$20 / MTok",
-    "$200",
-    "$200 a month in API credits, up from $100 on Max † New",
-    "$25 / MTok",
-    "$3 / MTok",
-    "$3.75 / MTok",
-    "$4 / MTok",
-    "$40 / MTok",
-    "$5 / MTok",
-    "$50 / MTok",
-    "$6.25 / MTok",
-    "$8 / MTok",
-    "Comprehensive access for all university members at discounted rates",
-    "Max and Ultra are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.",
-    "New Monthly API credits † No No $100/month $200/month",
-    "New Monthly API credits † Up to $500/month No No",
-    "Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
-    "Student and faculty access Comprehensive access for all university members at discounted rates",
-    "The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.",
-    "Up to $500 per month in pooled API credits †",
-    "Yes, Claude Enterprise and Claude API pricing can be customized for your organization with volume and committed-spend discounts through our sales team. We don't publish discount rates, so figures you see elsewhere may not reflect our pricing. Contact sales to learn more."
-  ],
-  "https://www.anthropic.com/news": [
-    "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. Announcements Nov 20, 2026 Nov 20, 2026 Announcements Anthropic announces closing of initial public offering, including full exercise of underwri",
-    "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-    "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway. Announcements Oct 2, 2026 Oct 2, 2026 Announcements Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordis",
-    "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-    "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.",
-    "Building on our commitment to American scientific discovery Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI. Partnerships Oct 8, 2026 Oct 8, 2026 Partnerships Building on our commitment to American scientific discovery Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-    "Expanding our partnership with GSA to bring Claude to all levels of government We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. Partnerships Oct 27, 2026 Oct 27, 2026 Partnerships Expanding our partnership with GSA to bring Claude to all levels of government We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
-    "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-    "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API."
-  ],
-  "https://one.google.com/about/google-ai-plans/": [
-    "$10 in monthly Google Cloud credits from Google Developer Program.",
-    "$40 in monthly Google Cloud credits from Google Developer Program.",
-    "14. Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
-    "And more Enjoy YouTube and YouTube Music ad-free with the YouTube Premium Family plan 12 (availability varies by country ). Unlock Google Health Premium ( /mo value) included for access to health coaching that’s built with Gemini and made for you (eligible device required). 9 Get the Google Home Premium Advanced plan at no cost ($20/mo value), with 24/7 event history, Gemini features, and event descriptions. 10 Cloud storage starting at 20 TB across Gmail, Drive, and Photos. Family sharing with up to five others. Plus other AI benefits across Google products.",
-    "And more Enjoy YouTube with fewer ads, offline, and in the background with the YouTube Premium Lite individual plan 8 (availability varies by country ). Unlock Google Health Premium ( /mo value) included for access to health coaching that’s built with Gemini and made for you (eligible device required). 9 Get the Google Home Premium Standard plan at no cost ($10/mo value), with 30 days of event history and Gemini features. 10 5 TB of cloud storage across Gmail, Drive, and Photos. Family sharing with up to five others. Plus other AI benefits across Google products.",
-    "Cloud storage $10/mo Included in Pro: 5 TB cloud storage",
-    "Cloud storage $10/mo Included in Ultra: 20 TB cloud storage",
-    "Code faster Expanded access to Gemini 4 Neon in Google Antigravity and Google AI Studio. 6 Get expanded access to powerful accelerators and longer runtimes in Google Colab 7 with 200 compute units per month. Supercharge Android development with expanded limits to our best Gemini models for agentic AI-assistance in Android Studio. $10 in monthly Google Cloud credits from Google Developer Program.",
-    "Code faster Higher access to Gemini 4 Neon in Google Antigravity and Google AI Studio. 6 Get higher access to powerful accelerators and longer runtimes in Google Colab 7 with 2,000 compute units per month. Supercharge Android development with higher limits to our best Gemini models for agentic AI‑assistance in Android Studio. $40 in monthly Google Cloud credits from Google Developer Program.",
-    "Current separate services $157/mo",
-    "Current separate services $59/mo",
-    "Fitness and wellness $10/mo Included in Pro: Google Health Premium 9",
-    "Fitness and wellness $10/mo Included in Ultra: Google Health Premium",
-    "Get ahead this school year with Google AI Pro free for 1 year. Or, upgrade to get AI Pro and YouTube Premium with ad-free videos and music for just $8.99/mo ($35.98/mo when purchased separately). 14",
-    "Get the Google Home Premium Advanced plan at no cost ($20/mo value), with 24/7 event history, Gemini features, and event descriptions. 10",
-    "Get the Google Home Premium Standard plan at no cost ($10/mo value), with 30 days of event history and Gemini features. 10",
-    "Google AI Pro bundle $19.99/mo",
-    "Google AI Ultra bundle $99.99/mo",
-    "Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits",
-    "Home automation and security $10/mo Included in Pro: Google Home Premium Standard 10",
-    "Home automation and security $10/mo Included in Ultra: Google Home Premium Advanced",
-    "None ($0)",
-    "Premium AI chatbots $100/mo Included in Ultra: 5x more Gemini access than Pro",
-    "Premium AI chatbots $20/mo Included in Pro: Four times more Gemini access* * In comparison to non-AI subscribers.",
-    "Premium Family ($26.99)",
-    "Premium Lite ($8.99)",
-    "Premium Student ($8.99)",
-    "Premium individual ($15.99)",
-    "Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
-    "YouTube Premium Family ($26.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $26.99/mo Included in Ultra: YouTube Premium Family",
-    "YouTube Premium Lite ($8.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $8.99/mo Included in Pro: YouTube Premium Lite individual 8 Individual plan selected: Because the YouTube Premium individual plan isn't included in Google AI Pro plans, this spend isn't included in your savings total. Family plan selected: Because the YouTube family plan isn't included in Google AI Pro plans, this spend isn't included in your savings total."
-  ],
-  "https://x.ai/news": [
-    "Company Dec 23, 2024 xAI raises $6B Series C",
-    "Company Jan 6, 2026 xAI Raises $20B Series E"
-  ],
-  "https://api-docs.deepseek.com/quick_start/pricing": [
-    "1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 $0.66",
-    "1M OUTPUT TOKENS OFF-PEAK $0.6 $1.98",
-    "API Unit List price Limited-time price (50% off)",
-    "Fetch API Per 1,000 successful requests $0.75",
-    "File parsing , OCR API Per 1,000 pages $0.225",
-    "PEAK $0.006 $0.044",
-    "PEAK $0.3 $1.32",
-    "PEAK $1.2 $3.96",
-    "PRICING (2) 1M INPUT TOKENS (CACHE HIT) OFF-PEAK $0.003 $0.022",
-    "Search API (text) Per 1,000 successful requests $0.75",
-    "Speech to Text (ASR) Per hour of audio $0.116 $0.058",
-    "Text to Speech (TTS) Per 10,000 characters $0.45 $0.225"
-  ],
-  "https://openrouter.ai/models": [
-    "Amazon Ergo Amazon Ergo 1.25T tokens Finance (#39) Programming (#21) Science (#50) Technology (#36) Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it. by amazon Dec 1, 2026 1.05M context $0.85/M input tokens $2.65/M output tokens",
-    "Amazon: Rerank 1.0 Rerank 1.0 Amazon Rerank 1.0 is a text reranking model from Amazon. Given a query and a list of documents, it scores each document for relevance so search and retrieval-augmented generation pipelines can reorder their results. A request can carry up to 1,000 documents. Documents are processed in chunks of 512 tokens. by amazon Dec 3, 2026 $0.001/search",
-    "Black Forest Labs: FLUX 3.1 Image FLUX 3.1 Image 56M tokens FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included. by black-forest-labs Dec 3, 2026 from $0.0075/image",
-    "ByteDance Seed: Seed Audio 1.5 Seed Audio 1.5 478K tokens Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads. by bytedance-seed Dec 2, 2026 from $0.15/minute",
-    "Cohere: Embed English v3 Embed English v3 182K tokens Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
-    "Cohere: Embed Multilingual v3 Embed Multilingual v3 1.78M tokens Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
-    "Fish Audio: S3 Pro (free) S3 Pro (free) Free variant 20.2M tokens S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro. by fish-audio Nov 30, 2026 $0/M input tokens $0/M output tokens",
-    "Fish Audio: Transcribe 2 Pro (free) Transcribe 2 Pro (free) Free variant 82.1M characters Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro. by fish-audio Dec 1, 2026 $0/M input tokens $0/M output tokens",
-    "LiquidAI: d1.3-ultra d1.3-ultra 32.4B tokens Trivia (#38) d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making. by liquid Nov 30, 2026 $0.042/M input tokens $0/M output tokens",
-    "Microsoft AI: MAI-Transcribe 2.5 MAI-Transcribe 2.5 59.5M characters MAI-Transcribe 2.5 is a multilingual speech-to-text model from Microsoft AI and the successor to MAI-Transcribe 2. It supports 60 languages with automatic language identification, code switching for mixed-language speech, speaker diarization, word-level timestamps, keyword biasing with up to 10,000 terms for domain-specific vocabulary, and configurable verbatim or clean transcription styles. It is suited for captions, call transcription, subtitling, accessibility, and other voice-enabled applications. On OpenRouter, set response_format to \"verbose_json\" for segment timestamps, and add timestamp_granularities: [\"word\"] for w",
-    "Microsoft: Azure LLM Speech Azure LLM Speech 452M characters Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists. by microsoft Dec 2, 2026 $0.36/hour",
-    "MiniMax: MiniMax M4 MiniMax M4 285B tokens MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled. by minimax Dec 3, 2026 1M context $0.80/M input tokens $3.10/M output tokens",
-    "Qwen: Qwen-Audio-3.1-TTS Flash Qwen-Audio-3.1-TTS Flash 9.92M tokens Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants. by qwen Dec 2, 2026 $0.23/M input tokens $1.87/M output tokens",
-    "Qwen: Qwen-Audio-3.1-TTS Plus Qwen-Audio-3.1-TTS Plus 1.05M tokens Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications. by qwen Dec 2, 2026 $30/M characters",
-    "Qwen: Qwen4 35B A3B Qwen4 35B A3B 1.88B tokens Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off. by qwen Dec 4, 2026 1.05M context $0.04/M input tokens $0.30/M output tokens",
-    "Recraft: Recraft V2 Recraft V2 1.71M tokens Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following image_config parameters: style (applies an artistic style), rgb_colors (sets a color palette), and background_rgb_color (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported. by recraft Dec 3, 2026 $0.022/image",
-    "Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 58.3B tokens Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
-    "Recursive: Flint Latest (free) Flint Latest (free) Free variant This model always redirects to the latest model in the Flint family. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
-    "ScaleDown: Toolcall (free) Toolcall (free) Free variant 281B tokens Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported. by scaledown Dec 1, 2026 1M context $0/M input tokens $0/M output tokens",
-    "Z.ai: GLM 5.4 GLM 5.4 486B tokens Programming (#32) Science (#49) Technology (#28) GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. by z-ai Dec 2, 2026 1.05M context $1.20/M input tokens $4/M output tokens"
-  ],
-  "https://platform.moonshot.cn/docs/pricing/chat": [
-    "了解 Kimi 模型推理的 token 计费单位、输入输出计费方式、缓存优惠和各模型价格入口。"
-  ]
+  "snapshots": {
+    "https://ai.google.dev/gemini-api/docs/pricing": [
+      "* Billing is based on emitted video output tokens at 240 tokens per frame ( 5,760 tokens per second at 24 fps ), with 48 kHz stereo audio bundled into the video token rate. Under Standard pricing ( $17.50 per 1M video output tokens), this equates to an effective rate of approximately $0.10 per second ( ~$6.05 per minute). Always call complete() to end an active session and stop billing. Genie 4 does not support the Free tier, Batch API, Flex inference, or Priority inference.",
+      "* Billing is based on total input and output audio token consumption, calculated at a rate of 25 tokens per second of audio, equating to an effective price of approximately $0.0368 per minute.",
+      "* Billing is based on total output token consumption, calculated at a rate of 5,792 tokens per second of 720p video. Under Standard pricing ($12.00 per 1M tokens), this equates to an effective price of approximately $0.07 per second (~$0.70 for a 10s clip, ~$1.04 for a 15s clip; $0.023/s for 360p at 1,931 tokens/s; $0.104/s for 1080p with upsampling at 8,688 tokens/s; and $0.209/s for 4K with upsampling at 17,376 tokens/s).",
+      "* Billing is based on total output token consumption, calculated at a rate of 5,792 tokens per second of 720p video. Under Standard pricing, this equates to an effective price of approximately $0.10 per second.",
+      "* Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of ~$0.005 per min for Transcribe.",
+      "* Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of ~$0.009 per min for Live Transcribe.",
+      "* Image input is set at 560 tokens or $0.0011 per image.",
+      "* Image output is priced at $30 per 1,000,000 tokens (Standard) and $15 per 1,000,000 tokens (Batch). Output images at 1K (1024x1024px) consume 1120 tokens and are equivalent to $0.0336 per image. Output images at 2K (2048x2048px) consume 1680 tokens and are equivalent to $0.0504 per image. Output images at 4K (4096x4096px) consume 3780 tokens and are equivalent to $0.113 per image.",
+      "* Image output is priced at $30 per 1,000,000 tokens. Output images at 1K (1024x1024px) consume 1120 tokens and are equivalent to $0.0336 per image.",
+      "* Image output is priced at $30 per 1,000,000 tokens. Output images up to 1024x1024px consume 1290 tokens and are equivalent to $0.039 per image.",
+      "* Image output is priced at $60 per 1,000,000 tokens. Output images at 0.5K (512px) consume 747 tokens and are equivalent to $0.045 per image. Output images at 1K (1024x1024px) consume 1120 tokens and are equivalent to $0.067 per image. Output images at 2K (2048x2048px) consume 1680 tokens and are equivalent to $0.101 per image. Output images at 4K (4096x4096px) consume 2520 tokens and are equivalent to $0.151 per image.",
+      "** Image output is priced at $120 per 1,000,000 tokens. Output images from 1024x1024px (1K) and up to 2048x2048px (2K) consume 1120 tokens and are equivalent to $0.134 per image. Output images up to 4096x4096px (4K) consume 2000 tokens and are equivalent to $0.24 per image.",
+      "Audio input price Free of charge $6.50 ($0.00016 per second)",
+      "Context caching price Free of charge $0.05 (text / image / video) $0.10 (audio) $1.00 / 1,000,000 tokens per hour (storage price)",
+      "Context caching price Free of charge $0.075 Implicit caching only (explicit caching is not supported).",
+      "Context caching price Free of charge $0.075 through December 31, 2026. $0.15 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+      "Context caching price Not available $0.01 (text / image / video) $0.03 (audio) $1.00 / 1,000,000 tokens per hour (storage price)",
+      "Context caching price Not available $0.025 (text / image / video) $0.05 (audio) $1.00 / 1,000,000 tokens per hour (storage price)",
+      "Context caching price Not available $0.03 $1.00 / 1,000,000 tokens per hour (storage price)",
+      "Context caching price Not available $0.10 through December 31, 2026. \\\\ $0.20 starting January 1, 2027. \\\\ $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. \\\\ $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+      "Context caching price Not available $0.15 Implicit caching only (explicit caching is not supported).",
+      "Context caching price Not available $0.20 Implicit caching only (explicit caching is not supported).",
+      "Context caching price Not available $0.20, prompts <= 200k tokens $0.40, prompts > 200k $4.50 / 1,000,000 tokens per hour (storage price)",
+      "File search Free of charge Charged for embeddings at Gemini Embedding ($0.15 / 1M tokens) or Gemini Embedding 2 rates. Retrieved document tokens charged as regular tokens per model pricing.",
+      "Google Maps 500 RPD Not available for Pro. Gemini 2.5 models: 1,500 RPD free (limit shared for Flash and Flash-Lite) 10,000 RPD free for Pro. Then $25 / 1,000 grounded prompts Gemini 3 and newer models: 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+      "Google Search 500 RPD free (limit shared for Flash and Flash-Lite). Not available for Pro. Gemini 2.5 models: 1,500 RPD free (limit shared for Flash and Flash-Lite). Then $35 / 1,000 grounded prompts Gemini 3 and newer models: 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests. (Subject to a default daily cap of 1,500 requests per day (RPD) per project on the Gemini Developer API.)",
+      "Grounding with Google Maps 500 RPD 1,500 RPD (free), then $25 / 1,000 grounded prompts",
+      "Grounding with Google Maps Not available ** 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+      "Grounding with Google Maps Not available 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+      "Grounding with Google Search * Not available ** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Search * Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Search * Supported 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Search *** Not available **** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Search Free of charge, up to 500 RPD (limit shared with Flash RPD) 1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded prompts",
+      "Grounding with Google Search Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Web and Image Search ** Not available *** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Web and Image Search ** Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a daily cap of 1,500 requests per day).",
+      "Image input price Free of charge $0.45 ($0.00012 per image)",
+      "Input price (text, image, video) Free of charge $0.10 (text / image / video) $0.30 (audio)",
+      "Input price (text, image, video, audio, PDF) Free of charge $0.10",
+      "Input price Free of charge $0.15",
+      "Input price Free of charge $0.25 (text / image / video) $0.50 (audio)",
+      "Input price Free of charge $0.30 (text / image / video / audio)",
+      "Input price Free of charge $0.50 (text / image / video) $1.00 (audio)",
+      "Input price Free of charge $0.50 (text)",
+      "Input price Free of charge $0.50 (text) $3.00 (audio / video)",
+      "Input price Free of charge $0.50 (text) through December 31, 2026. $1.00 (text) starting January 1, 2027.",
+      "Input price Free of charge $0.75 (text) $3.00 or $0.005/min (audio) $1.00 or $0.002/min (image/video)",
+      "Input price Free of charge $0.75 through December 31, 2026. $1.50 starting January 1, 2027.",
+      "Input price Free of charge $1.00 (text / image / video / audio) through December 31, 2026. \\\\ $2.00 (text / image / video / audio) starting January 1, 2027.",
+      "Input price Free of charge $1.00 (text)",
+      "Input price Free of charge $1.50",
+      "Input price Free of charge $2.00 or $0.003/min * (audio)",
+      "Input price Free of charge $3.50 or $0.005/min * (audio)",
+      "Input price Free of charge $3.50 or $0.0053/min * (audio)",
+      "Input price Not available $0.25 (text/image/video)",
+      "Input price Not available $0.30 (text / image)",
+      "Input price Not available $0.50 (text/image)",
+      "Input price Not available $1.00 (text)",
+      "Input price Not available $1.50 (text / image / video)",
+      "Input price Not available $1.50 (text / reference image)",
+      "Input price Not available $1.50 (text/image/video)",
+      "Input price Not available $2.00 (text/image), equivalent to $0.0011 per image *",
+      "Input price Not available $2.00, prompts <= 200k tokens $4.00, prompts > 200k tokens",
+      "Input price Not available $3.00",
+      "Input price Not available $4.00",
+      "Lyria 3 Clip Preview (30s) Not available $0.04 per song",
+      "Lyria 3 Pro Preview (Full Song) Not available $0.08 per song",
+      "Lyria 3.5 (Full Song) Not available $0.08 per song",
+      "Output price (including thinking tokens) Free of charge $0.40",
+      "Output price (including thinking tokens) Free of charge $1.50",
+      "Output price (including thinking tokens) Free of charge $12.00 or $0.002/min * (text)",
+      "Output price (including thinking tokens) Free of charge $2.00 (text) $12.00 (audio)",
+      "Output price (including thinking tokens) Free of charge $2.50",
+      "Output price (including thinking tokens) Free of charge $21.00 or $0.004/min * (text)",
+      "Output price (including thinking tokens) Free of charge $21.00 or $0.0315/min * (audio)",
+      "Output price (including thinking tokens) Free of charge $3.00",
+      "Output price (including thinking tokens) Free of charge $3.75 through December 31, 2026. $7.50 starting January 1, 2027.",
+      "Output price (including thinking tokens) Free of charge $4.50 (text) $12.00 or $0.018/min (audio)",
+      "Output price (including thinking tokens) Free of charge $5.00 through December 31, 2026. \\\\ $10.00 starting January 1, 2027.",
+      "Output price (including thinking tokens) Free of charge $7.50",
+      "Output price (including thinking tokens) Not available $12.00, prompts <= 200k tokens $18.00, prompts > 200k",
+      "Output price (including thinking tokens) Not available $15.00",
+      "Output price (including thinking tokens) Not available $20.00",
+      "Output price (including thinking tokens) Not available $9.00 (text) $12.00 (video) *",
+      "Output price (including thinking tokens) Not available $9.00 (text) $17.50 (video) *",
+      "Output price Free of charge $10.00 (audio)",
+      "Output price Free of charge $20.00 (audio)",
+      "Output price Free of charge $21.00 or $0.0315/min * (audio)",
+      "Output price Free of charge $5.00 through December 31, 2026. \\\\ $10.00 starting January 1, 2027.",
+      "Output price Free of charge $6.00 (audio) through December 31, 2026. $12.00 (audio) starting January 1, 2027. Equivalent to $0.0015 per 10s audio through December 31, 2026. Equivalent to $0.003 per 10s audio starting January 1, 2027.",
+      "Output price Free of charge $9.00 (audio) through December 31, 2026. $18.00 (audio) starting January 1, 2027. Equivalent to $0.00225 per 10s audio through December 31, 2026. Equivalent to $0.0045 per 10s audio starting January 1, 2027.",
+      "Output price Not available $0.039 per image *",
+      "Output price Not available $1.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K resolution image *",
+      "Output price Not available $12.00 (text and thinking) $120.00 (images) Equivalent to $0.134 per 1K/2K image and $0.24 per 4K image",
+      "Output price Not available $20.00 (audio)",
+      "Output price Not available $3 (text and thinking) $60.00 (images) Equivalent to $0.045 per 0.5K image $0.067 per 1K image , $0.101 per 2K image , and $0.151 per 4K image .",
+      "Output price Not available $7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image , $0.0504 per 2K image , and $0.113 per 4K image * .",
+      "Output price Not available $9.00 (text) $17.50 (video, audio included) *",
+      "Text input price Free of charge $0.20",
+      "Text output is priced at $2.50 per 1M tokens ($1.25 per 1M tokens for Batch and Flex, and $4.50 per 1M tokens for Priority).",
+      "Video input price Free of charge $12.00 ($0.00079 per frame)",
+      "check_circle Volume-based discounts (based on usage)"
+    ],
+    "https://api-docs.deepseek.com/quick_start/pricing": [
+      "1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 $0.66",
+      "1M OUTPUT TOKENS OFF-PEAK $0.6 $1.98",
+      "API Unit List price Limited-time price (50% off)",
+      "Fetch API Per 1,000 successful requests $0.75",
+      "File parsing , OCR API Per 1,000 pages $0.225",
+      "PEAK $0.006 $0.044",
+      "PEAK $0.3 $1.32",
+      "PEAK $1.2 $3.96",
+      "PRICING (2) 1M INPUT TOKENS (CACHE HIT) OFF-PEAK $0.003 $0.022",
+      "Search API (text) Per 1,000 successful requests $0.75",
+      "Speech to Text (ASR) Per hour of audio $0.116 $0.058",
+      "Text to Speech (TTS) Per 10,000 characters $0.45 $0.225"
+    ],
+    "https://chatgpt.com/pricing": [
+      "****Activation and eligibility requirements apply. First grant is prorated. Unused credits expire at the end of the applicable billing cycle. Annual Business plans receive credits annually. The API credit benefit is subject to change or discontinuation, including credit amounts and future renewals. More information available here ⁠ .",
+      "Does OpenAI offer a discount for nonprofits?",
+      "Dots include extended usage for a limited time.",
+      "Up to in monthly API credits to build your own apps and agents.****",
+      "Yes. Through OpenAI for Nonprofits, nonprofits can now access up to a 75% discount on ChatGPT Business or ChatGPT Enterprise. Contact our sales team⁠ to get started."
+    ],
+    "https://claude.com/pricing": [
+      "$0",
+      "$0.01 / MTok",
+      "$0.05 / MTok",
+      "$0.05 per hour per container",
+      "$0.08 per session-hour for active runtime",
+      "$0.10 / MTok",
+      "$0.125 / MTok",
+      "$0.20 / MTok",
+      "$0.25 / MTok",
+      "$0.30 / MTok",
+      "$0.50 / MTok",
+      "$0.625 / MTok",
+      "$1 / MTok",
+      "$1.25 / MTok",
+      "$10 / 1K searches",
+      "$10 / MTok",
+      "$100",
+      "$100 a month in API credits to build on the Claude Platform † New",
+      "$12.50 / MTok",
+      "$15 / MTok",
+      "$17",
+      "$2 / MTok",
+      "$2.50 / MTok",
+      "$20",
+      "$20 / MTok",
+      "$200",
+      "$200 a month in API credits, up from $100 on Max † New",
+      "$25 / MTok",
+      "$3 / MTok",
+      "$3.75 / MTok",
+      "$4 / MTok",
+      "$40 / MTok",
+      "$5 / MTok",
+      "$50 / MTok",
+      "$6.25 / MTok",
+      "$8 / MTok",
+      "Academic research and learning mode Dedicated API credits and educational features for student learning",
+      "Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .",
+      "Comprehensive access for all university members at discounted rates",
+      "Dedicated API credits and educational features for student learning",
+      "Max and Ultra are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.",
+      "New Monthly API credits † No No $100/month $200/month",
+      "New Monthly API credits † Up to $500/month No No",
+      "Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+      "Student and faculty access Comprehensive access for all university members at discounted rates",
+      "The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.",
+      "Up to $500 per month in pooled API credits †",
+      "Yes, Claude Enterprise and Claude API pricing can be customized for your organization with volume and committed-spend discounts through our sales team. We don't publish discount rates, so figures you see elsewhere may not reflect our pricing. Contact sales to learn more."
+    ],
+    "https://docs.bigmodel.cn/cn/guide/start/pricing": [
+      "CogVideoX-2 视频生成 多分辨率 0.5 元/次 0.25 元/次",
+      "CogVideoX-3 视频生成 多分辨率 1 元/次 不支持",
+      "CogView-4 图像生成 多分辨率 0.06 元/次 0.03 元/次",
+      "GLM-4-Air-250414 128K 0.5 0.5 限时免费 0.25",
+      "GLM-4-AirX 8K 10 10 限时免费 不支持",
+      "GLM-4-Assistant 128K 5 5 限时免费 不支持",
+      "GLM-4-Flash-250414 128K 免费 免费 限时免费 不支持",
+      "GLM-4-FlashX-250414 128K 0.1 0.1 限时免费 0.05",
+      "GLM-4-Long 1M 1 1 限时免费 0.5",
+      "GLM-4-Plus 128K 5 5 限时免费 2.5",
+      "GLM-4-Voice 语音模型 文本、音频 80 元/百万 Tokens",
+      "GLM-4.1V-Thinking-Flash 64K 免费 免费 限时免费 不支持",
+      "GLM-4.1V-Thinking-FlashX 64K 2 2 限时免费 不支持",
+      "GLM-4.5-Air 输入 [0, 32K)，输出 [0, 0.2K) 0.8 2 限时免费 0.16",
+      "GLM-4.5-Air 输入 [0, 32K)，输出 ≥0.2K 0.8 6 限时免费 0.16",
+      "GLM-4.5-Air 输入 [32K, 128K) 1.2 8 限时免费 0.24",
+      "GLM-4.5V 输入长度 [0, 32K) 2 6 限时免费 0.4",
+      "GLM-4.5V 输入长度 [32K, 64K) 4 12 限时免费 0.8",
+      "GLM-4.6V 输入长度 [0, 32K) 1 3 限时免费 0.2",
+      "GLM-4.6V 输入长度 [32K, 128K) 2 6 限时免费 0.4",
+      "GLM-4.6V-Flash — 免费 免费 限时免费 免费",
+      "GLM-4.6V-FlashX 输入长度 [0, 32K) 0.15 1.5 限时免费 0.03",
+      "GLM-4.6V-FlashX 输入长度 [32K, 128K) 0.3 3 限时免费 0.03",
+      "GLM-4.7 输入 [0, 32K)，输出 [0, 0.2K) 2 8 限时免费 0.4",
+      "GLM-4.7 输入 [0, 32K)，输出 ≥0.2K 3 14 限时免费 0.6",
+      "GLM-4.7 输入 [32K, 200K) 4 16 限时免费 0.8",
+      "GLM-4.7-Flash 200K 免费 免费 限时免费 免费",
+      "GLM-4.7-FlashX 200K 0.5 3 限时免费 0.1",
+      "GLM-4V-Flash 4K 免费 免费 限时免费 不支持",
+      "GLM-4V-Plus-0111 16K 4 4 限时免费 2",
+      "GLM-5 输入长度 [0, 32K) 4 18 限时免费 1",
+      "GLM-5 输入长度 ≥32K 6 22 限时免费 1.5",
+      "GLM-5-Turbo 输入长度 [0, 32K) 5 22 限时免费 1.2",
+      "GLM-5-Turbo 输入长度 ≥32K 7 26 限时免费 1.8",
+      "GLM-5.1 输入长度 [0, 32K) 6 24 限时免费 1.3",
+      "GLM-5.1 输入长度 ≥32K 8 28 限时免费 2",
+      "GLM-5.2 1M 8 28 限时免费 2",
+      "GLM-5.3 1M 8 28 限时免费 2 文本",
+      "GLM-5.3-Flash 1M 0.8 2.8 限时免费 0.23 图片、视频、文件、文本",
+      "GLM-5.3-FlashX 1M 2 7 限时免费 0.57 图片、视频、文件、文本",
+      "GLM-5.3-FlashX-Legal 1M 2 7 限时免费 0.57",
+      "GLM-5.4 1M 8 28 限时免费 2 图片、视频、文件、文本",
+      "GLM-5V-Turbo 输入长度 [0, 32K) 5 22 限时免费 1.2",
+      "GLM-5V-Turbo 输入长度 ≥32K 7 26 限时免费 1.8",
+      "GLM-ASR-2512 语音识别 音频 输入：16 元/百万 Tokens（约 0.0002 元/秒）；输出：不计费",
+      "GLM-Image 图像生成 多分辨率 0.1 元/次 不支持",
+      "GLM-OCR 32K 0.2 0.2 限时免费 不支持",
+      "GLM-Realtime-Air 实时音视频 文本、音频、视频 音频：0.3 元/分钟；视频：2.1 元/分钟",
+      "GLM-Realtime-Flash 实时音视频 文本、音频、视频 音频：0.18 元/分钟；视频：1.2 元/分钟",
+      "GLM-TTS 语音生成 文本 2 元/万字符",
+      "GLM-TTS-Clone 音色克隆 文本、音频 6 元/次",
+      "GLM-Z1-Air 128K 0.5 0.5 限时免费 不支持",
+      "GLM-Z1-AirX 32K 5 5 限时免费 不支持",
+      "GLM-Z1-Flash 128K 免费 免费 限时免费 不支持",
+      "GLM-Z1-FlashX 128K 0.1 0.1 限时免费 不支持",
+      "GLM-rerank-pro 多模态重排序 文本、图片、音频、视频 单价 0.8 元/百万 Tokens",
+      "Vidu2-Image 图生视频 720p 1.25 元/次 不支持",
+      "Vidu2-Reference 参考生视频 720p 2.5 元/次 不支持",
+      "Vidu2-Start-End 首尾帧 720p 1.25 元/次 不支持",
+      "ViduQ1-Image 图生视频 1080p 2.5 元/次 不支持",
+      "ViduQ1-Start-End 首尾帧 1080p 2.5 元/次 不支持",
+      "ViduQ1-Text 文生视频 1080p 2.5 元/次 不支持",
+      "knowledge_capacity 知识库容量扩容服务 0.04 元/GB/小时",
+      "向量化 语义索引 文本、图片、音频、视频 单价 0.5 元/百万 Tokens",
+      "深度解析 文档解析 PDF 等 单价 0.12 元/页"
+    ],
+    "https://docs.x.ai/developers/pricing": [
+      "1.5K · Low $0.05 / img",
+      "1.5K · Medium $0.07 / img",
+      "1080p $0.14 / sec",
+      "1080p $0.25 / sec",
+      "1K · Medium $0.06 / img",
+      "2K $0.02 / img",
+      "2K · Low $0.06 / img",
+      "2K · Medium $0.08 / img",
+      "720p $0.03 / sec",
+      "720p $0.07 / sec",
+      "720p $0.14 / sec",
+      "< 200k $4.00 / 1M $1.00 / 1M $12.00 / 1M",
+      "Code Execution code_execution code_interpreter Run Python code in a sandboxed environment $5 / 1k calls",
+      "Collection downloads $0.20 / GiB downloaded",
+      "Collection storage $0.10 / GiB / day",
+      "Collections Search collections_search file_search Query your uploaded document collections (RAG) $2.50 / 1k calls",
+      "File Attachments attachment_search Search through files attached to messages $5 / 1k calls",
+      "File downloads $0.20 / GiB downloaded",
+      "File storage $0.025 / GiB / day",
+      "For grok-4.7 this is $2.20 / $0.55 / $6.60 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4.40 / $1.10 / $13.20 from 200k. The 1.1x multiplier applies to input, output, and cached input tokens, including long-context rates. Prompt caching discounts are applied before the multiplier. See the Regional Endpoints documentation for the scope of the US processing and storage guarantee.",
+      "For violations that are caught before generation in the Responses API, we will charge a $0.05 usage guideline violation fee per request.",
+      "Model Batch discount",
+      "Models not listed above have no batch discount.",
+      "Speech to Speech ( grok-voice-2.0 ) Deprecated $0.08 / min ( $4.80 / hr) $0.004 / text input",
+      "Speech to Speech ( grok-voice-3.0 ) $0.08 / min ( $4.80 / hr) $0.004 / text input",
+      "Speech to Text $0.10 / hr (REST), $0.20 / hr (Streaming)",
+      "Text to Speech $15.00 / 1M chars",
+      "The 2x multiplier applies to all token types — input, output, cached, and reasoning. Prompt caching discounts are applied before the multiplier.",
+      "The Batch API lets you process large volumes of requests asynchronously at a discount to standard pricing. The size of the discount varies by model. Batch requests are queued and processed in the background, with most completing within 24 hours.",
+      "The batch discount applies to all token types — input tokens, output tokens, cached tokens, and reasoning tokens. Batch discounts by model:",
+      "The batch discount applies to text and language models only. Image and video generation are supported in the Batch API but are billed at standard rates. See Batch API documentation for full details.",
+      "To see a model's resulting batch prices, toggle \"Show batch API pricing\" on its detail page. Models that accept Batch with no discount show N/A.",
+      "Token pricing Standard rates Discounted rates (varies by model)",
+      "Web Search web_search Search the internet and browse web pages $5 / 1k calls",
+      "X Search x_search Search X posts, user profiles, and threads $5 / 1k posts $10 / 1k profiles",
+      "grok-4.20-0309-non-reasoning Long context ≥ 200k tokens 1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00",
+      "grok-4.20-0309-reasoning Long context ≥ 200k tokens 1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00",
+      "grok-4.20-multi-agent-0309 Long context ≥ 200k tokens 1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00",
+      "grok-4.3 Long context ≥ 200k tokens 1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00",
+      "grok-4.5 Long context ≥ 200k tokens 500k $2.00 $0.30 $6.00 $4.00 $0.60 $12.00",
+      "grok-4.6 Long context ≥ 200k tokens 500k $2.00 $0.50 $6.00 $4.00 $1.00 $12.00",
+      "grok-4.7 Long context ≥ 200k tokens 500k $2.00 $0.50 $6.00 $4.00 $1.00 $12.00",
+      "grok-imagine-image Text, Image → Image $0.002 / img 1K $0.02 / img",
+      "grok-imagine-image-2.0 Text, Image → Image $0.01 / img 1K · Low $0.04 / img",
+      "grok-imagine-video Text, Image, Video → Video $0.01 / sec $0.002 / img 480p $0.05 / sec",
+      "grok-imagine-video-1.5 Text, Image, Audio → Video $0.01 / img 480p $0.08 / sec",
+      "grok-imagine-video-1.5-lite Text, Image → Video $0.01 / img 480p $0.02 / sec",
+      "≥ 200k $6.00 / 1M $1.50 / 1M $18.00 / 1M"
+    ],
+    "https://mistral.ai/pricing/": [
+      "$14.99",
+      "$24.99",
+      "$50",
+      "Are there discounts for students?",
+      "Most models are priced per million tokens, with both input (your prompts) and output (responses) counted separately. For example, Mistral Large costs $0.5 /M tokens in and $1.5 /M tokens out. Batch processing, for high-volume work, reduces the price by 50%, and cached input tokens reduce input cost by up to 90% for repeated prompts. A few APIs are priced differently: OCR is per 1,000 pages, speech models are per minute, and tool APIs are priced per call.",
+      "Verified students can get Mistral Pro for $5.99 / month (normally $14.99)."
+    ],
+    "https://one.google.com/about/google-ai-plans/": [
+      "$10 in monthly Google Cloud credits from Google Developer Program.",
+      "$40 in monthly Google Cloud credits from Google Developer Program.",
+      "14. Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
+      "And more Enjoy YouTube and YouTube Music ad-free with the YouTube Premium Family plan 12 (availability varies by country ). Unlock Google Health Premium ( /mo value) included for access to health coaching that’s built with Gemini and made for you (eligible device required). 9 Get the Google Home Premium Advanced plan at no cost ($20/mo value), with 24/7 event history, Gemini features, and event descriptions. 10 Cloud storage starting at 20 TB across Gmail, Drive, and Photos. Family sharing with up to five others. Plus other AI benefits across Google products.",
+      "And more Enjoy YouTube with fewer ads, offline, and in the background with the YouTube Premium Lite individual plan 8 (availability varies by country ). Unlock Google Health Premium ( /mo value) included for access to health coaching that’s built with Gemini and made for you (eligible device required). 9 Get the Google Home Premium Standard plan at no cost ($10/mo value), with 30 days of event history and Gemini features. 10 5 TB of cloud storage across Gmail, Drive, and Photos. Family sharing with up to five others. Plus other AI benefits across Google products.",
+      "Cloud storage $10/mo Included in Pro: 5 TB cloud storage",
+      "Cloud storage $10/mo Included in Ultra: 20 TB cloud storage",
+      "Code faster Expanded access to Gemini 4 Neon in Google Antigravity and Google AI Studio. 6 Get expanded access to powerful accelerators and longer runtimes in Google Colab 7 with 200 compute units per month. Supercharge Android development with expanded limits to our best Gemini models for agentic AI-assistance in Android Studio. $10 in monthly Google Cloud credits from Google Developer Program.",
+      "Code faster Higher access to Gemini 4 Neon in Google Antigravity and Google AI Studio. 6 Get higher access to powerful accelerators and longer runtimes in Google Colab 7 with 2,000 compute units per month. Supercharge Android development with higher limits to our best Gemini models for agentic AI‑assistance in Android Studio. $40 in monthly Google Cloud credits from Google Developer Program.",
+      "Current separate services $157/mo",
+      "Current separate services $59/mo",
+      "Fitness and wellness $10/mo Included in Pro: Google Health Premium 9",
+      "Fitness and wellness $10/mo Included in Ultra: Google Health Premium",
+      "Get ahead this school year with Google AI Pro free for 1 year. Or, upgrade to get AI Pro and YouTube Premium with ad-free videos and music for just $8.99/mo ($35.98/mo when purchased separately). 14",
+      "Get the Google Home Premium Advanced plan at no cost ($20/mo value), with 24/7 event history, Gemini features, and event descriptions. 10",
+      "Get the Google Home Premium Standard plan at no cost ($10/mo value), with 30 days of event history and Gemini features. 10",
+      "Google AI Pro bundle $19.99/mo",
+      "Google AI Ultra bundle $99.99/mo",
+      "Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits",
+      "Home automation and security $10/mo Included in Pro: Google Home Premium Standard 10",
+      "Home automation and security $10/mo Included in Ultra: Google Home Premium Advanced",
+      "None ($0)",
+      "Premium AI chatbots $100/mo Included in Ultra: 5x more Gemini access than Pro",
+      "Premium AI chatbots $20/mo Included in Pro: Four times more Gemini access* * In comparison to non-AI subscribers.",
+      "Premium Family ($26.99)",
+      "Premium Lite ($8.99)",
+      "Premium Student ($8.99)",
+      "Premium individual ($15.99)",
+      "Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
+      "YouTube Premium Family ($26.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $26.99/mo Included in Ultra: YouTube Premium Family",
+      "YouTube Premium Lite ($8.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $8.99/mo Included in Pro: YouTube Premium Lite individual 8 Individual plan selected: Because the YouTube Premium individual plan isn't included in Google AI Pro plans, this spend isn't included in your savings total. Family plan selected: Because the YouTube family plan isn't included in Google AI Pro plans, this spend isn't included in your savings total."
+    ],
+    "https://openai.com/api/pricing/": [
+      "$100/month if billed annually. $125/month if billed monthly.",
+      "$20/month if billed annually. $25/month if billed monthly.",
+      "**Activation and eligibility requirements apply. First grant is prorated. Unused credits expire at the end of the applicable billing cycle. Annual Business plans receive credits annually. The API credit benefit is subject to change or discontinuation, including credit amounts and future renewals. More information available here ⁠ ⁠ (opens in a new window) .",
+      "Does OpenAI offer a discount for nonprofits?",
+      "Dots include extended usage for a limited time.",
+      "Invoicing and billing, volume discounts",
+      "Up to $500 per month in API credits for your workspace. **⁠",
+      "Yes. Through OpenAI for Nonprofits, nonprofits can now access up to a 75% discount on ChatGPT Business or ChatGPT Enterprise. Contact our sales team⁠ (opens in a new window) to get started."
+    ],
+    "https://openrouter.ai/models": [
+      "Amazon Ergo Amazon Ergo 1.26T tokens Finance (#39) Programming (#21) Science (#50) Technology (#36) Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it. by amazon Dec 1, 2026 1.05M context $0.85/M input tokens $2.65/M output tokens",
+      "Amazon: Rerank 1.0 Rerank 1.0 Amazon Rerank 1.0 is a text reranking model from Amazon. Given a query and a list of documents, it scores each document for relevance so search and retrieval-augmented generation pipelines can reorder their results. A request can carry up to 1,000 documents. Documents are processed in chunks of 512 tokens. by amazon Dec 3, 2026 $0.001/search",
+      "Black Forest Labs: FLUX 3.1 Image FLUX 3.1 Image 59.9M tokens FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included. by black-forest-labs Dec 3, 2026 from $0.0075/ima",
+      "ByteDance Seed: Seed Audio 1.5 Seed Audio 1.5 490K tokens Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads. by bytedance-seed Dec 2, 2026 from $0.15/minute",
+      "Cohere: Embed English v3 Embed English v3 182K tokens Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
+      "Cohere: Embed Multilingual v3 Embed Multilingual v3 1.78M tokens Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
+      "Fish Audio: S3 Pro (free) S3 Pro (free) Free variant 20.3M tokens S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro. by fish-audio Nov 30, 2026 $0/M input tokens $0/M output tokens",
+      "Fish Audio: Transcribe 2 Pro (free) Transcribe 2 Pro (free) Free variant 82.3M characters Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro. by fish-audio Dec 1, 2026 $0/M input tokens $0/M output tokens",
+      "LiquidAI: d1.3-ultra d1.3-ultra 32.6B tokens Trivia (#38) d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making. by liquid Nov 30, 2026 $0.042/M input tokens $0/M output tokens",
+      "Microsoft: Azure LLM Speech Azure LLM Speech 452M characters Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists. by microsoft Dec 2, 2026 $0.36/hour",
+      "MiniMax: MiniMax M4 MiniMax M4 289B tokens MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled. by minimax Dec 3, 2026 1M context $0.80/M input tokens $3.10/M output tokens",
+      "Qwen: Qwen-Audio-3.1-TTS Flash Qwen-Audio-3.1-TTS Flash 9.93M tokens Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants. by qwen Dec 2, 2026 $0.23/M input tokens $1.87/M output tokens",
+      "Qwen: Qwen-Audio-3.1-TTS Plus Qwen-Audio-3.1-TTS Plus 1.07M tokens Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications. by qwen Dec 2, 2026 $30/M characters",
+      "Qwen: Qwen4 35B A3B Qwen4 35B A3B 3.7B tokens Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off. by qwen Dec 4, 2026 1.05M context $0.04/M input tokens $0.30/M output tokens",
+      "Recraft: Recraft V2 Recraft V2 1.77M tokens Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following image_config parameters: style (applies an artistic style), rgb_colors (sets a color palette), and background_rgb_color (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported. by recraft Dec 3, 2026 $0.022/image",
+      "Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 59.6B tokens Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
+      "Recursive: Flint Latest (free) Flint Latest (free) Free variant This model always redirects to the latest model in the Flint family. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
+      "ScaleDown: Toolcall (free) Toolcall (free) Free variant 284B tokens Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported. by scaledown Dec 1, 2026 1M context $0/M input tokens $0/M output tokens",
+      "Z.ai: GLM 5.4 GLM 5.4 488B tokens Programming (#32) Science (#49) Technology (#28) GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. by z-ai Dec 2, 2026 1.05M context $1.20/M input tokens $4/M output tokens"
+    ],
+    "https://platform.minimax.io/docs/pricing/overview": [
+      "3-month Subscription (10% off) $13.5 $81 $267 $672 $2,697 /",
+      "480P $0.025 $0.025 $0.02",
+      "480P $0.04 $0.04 $0.03",
+      "480P All $0.022 $0.022 $0.011 first 5 free",
+      "480P All $0.05 $0.0553",
+      "480P t2v / i2v $0.025 —",
+      "768P $0.08 $0.08 $0.04",
+      "768P t2v / i2v $0.04 —",
+      "API-vlm $0.01 / request",
+      "H3-Image-Context-IR $2.30",
+      "Image editing (1 reference image) 1K (1024 × 1024) 1K (1024 × 1024) $0.02654",
+      "Image editing (1 reference image) 1K (1024 × 1024) 1K (1024 × 1024) $0.04525",
+      "Image editing (1 reference image) 1K (1024 × 1024) 2K (2048 × 2048) $0.02658",
+      "Image editing (1 reference image) 1K (1024 × 1024) 2K (2048 × 2048) $0.04576",
+      "Image editing (1 reference image) 1K (1024 × 1024) 4K (4096 × 4096) $0.07312 $0.03656 Limited-time 50% off",
+      "Image editing (1 reference image) 1K (1024 × 1024) 4K (4096 × 4096) $0.13673 $0.06837 Limited-time 50% off",
+      "Image editing (3 reference images) 1K (1024 × 1024) 1K (1024 × 1024) $0.03563",
+      "Image editing (3 reference images) 1K (1024 × 1024) 1K (1024 × 1024) $0.06037",
+      "Image editing (3 reference images) 1K (1024 × 1024) 2K (2048 × 2048) $0.04177",
+      "Image editing (3 reference images) 1K (1024 × 1024) 2K (2048 × 2048) $0.06069",
+      "Image editing (3 reference images) 1K (1024 × 1024) 4K (4096 × 4096) $0.07914 $0.03957 Limited-time 50% off",
+      "Image editing (3 reference images) 1K (1024 × 1024) 4K (4096 × 4096) $0.15407 $0.07703 Limited-time 50% off",
+      "Lyrics Generation $0.01 per song",
+      "MiniMax-H3 Quality first, for high-quality video creation. 2K $0.13 $0.13 $0.04",
+      "MiniMax-H3-Context-IR $0.90 $3.60",
+      "MiniMax-H3-Highspeed Balances quality and speed, for everyday content creation. 768P $0.06 $0.06 $0.03",
+      "MiniMax-H3-Image Standard $2.30 $1.50 $3.80",
+      "MiniMax-H3-Image-Highspeed Highspeed $2.30 $3.00 $7.60",
+      "MiniMax-H3-Lite Lower cost, for creative exploration and batch generation. 768P $0.04 $0.04 $0.02",
+      "MiniMax-H3-MG Provider: MachGen 2K t2v / i2v $0.10 — Free",
+      "MiniMax-H3-Max Provider: fal 768P All $0.08 $0.143 $0.074 first 2 free",
+      "MiniMax-H3-Max-Turbo Provider: fal 768P t2v / i2v $0.04 — $0.06 first 2 free",
+      "MiniMax-H3-NC Provider: Nunchux AI 768P All $0.03 $0.03 $0.015 first 5 free",
+      "MiniMax-H3-RH Provider: RunningHub 480P All $0.038 $0.038 $0.04 first 5 free",
+      "MiniMax-H3-Regeneration 768P → 2K $0.05 $0.05 $0.025",
+      "MiniMax-Hailuo-02 $0.10 per 512P, 6s video",
+      "MiniMax-Hailuo-02 $0.15 per 512P, 10s video",
+      "MiniMax-Hailuo-02 $0.28 per 768P, 6s video",
+      "MiniMax-Hailuo-02 $0.49 per 1080P, 6s video",
+      "MiniMax-Hailuo-02 $0.56 per 768P, 10s video",
+      "MiniMax-Hailuo-2.3 $0.28 per 768P, 6s video",
+      "MiniMax-Hailuo-2.3 $0.49 per 1080P, 6s video",
+      "MiniMax-Hailuo-2.3 $0.56 per 768P, 10s video",
+      "MiniMax-Hailuo-2.3-Fast $0.19 per 768P, 6s video",
+      "MiniMax-Hailuo-2.3-Fast $0.32 per 768P, 10s video",
+      "MiniMax-Hailuo-2.3-Fast $0.33 per 1080P, 6s video",
+      "MiniMax-M3 > 512k input tokens Permanent 50% off $1.80 $0.90 $7.20 $3.60 $0.36 $0.18",
+      "MiniMax-M3 > 512k input tokens* Permanent 50% off $1.20 $0.60 $4.80 $2.40 $0.24 $0.12",
+      "MiniMax-M3 ≤ 512k input tokens Permanent 50% off $0.60 $0.30 $2.40 $1.20 $0.12 $0.06",
+      "MiniMax-M3 ≤ 512k input tokens Permanent 50% off $0.90 $0.45 $3.60 $1.80 $0.18 $0.09",
+      "MiniMax-M3.1-Flash $0.15 $0.60 $0.015",
+      "MiniMax-M4 $0.80 $3.10 $0.05",
+      "Monthly Subscription $5 $30 $99 $249 $999 /",
+      "Music-2.0 $0.03 per track (up to 5 minutes)",
+      "Music-2.5 $0.15 per track (up to 5 minutes)",
+      "Music-2.5+ $0.15 per track (up to 5 minutes)",
+      "Music-2.6 $0.15 per track (up to 5 minutes)",
+      "Music-3.0 $0.15 per track (up to 5 minutes)",
+      "Package duration 1 month, 3 months (10% off), or 1 year (20% off)",
+      "Rapid Voice Cloning LLM-powered voice cloning that produces a high-fidelity replica in seconds, without long high-quality reference audio. $1.5 per voice Charged when the cloned voice is first used for synthesis, not at cloning time. Preview characters are billed at the selected preview model’s rate.",
+      "Speech Recognition Speech-to-Text Audio-to-text transcription with streaming, speaker diarization, and subtitle (srt/vtt) export. $0.38 / hour",
+      "T2A (Sync) speech-2.8-hd Real-time synthesis with volume/pitch/speed/mixing controls and bitrate/sample-rate options. Best for short-form conversational audio. $100 / M characters",
+      "T2A (Sync) speech-2.8-turbo Same capabilities as hd, optimized for speed and cost. $60 / M characters",
+      "T2A Async speech-2.8-hd Asynchronous long-form synthesis, up to 1M characters per request, retrieved asynchronously. $100 / M characters",
+      "T2A Async speech-2.8-turbo Same capabilities as hd, optimized for speed and cost. $60 / M characters",
+      "T2A speech-2.6-hd / speech-02-hd $100/M characters",
+      "T2A speech-2.6-turbo / speech-02-turbo $60/M characters",
+      "Text-to-image None 1K (1024 × 1024) $0.02179",
+      "Text-to-image None 1K (1024 × 1024) $0.03529",
+      "Text-to-image None 2K (2048 × 2048) $0.02333",
+      "Text-to-image None 2K (2048 × 2048) $0.03622",
+      "Text-to-image None 4K (4096 × 4096) $0.06879 $0.03439 Limited-time 50% off",
+      "Text-to-image None 4K (4096 × 4096) $0.13001 $0.06501 Limited-time 50% off",
+      "Voice Design Generate a voice (voice_id) from a natural-language description; usable in both sync and async T2A endpoints. $3 per voice Charged when the designed voice is first used for synthesis, not at generation time. In-API preview synthesis is billed at $60 / M characters.",
+      "Yearly Subscription (20% off) $48 $288 $950 $2,390 $9,590 /",
+      "image-01 image-01-live $0.0035 per image",
+      "reference $0.05 $0.04",
+      "reference $0.06 $0.06",
+      "reference $0.08 $0.12",
+      "reference $0.12 $0.12",
+      "web_search Web search; the model runs the search on the server and answers based on the results. See Server Tools . $0.01 / request"
+    ],
+    "https://platform.moonshot.cn/docs/pricing/chat": [
+      "了解 Kimi 模型推理的 token 计费单位、输入输出计费方式、缓存优惠和各模型价格入口。"
+    ],
+    "https://www.anthropic.com/news": [
+      "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. Announcements Nov 20, 2026 Nov 20, 2026 Announcements Anthropic announces closing of initial public offering, including full exercise of underwri",
+      "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+      "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway. Announcements Oct 2, 2026 Oct 2, 2026 Announcements Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordis",
+      "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.",
+      "Building on our commitment to American scientific discovery Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI. Partnerships Oct 8, 2026 Oct 8, 2026 Partnerships Building on our commitment to American scientific discovery Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "Expanding our partnership with GSA to bring Claude to all levels of government We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. Partnerships Oct 27, 2026 Oct 27, 2026 Partnerships Expanding our partnership with GSA to bring Claude to all levels of government We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+      "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+      "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API."
+    ],
+    "https://x.ai/news": [
+      "Company Dec 23, 2024 xAI raises $6B Series C",
+      "Company Jan 6, 2026 xAI Raises $20B Series E"
+    ]
+  },
+  "version": 2
 }
