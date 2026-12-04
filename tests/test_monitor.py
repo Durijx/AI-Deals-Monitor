@@ -242,3 +242,31 @@ class MonitorTest(unittest.TestCase):
             State(snapshots=baseline).save(state)
             self.assertEqual(monitor.run([PAGE], state, now=NOW), 1)
             self.assertEqual(State.load(state).snapshots, baseline)
+
+    @patch("monitor.collect_page", return_value=("static", ["Pro $30/month", "Coupon has expired"]))
+    @patch("monitor.send_digest")
+    @patch("monitor.analyze")
+    def test_nightly_price_increase_and_expired_coupon_stay_silent(self, analyze, send, collect):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "state.json"
+            State(snapshots={PAGE["url"]: ["Pro $20/month"]}).save(path)
+            self.assertEqual(monitor.run([PAGE], path, now=NOW, discounts_only=True), 0)
+            self.assertIn("Pro $30/month", State.load(path).snapshots[PAGE["url"]])
+        send.assert_not_called()
+        analyze.assert_not_called()
+
+    @patch.dict(os.environ, CREDS, clear=True)
+    @patch("monitor.send_digest")
+    @patch("monitor.collect_page", return_value=("static", ["Pro $10/month"]))
+    def test_nightly_sends_price_drop_and_keeps_other_queued_items(self, collect, send):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "state.json"
+            other = Evidence("Vendor", "official", PAGE["url"], "Enterprise $100", detail="added")
+            state = State(snapshots={PAGE["url"]: ["Pro $20/month"]})
+            state.enqueue([other], NOW.date())
+            state.save(path)
+            self.assertEqual(monitor.run([PAGE], path, now=NOW, discounts_only=True), 0)
+            self.assertEqual(monitor.run([PAGE], path, now=NOW, discounts_only=True), 0)
+            self.assertEqual([item.evidence for item in State.load(path).pending], [[other]])
+        send.assert_called_once()
+        self.assertIn("50%", send.call_args.args[0])

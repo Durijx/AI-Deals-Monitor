@@ -1,6 +1,6 @@
 # AI Deals Monitor V1.1
 
-每 6 小时检查 AI 订阅、API 价格和优惠线索。新增候选由 DeepSeek 归纳，通过中文 HTML 邮件和纯文本备选发送。
+每天北京时间 22:00 检查 AI 订阅和 API 优惠。有新的折扣、优惠或可识别的降价时，由 DeepSeek 归纳并通过中文 HTML 邮件发送。
 
 - **采集** · 保留原有服务商，使用 MiniMax 和智谱的官方定价文档，增加 xAI 与 Mistral 的 API 定价和 OpenAI News、Hugging Face 官方订阅源。Hacker News 与 DEV 通过公开 API 获取社区线索。
 - **动态网页** · 先读取静态页面。对允许启用动态采集的页面，静态结果没有相关内容时再用 Scrapling 与 Chromium 渲染。遇到访问限制时保留历史基线。

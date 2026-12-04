@@ -25,6 +25,10 @@ BATCH_SIZE = 12
 PERCENT = re.compile(r"\b(\d{1,3}(?:\.\d{1,2})?)\s*%\s*(?:off\b|discount\b)|(?:折扣|优惠)\s*(\d{1,3}(?:\.\d{1,2})?)\s*%", re.I)
 PRICE_VALUE = re.compile(r"(US\$|[$€£¥￥])?\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*(USD|EUR|CNY|元)?", re.I)
 CREDIT = re.compile(r"free (?:API )?credits?|free (?:subscription|membership)|赠送.{0,16}(?:额度|会员)|免费.{0,6}(?:订阅|会员|额度)", re.I)
+OFFER = re.compile(r"\b(?:discount(?:s|ed)?|promo(?:tional)? code|coupon|price (?:cut|reduction|drop)|"
+                   r"free trial)\b|优惠|折扣|降价|限时免费", re.I)
+ENDED_OFFER = re.compile(r"\b(?:no (?:new )?(?:discounts?|coupons?)|(?:offer|discount|coupon|promotion) "
+                         r"(?:has |is )?(?:expired|ended))\b|(?:优惠|折扣)(?:已|已经)(?:结束|过期)|无优惠", re.I)
 
 
 @dataclass
@@ -59,6 +63,15 @@ def paired_prices(entry):
         percent = ((old - new) * 100 / old).quantize(Decimal("0.01"))
         discount = f"{percent.normalize():f}%（同一价格项，按原价计算）"
     return entry.previous, entry.title, discount
+
+
+def is_discount_evidence(entry):
+    if not entry.article and entry.detail in {"added", "removed"}:
+        return False
+    if entry.previous:
+        return bool(paired_prices(entry)[2])
+    text = f"{entry.title} {entry.detail}"
+    return bool(not ENDED_OFFER.search(entry.title) and (OFFER.search(text) or PERCENT.search(text) or CREDIT.search(text)))
 
 
 def fallback(item):

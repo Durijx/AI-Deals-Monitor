@@ -6,7 +6,7 @@ from pathlib import Path
 
 from collectors import SourceError, collect_feed, collect_page
 from deals import State, page_changes
-from reporting import BATCH_SIZE, analyze, fallback, render_digest, send_digest
+from reporting import BATCH_SIZE, analyze, fallback, is_discount_evidence, render_digest, send_digest
 
 
 ROOT = Path(__file__).resolve().parent
@@ -14,7 +14,7 @@ STATE = ROOT / "data/state.json"
 SOURCES = ROOT / "sources.json"
 
 
-def run(sources, state_path, *, now=None, dry_run=False, test_email=False, preview_dir=None):
+def run(sources, state_path, *, now=None, dry_run=False, test_email=False, discounts_only=False, preview_dir=None):
     now = now or datetime.now(timezone.utc)
     state = State.load(state_path)
     changes = []
@@ -37,9 +37,18 @@ def run(sources, state_path, *, now=None, dry_run=False, test_email=False, previ
             reason = str(error) if isinstance(error, SourceError) else type(error).__name__
             print(f"{name} FAILED {reason}")
 
+    if discounts_only:
+        changes = [entry for entry in changes if is_discount_evidence(entry)]
     state.enqueue(changes, now.date())
-    batch = state.pending[:BATCH_SIZE]
-    deferred = len(state.pending) - len(batch)
+    eligible = state.pending
+    if discounts_only:
+        eligible, other = [], []
+        for item in state.pending:
+            queue = eligible if any(is_discount_evidence(entry) for entry in item.evidence) else other
+            queue.append(item)
+        state.pending = eligible + other
+    batch = eligible[:BATCH_SIZE]
+    deferred = len(eligible) - len(batch)
     print(f"Sources {successes}/{len(sources)}; distinct pending {len(state.pending)}; batch {len(batch)}")
     if dry_run:
         plain, html = render_digest(batch, [fallback(item) for item in batch], 0, successes, len(sources), deferred)
@@ -79,7 +88,7 @@ def main():
         parser.error("--preview-dir requires --dry-run")
     sources = json.loads(SOURCES.read_text(encoding="utf-8"))
     return run(sources, STATE, dry_run=args.dry_run, test_email=os.getenv("TEST_EMAIL") == "true",
-               preview_dir=args.preview_dir)
+               discounts_only=os.getenv("DISCOUNTS_ONLY") == "true", preview_dir=args.preview_dir)
 
 
 if __name__ == "__main__":

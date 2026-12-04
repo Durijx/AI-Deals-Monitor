@@ -2,7 +2,7 @@
 
 GitHub Actions 继续使用现有 Secrets `DEEPSEEK_API_KEY`、`SMTP_USER`、`SMTP_PASSWORD`、`MAIL_TO`。SMTP 默认使用 Gmail 的 SSL 端口 465。可通过原有 Variables `SMTP_HOST`、`SMTP_PORT` 和 `DEEPSEEK_MODEL` 覆盖默认值。默认分析模型为 [`deepseek-flash`](https://api-docs.deepseek.com/guides/json_mode/)。
 
-**Monitor** 每 6 小时运行一次。北京时间为每天 02:17、08:17、14:17、20:17，实际开始时间由 GitHub 调度。手动运行时，勾选 `dry_run` 可检查来源且跳过 DeepSeek、SMTP 和历史写入。`test_email` 可在没有候选时给现有收件人发送测试邮件，只有默认分支的正常运行会发送邮件。
+**Monitor** 由 GitHub Actions 的托管服务器在每天北京时间 22:00 调度。定时运行只推送新的折扣、优惠或可识别的降价，检查完成后发送，实际开始时间可能有延迟。手动运行时，勾选 `dry_run` 可检查来源且跳过 DeepSeek、SMTP 和历史写入。`test_email` 可在没有候选时给现有收件人发送测试邮件，只有默认分支的正常运行会发送邮件。
 
 ```sh
 python -m pip install -r requirements.txt
