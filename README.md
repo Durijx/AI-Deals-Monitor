@@ -1,3 +1,10 @@
-# AI Deals Monitor
+# AI Deals Monitor V1.1
 
-Scrapling + DeepSeek API + GitHub Actions. 每6小时监控公开优惠信息。
+每 6 小时检查 AI 订阅、API 价格和优惠线索。新增候选由 DeepSeek 归纳，通过中文 HTML 邮件和纯文本备选发送。
+
+- **采集** · 保留 13 个原有官网，增加 Mistral 价格页、OpenAI News 和 Hugging Face 官方订阅源。Hacker News 与 DEV 通过公开 API 获取社区线索。
+- **动态网页** · 先读取静态页面。对允许启用动态采集的页面，静态结果没有相关内容时再用 Scrapling 与 Chromium 渲染。遇到访问限制时保留历史基线。
+- **邮件** · 按高价值、常规优惠及价格与套餐动态分组，展示来源、价格、折扣、地区、适用条件与截止日期。仅在证据足够时计算折扣，社区线索需核对原文。
+- **历史** · 读入 V1.0 基线。用规范化文章链接、标题与价格变动指纹去重；邮件提交失败会保留候选供后续重试。
+
+运行方式和配置见 [部署说明](SETUP.md)。

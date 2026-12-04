@@ -6,24 +6,43 @@ on:
         description: Send test email even without changes
         type: boolean
         default: true
+      dry_run:
+        description: Check sources without DeepSeek, SMTP or history writes
+        type: boolean
+        default: false
   schedule:
     - cron: '17 */6 * * *'
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: ai-deals-monitor
+  group: ${{ (inputs.dry_run || github.ref_name != github.event.repository.default_branch) && format('ai-deals-preview-{0}', github.ref_name) || 'ai-deals-monitor' }}
   cancel-in-progress: false
 jobs:
   monitor:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name == github.event.repository.default_branch && github.event.repository.default_branch || github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - run: python monitor.py
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Install Chromium
+        continue-on-error: true
+        run: python -m playwright install --with-deps chromium
+      - name: Check sources without sending
+        if: inputs.dry_run || github.ref_name != github.event.repository.default_branch
+        run: python monitor.py --dry-run
+      - name: Run monitor
+        id: monitor
+        if: ${{ !inputs.dry_run && github.ref_name == github.event.repository.default_branch }}
+        run: python monitor.py
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
@@ -33,11 +52,21 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
           TEST_EMAIL: ${{ inputs.test_email }}
-      - name: Persist history
+      - name: Persist history and pending candidates
+        if: ${{ !cancelled() && (steps.monitor.outcome == 'success' || steps.monitor.outcome == 'failure') }}
+        env:
+          MONITOR_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if [ -f data/state.json ]; then
-            git add data/state.json
-            git diff --cached --quiet || (git commit -m 'Update monitor history' && git push)
-          fi
+          if [ ! -f data/state.json ]; then exit 0; fi
+          git add data/state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update monitor history'
+          for attempt in 1 2 3; do
+            git fetch origin "$MONITOR_BRANCH"
+            git rebase FETCH_HEAD
+            if git push origin "HEAD:refs/heads/$MONITOR_BRANCH"; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1

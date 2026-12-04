@@ -1,3 +1,19 @@
 # 部署说明
-建议将仓库改为私有。Settings → Secrets and variables → Actions → New repository secret，添加 DEEPSEEK_API_KEY、SMTP_USER、SMTP_PASSWORD、MAIL_TO。Gmail 使用应用专用密码，不是登录密码。其他邮箱可在 Variables 中设置 SMTP_HOST、SMTP_PORT（SSL），以及 DEEPSEEK_MODEL（默认 deepseek-chat，若不可用请改为账户支持的模型）。
-Actions → Monitor → Run workflow，勾选 test_email 可测试邮件。每6小时自动运行，时间可能延迟。首次运行建立基线并报告疑似优惠，后续比较文本变化。无邮件配置时仅预览，不将候选标记为已发送。抓取失败保留旧数据。当前仅静态公开网页，未覆盖登录后专属优惠、社区、动态页面或地区差异。候选需人工核实。
+
+GitHub Actions 继续使用现有 Secrets `DEEPSEEK_API_KEY`、`SMTP_USER`、`SMTP_PASSWORD`、`MAIL_TO`。SMTP 默认使用 Gmail 的 SSL 端口 465。可通过原有 Variables `SMTP_HOST`、`SMTP_PORT` 和 `DEEPSEEK_MODEL` 覆盖默认值。默认分析模型为 [`deepseek-flash`](https://api-docs.deepseek.com/guides/json_mode/)。
+
+**Monitor** 每 6 小时运行一次。北京时间为每天 02:17、08:17、14:17、20:17，实际开始时间由 GitHub 调度。手动运行时，勾选 `dry_run` 可检查来源且跳过 DeepSeek、SMTP 和历史写入。`test_email` 可在没有候选时给现有收件人发送测试邮件，只有默认分支的正常运行会发送邮件。
+
+```sh
+python -m pip install -r requirements.txt
+python -m playwright install chromium
+python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p browser_smoke.py -v
+python monitor.py --dry-run --preview-dir preview
+```
+
+`data/state.json` 保留官网基线、待发送的公开线索和已发送指纹。仓库公开时，这些记录及运行日志也可公开查看。送达指纹保留 180 天，最多 12,000 个。每次最多处理 12 个候选，剩余候选排入后续运行。抓取失败时保留对应网站基线。DeepSeek 不可用时邮件使用本地规则整理线索。SMTP 确认后才记录已提交，若 SMTP 确认后任务中断或历史提交失败，邮件可能重复发送。
+
+订阅源和 API 只看近 7 天的有限条目。同一活动如果换了标题且没有共享链接，可能再次出现。同一链接上对已发活动的修订依赖官网价格基线或后续独立公告。登录后优惠和地区定向优惠可能无法发现。Reddit 数据访问需要获批，Linux DO 条款限制自动监控，X 社交平台未接入。`xAI` 官网新闻仍在来源列表中。
+
+来源说明见 [Hacker News Search API](https://hn.algolia.com/api)、[Forem API](https://developers.forem.com/api/v1)、[Reddit 数据访问政策](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy)和 [Linux DO 使用条款](https://linux.do/tos)。
