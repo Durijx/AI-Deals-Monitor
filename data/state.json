@@ -1,12 +1,17 @@
 {
   "delivered": {
     "05c469ac0f34ba4f6b6cf43f688963eeb48797dffcc48b8abe22985468334c96": "2026-12-04",
+    "1cae3794d05c825adc56e199cb19e5fbaf7116c08c0ac51e965af0844198fa84": "2026-12-05",
+    "21a8f62488d17bfe4378a6b7979674989f8a821d33600a83854c61c54324fb25": "2026-12-05",
     "2d4ca30eff2cb4ce7cd350d514c33f8c2bbacc5075bd2b645e4730af841444c5": "2026-12-04",
     "5b01ef99cef37eb6fd49cb7803f382e6c27d955188803cd7be89d95da1c6d600": "2026-12-04",
     "604038e588090ad37a696f624c8cc17090e7fb2b596b6a4a0412cafa00dbb382": "2026-12-04",
     "613ffa1e59cee63a008b9f7f7e8896c51f01dc6a929074a4cd052b3867c424bf": "2026-12-04",
     "73362793060e8517ac1b6691bcbed37b9604fb58e54fee05e94500e729249aa3": "2026-12-04",
     "85b41b8b1cbb3911ee542e441a8d00a405e80c1ed6451f34af0439db97f275da": "2026-12-04",
+    "87b13a5723e8f05d9f904e2d778f33a4bc7601baa9fd35758dbd0c4d1a18d8b8": "2026-12-05",
+    "88321ea12eb70232e58d3fc5a8f74e815720f943c47435fa4efbd29e2f807d8b": "2026-12-05",
+    "9666763bc52eca29e34b10316b019e899899e0a78df87052328644574272f3d5": "2026-12-05",
     "a78cbc4eeffcc146d26cd2264240087cb3fc9c1a49a55347f38df8555bbccb92": "2026-12-04",
     "c2e7c99fe36d273c209808c72b680c43e46584249c3b6c9bc827287a36bf8fc0": "2026-12-04",
     "e32a9b417653d18bdb2842410fa4b30804dffeea4c28810d312011b55e003e48": "2026-12-04",
@@ -489,41 +494,6 @@
       "keys": [
         "654c7a95c2d915ac0e32ffc93a84ce72d74a64368c5dc436a6320499c5c3756b"
       ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "",
-          "source": "Mistral",
-          "source_type": "official",
-          "title": "Are there discounts for students?",
-          "url": "https://mistral.ai/pricing/"
-        }
-      ],
-      "keys": [
-        "1cae3794d05c825adc56e199cb19e5fbaf7116c08c0ac51e965af0844198fa84"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": true,
-          "detail": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-          "discussion_url": "",
-          "previous": "",
-          "source": "OpenAI News",
-          "source_type": "official",
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ],
-      "keys": [
-        "87b13a5723e8f05d9f904e2d778f33a4bc7601baa9fd35758dbd0c4d1a18d8b8",
-        "88321ea12eb70232e58d3fc5a8f74e815720f943c47435fa4efbd29e2f807d8b"
-      ]
     }
   ],
   "snapshots": {
@@ -829,26 +799,18 @@
       "Verified students can get Mistral Pro for $5.99 / month (normally $14.99)."
     ],
     "https://one.google.com/about/google-ai-plans/": [
-      "$10 in monthly Google Cloud credits from Google Developer Program.",
-      "$40 in monthly Google Cloud credits from Google Developer Program.",
-      "14. Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
-      "And more Enjoy YouTube and YouTube Music ad-free with the YouTube Premium Family plan 12 (availability varies by country ). Unlock Google Health Premium ( /mo value) included for access to health coaching that’s built with Gemini and made for you (eligible device required). 9 Get the Google Home Premium Advanced plan at no cost ($20/mo value), with 24/7 event history, Gemini features, and event descriptions. 10 Cloud storage starting at 20 TB across Gmail, Drive, and Photos. Family sharing with up to five others. Plus other AI benefits across Google products.",
-      "And more Enjoy YouTube with fewer ads, offline, and in the background with the YouTube Premium Lite individual plan 8 (availability varies by country ). Unlock Google Health Premium ( /mo value) included for access to health coaching that’s built with Gemini and made for you (eligible device required). 9 Get the Google Home Premium Standard plan at no cost ($10/mo value), with 30 days of event history and Gemini features. 10 5 TB of cloud storage across Gmail, Drive, and Photos. Family sharing with up to five others. Plus other AI benefits across Google products.",
+      "4. Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
       "Cloud storage $10/mo Included in Pro: 5 TB cloud storage",
       "Cloud storage $10/mo Included in Ultra: 20 TB cloud storage",
-      "Code faster Expanded access to Gemini 4 Neon in Google Antigravity and Google AI Studio. 6 Get expanded access to powerful accelerators and longer runtimes in Google Colab 7 with 200 compute units per month. Supercharge Android development with expanded limits to our best Gemini models for agentic AI-assistance in Android Studio. $10 in monthly Google Cloud credits from Google Developer Program.",
-      "Code faster Higher access to Gemini 4 Neon in Google Antigravity and Google AI Studio. 6 Get higher access to powerful accelerators and longer runtimes in Google Colab 7 with 2,000 compute units per month. Supercharge Android development with higher limits to our best Gemini models for agentic AI‑assistance in Android Studio. $40 in monthly Google Cloud credits from Google Developer Program.",
       "Current separate services $157/mo",
       "Current separate services $59/mo",
-      "Fitness and wellness $10/mo Included in Pro: Google Health Premium 9",
+      "Fitness and wellness $10/mo Included in Pro: Google Health Premium 8",
       "Fitness and wellness $10/mo Included in Ultra: Google Health Premium",
-      "Get ahead this school year with Google AI Pro free for 1 year. Or, upgrade to get AI Pro and YouTube Premium with ad-free videos and music for just $8.99/mo ($35.98/mo when purchased separately). 14",
-      "Get the Google Home Premium Advanced plan at no cost ($20/mo value), with 24/7 event history, Gemini features, and event descriptions. 10",
-      "Get the Google Home Premium Standard plan at no cost ($10/mo value), with 30 days of event history and Gemini features. 10",
+      "Get ahead this school year with Google AI Pro free for 1 year. Or, upgrade to get AI Pro and YouTube Premium with ad-free videos and music for just $8.99/mo ($35.98/mo when purchased separately). 4",
       "Google AI Pro bundle $19.99/mo",
       "Google AI Ultra bundle $99.99/mo",
       "Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits",
-      "Home automation and security $10/mo Included in Pro: Google Home Premium Standard 10",
+      "Home automation and security $10/mo Included in Pro: Google Home Premium Standard 7",
       "Home automation and security $10/mo Included in Ultra: Google Home Premium Advanced",
       "None ($0)",
       "Premium AI chatbots $100/mo Included in Ultra: 5x more Gemini access than Pro",
@@ -859,7 +821,7 @@
       "Premium individual ($15.99)",
       "Student Special Offer and Combined Google and YouTube Offer terms apply. These student offers provide students with discounted pricing and benefits on the Google AI Plus and Google AI Pro plans. Available to eligible students. Verification via SheerID required upon sign-up. Student offers are valid for up to 4 years and may automatically renew at the standard monthly price once student status concludes. Not available on school-issued accounts. Individual use only.",
       "YouTube Premium Family ($26.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $26.99/mo Included in Ultra: YouTube Premium Family",
-      "YouTube Premium Lite ($8.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $8.99/mo Included in Pro: YouTube Premium Lite individual 8 Individual plan selected: Because the YouTube Premium individual plan isn't included in Google AI Pro plans, this spend isn't included in your savings total. Family plan selected: Because the YouTube family plan isn't included in Google AI Pro plans, this spend isn't included in your savings total."
+      "YouTube Premium Lite ($8.99) None ($0) Premium Lite ($8.99) Premium Student ($8.99) Premium individual ($15.99) Premium Family ($26.99) $8.99/mo Included in Pro: YouTube Premium Lite individual 6 Individual plan selected: Because the YouTube Premium individual plan isn't included in Google AI Pro plans, this spend isn't included in your savings total. Family plan selected: Because the YouTube family plan isn't included in Google AI Pro plans, this spend isn't included in your savings total."
     ],
     "https://openai.com/api/pricing/": [
       "$100/month if billed annually. $125/month if billed monthly.",
@@ -872,25 +834,25 @@
       "Yes. Through OpenAI for Nonprofits, nonprofits can now access up to a 75% discount on ChatGPT Business or ChatGPT Enterprise. Contact our sales team⁠ (opens in a new window) to get started."
     ],
     "https://openrouter.ai/models": [
-      "Amazon Ergo Amazon Ergo 1.26T tokens Finance (#39) Programming (#21) Science (#50) Technology (#36) Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it. by amazon Dec 1, 2026 1.05M context $0.85/M input tokens $2.65/M output tokens",
+      "Amazon Ergo Amazon Ergo 30% off 1.8T tokens Finance (#31) Health (#32) Programming (#20) Science (#34) Technology (#31) Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it. by amazon Dec 1, 2026 1.05M context $0.595/M input tokens $1.855/M output tokens",
       "Amazon: Rerank 1.0 Rerank 1.0 Amazon Rerank 1.0 is a text reranking model from Amazon. Given a query and a list of documents, it scores each document for relevance so search and retrieval-augmented generation pipelines can reorder their results. A request can carry up to 1,000 documents. Documents are processed in chunks of 512 tokens. by amazon Dec 3, 2026 $0.001/search",
-      "Black Forest Labs: FLUX 3.1 Image FLUX 3.1 Image 59.9M tokens FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included. by black-forest-labs Dec 3, 2026 from $0.0075/ima",
-      "ByteDance Seed: Seed Audio 1.5 Seed Audio 1.5 490K tokens Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads. by bytedance-seed Dec 2, 2026 from $0.15/minute",
-      "Cohere: Embed English v3 Embed English v3 182K tokens Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
-      "Cohere: Embed Multilingual v3 Embed Multilingual v3 1.78M tokens Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
-      "Fish Audio: S3 Pro (free) S3 Pro (free) Free variant 20.3M tokens S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro. by fish-audio Nov 30, 2026 $0/M input tokens $0/M output tokens",
-      "Fish Audio: Transcribe 2 Pro (free) Transcribe 2 Pro (free) Free variant 82.3M characters Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro. by fish-audio Dec 1, 2026 $0/M input tokens $0/M output tokens",
-      "LiquidAI: d1.3-ultra d1.3-ultra 32.6B tokens Trivia (#38) d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making. by liquid Nov 30, 2026 $0.042/M input tokens $0/M output tokens",
-      "Microsoft: Azure LLM Speech Azure LLM Speech 452M characters Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists. by microsoft Dec 2, 2026 $0.36/hour",
-      "MiniMax: MiniMax M4 MiniMax M4 289B tokens MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled. by minimax Dec 3, 2026 1M context $0.80/M input tokens $3.10/M output tokens",
-      "Qwen: Qwen-Audio-3.1-TTS Flash Qwen-Audio-3.1-TTS Flash 9.93M tokens Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants. by qwen Dec 2, 2026 $0.23/M input tokens $1.87/M output tokens",
-      "Qwen: Qwen-Audio-3.1-TTS Plus Qwen-Audio-3.1-TTS Plus 1.07M tokens Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications. by qwen Dec 2, 2026 $30/M characters",
-      "Qwen: Qwen4 35B A3B Qwen4 35B A3B 3.7B tokens Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off. by qwen Dec 4, 2026 1.05M context $0.04/M input tokens $0.30/M output tokens",
-      "Recraft: Recraft V2 Recraft V2 1.77M tokens Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following image_config parameters: style (applies an artistic style), rgb_colors (sets a color palette), and background_rgb_color (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported. by recraft Dec 3, 2026 $0.022/image",
-      "Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 59.6B tokens Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
+      "Black Forest Labs: FLUX 3.1 Image FLUX 3.1 Image 158M tokens FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included. by black-forest-labs Dec 3, 2026 from $0.0075/imag",
+      "ByteDance Seed: Seed Audio 1.5 Seed Audio 1.5 708K tokens Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads. by bytedance-seed Dec 2, 2026 from $0.15/minute",
+      "Cohere: Embed English v3 Embed English v3 1.55M tokens Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
+      "Cohere: Embed Multilingual v3 Embed Multilingual v3 56.2M tokens Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint. by cohere Dec 3, 2026 $0.10/M tokens",
+      "Fish Audio: S3 Pro (free) S3 Pro (free) Free variant 39.3M tokens S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro. by fish-audio Nov 30, 2026 $0/M input tokens $0/M output tokens",
+      "Fish Audio: Transcribe 2 Pro (free) Transcribe 2 Pro (free) Free variant 141M characters Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro. by fish-audio Dec 1, 2026 $0/M input tokens $0/M output tokens",
+      "Microsoft: Azure LLM Speech Azure LLM Speech 454M characters Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists. by microsoft Dec 2, 2026 $0.36/hour",
+      "MiniMax: MiniMax M4 MiniMax M4 522B tokens Technology (#50) MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled. by minimax Dec 3, 2026 1M context $0.80/M input tokens $3.10/M output tokens",
+      "Qwen: Qwen-Audio-3.1-TTS Flash Qwen-Audio-3.1-TTS Flash 10.8M tokens Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants. by qwen Dec 2, 2026 $0.23/M input tokens $1.87/M output tokens",
+      "Qwen: Qwen-Audio-3.1-TTS Plus Qwen-Audio-3.1-TTS Plus 1.44M tokens Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications. by qwen Dec 2, 2026 $30/M characters",
+      "Qwen: Qwen4 35B A3B Qwen4 35B A3B 165B tokens Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off. by qwen Dec 4, 2026 1.05M context $0.04/M input tokens $0.30/M output tokens",
+      "Recraft: Recraft V2 Recraft V2 7.77M tokens Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following image_config parameters: style (applies an artistic style), rgb_colors (sets a color palette), and background_rgb_color (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported. by recraft Dec 3, 2026 $0.022/image",
+      "Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 102B tokens Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
       "Recursive: Flint Latest (free) Flint Latest (free) Free variant This model always redirects to the latest model in the Flint family. by recursive Dec 2, 2026 262K context $0/M input tokens $0/M output tokens",
-      "ScaleDown: Toolcall (free) Toolcall (free) Free variant 284B tokens Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported. by scaledown Dec 1, 2026 1M context $0/M input tokens $0/M output tokens",
-      "Z.ai: GLM 5.4 GLM 5.4 488B tokens Programming (#32) Science (#49) Technology (#28) GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. by z-ai Dec 2, 2026 1.05M context $1.20/M input tokens $4/M output tokens"
+      "ScaleDown: Toolcall (free) Toolcall (free) Free variant 374B tokens Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported. by scaledown Dec 1, 2026 1M context $0/M input tokens $0/M output tokens",
+      "Tinsel Alpha Tinsel Alpha 86.9B tokens Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a larger reasoning model make the plan and use Tinsel Alpha to carry out the individual steps. Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or provider. Prompts and completions may be retained by the provider but are not used for training; all other use is governed by the Stealth Model Terms . by stealth Dec 4, 2026 1.05M context $0/M input tokens $0/M output tokens",
+      "Z.ai: GLM 5.4 GLM 5.4 697B tokens Academia (#50) Programming (#28) Roleplay (#42) Science (#42) Technology (#26) GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. by z-ai Dec 2, 2026 1.05M context $1.20/M input tokens $4/M output tokens"
     ],
     "https://platform.minimax.io/docs/pricing/overview": [
       "3-month Subscription (10% off) $13.5 $81 $267 $672 $2,697 /",
