@@ -17,3 +17,9 @@ python monitor.py --dry-run --preview-dir preview
 订阅源和 API 只看近 7 天的有限条目。同一活动如果换了标题且没有共享链接，可能再次出现。同一链接上对已发活动的修订依赖官网价格基线或后续独立公告。登录后优惠和地区定向优惠可能无法发现。Reddit 数据访问需要获批，Linux DO 条款限制自动监控，X 社交平台未接入。`xAI` 官网新闻仍在来源列表中。
 
 来源说明见 [Hacker News Search API](https://hn.algolia.com/api)、[Forem API](https://developers.forem.com/api/v1)、[Reddit 数据访问政策](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy)和 [Linux DO 使用条款](https://linux.do/tos)。
+
+### OpenRouter
+
+价格来自 [Models API](https://openrouter.ai/docs/api/api-reference/models/list-all-models-and-their-properties)，公开请求使用 `output_modalities=all`。首次成功只记录价格，之后按完整模型 ID、计费项、适用阶梯及前后费率识别降价。不同项目分别报告，单项下降不代表总费用一定下降。输入、输出、缓存、图像等字段的单位因模型而异，邮件保留接口单项费率。
+
+免费变体或标价全零的普通文本模型只有在价格完整时才报告。单看视频等媒体模型的输入输出价格无法确认免费。未公开的专用费率、暂缺或无法识别的价格不参与比较。缺失的模型和费率保留上次有效值。官网模型页单独提取明确的优惠文字。接口失败时保留对应基线，其他来源继续运行。

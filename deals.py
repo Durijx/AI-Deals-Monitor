@@ -68,8 +68,11 @@ class Evidence:
     previous: str = ""
     article: bool = False
     discussion_url: str = ""
+    price_key: str = ""
 
     def keys(self):
+        if self.price_key:
+            return {self.price_key}
         title = normalize(self.title).strip(".!?。！？")
         if self.article:
             return {fingerprint("article", canonical_url(self.url)), fingerprint("headline", title)}

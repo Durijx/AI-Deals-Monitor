@@ -66,6 +66,8 @@ def paired_prices(entry):
 
 
 def is_discount_evidence(entry):
+    if entry.detail == "openrouter_free" and entry.price_key:
+        return True
     if not entry.article and entry.detail in {"added", "removed"}:
         return False
     if entry.previous:
@@ -76,6 +78,8 @@ def is_discount_evidence(entry):
 
 def fallback(item):
     entry = preferred_evidence(item)
+    if entry.detail == "openrouter_free" and entry.price_key:
+        return Analysis("promotion", "normal", "模型当前标价为零，请核对调用限额和适用条件。", new_price="$0")
     if entry.previous:
         old, new, discount = paired_prices(entry)
         tier = "high" if discount and Decimal(discount.split("%")[0]) >= 40 else "info"

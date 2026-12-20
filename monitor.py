@@ -6,6 +6,7 @@ from pathlib import Path
 
 from collectors import SourceError, collect_feed, collect_page
 from deals import State, page_changes
+from openrouter import collect_prices, merge_prices, offer_lines, price_changes
 from reporting import BATCH_SIZE, analyze, fallback, is_discount_evidence, render_digest, send_digest
 
 
@@ -22,7 +23,21 @@ def run(sources, state_path, *, now=None, dry_run=False, test_email=False, disco
     for source in sources:
         name, url = source["name"], source["url"]
         try:
-            if source.get("kind", "html") == "html":
+            kind = source.get("kind", "html")
+            if kind == "openrouter":
+                previous = state.snapshots.get(url)
+                prices = collect_prices(source)
+                changes.extend(price_changes(previous, prices))
+                state.snapshots[url] = merge_prices(previous, prices)
+                method, count = kind, len(prices)
+            elif kind == "openrouter_offers":
+                method, lines = collect_page(source)
+                current = offer_lines(lines)
+                previous = offer_lines(state.snapshots.get(url, []))
+                changes.extend(current[key] for key in sorted(current.keys() - previous.keys()))
+                state.snapshots[url] = [current[key].title for key in sorted(current)]
+                count = len(current)
+            elif kind == "html":
                 method, lines = collect_page(source)
                 changes.extend(page_changes(source, state.snapshots.get(url), lines))
                 state.snapshots[url] = lines

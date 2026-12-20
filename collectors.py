@@ -115,7 +115,7 @@ def collect_page(source, *, static=static_page, render=rendered_page):
     return "dynamic", extract_lines(render(source["url"]))
 
 
-def fetch_bytes(url, params=None, accept="*/*"):
+def fetch_bytes(url, params=None, accept="*/*", *, max_bytes=MAX_FEED_BYTES):
     import requests
 
     def request():
@@ -125,7 +125,7 @@ def fetch_bytes(url, params=None, accept="*/*"):
             body = bytearray()
             for chunk in response.iter_content(32_768):
                 body.extend(chunk)
-                if len(body) > MAX_FEED_BYTES:
+                if len(body) > max_bytes:
                     raise SourceError("feed exceeds size limit")
             return bytes(body)
 
