@@ -8,15 +8,20 @@
     "1a4fd8ae3bc38c14744833348b72029a294200319c50655de4f142c502d7d782": "2026-12-16",
     "1cae3794d05c825adc56e199cb19e5fbaf7116c08c0ac51e965af0844198fa84": "2026-12-05",
     "1e2ab82f6ec3e3a1339c4fbf2a9727042f806dee5b605a5da28a19403a773edd": "2026-12-08",
+    "1f71d1451c542be127b00de8b5df455cb3e8a527810c41765343e8eb72d0465f": "2026-12-21",
     "21a8f62488d17bfe4378a6b7979674989f8a821d33600a83854c61c54324fb25": "2026-12-05",
     "21be1d8161549aaf79b10c68667f3fcae74b31f8be3f9102beb19e4e935e47bb": "2026-12-17",
     "2a7a320596aaf30d3c674e7d6c76a0a99689df2c1ed2480c9372cb43bdac20d7": "2026-12-19",
     "2c29e54c3bbbc02d2527bb2df0ecc2a14365ad56cb6a93645c5d0006c7aa2d3e": "2026-12-11",
     "2d4ca30eff2cb4ce7cd350d514c33f8c2bbacc5075bd2b645e4730af841444c5": "2026-12-04",
+    "3112a31460edddbdf74ed53d81d0eec36376c61f0932aa27ddb3afd87f5cc95e": "2026-12-21",
     "34b229b33dd64b90daf268daf98b97981b4f920a07d2a66fbdbaa4f837ee9106": "2026-12-15",
     "39bfb7be4a32cbb956b2b29fb249bff9dafacef73c146604db3f17a34429587f": "2026-12-11",
+    "3f0ed6159939fa870b5b6a7239b34e4fd5e765fbee163ac0ca5e710e96632280": "2026-12-21",
+    "49b963b681c27a840d1f005edb85ae5e32277bbd459ecb52305ee313d6da6ccf": "2026-12-21",
     "52a87d58cb450140e83cb89fb2d738cea3824071cb77e14fb30260cf8a298ea4": "2026-12-18",
     "57fd19e927911f5518af509779baca27adf62a72718baa334e965eb912f04863": "2026-12-19",
+    "58d8278b9cf0d52c95e2c944f54e79d3a6613bbe30999ad95e8ae0003747e42c": "2026-12-21",
     "5b01ef99cef37eb6fd49cb7803f382e6c27d955188803cd7be89d95da1c6d600": "2026-12-04",
     "5c4c33209e8349c18fe5a4bcb05f332ced22a4f0b51b23ae90681ae54a983cdf": "2026-12-11",
     "5fbe373d656e75a9b152bbbadb2a0a877ef7e97c6c8d02d2134686af5bc97f46": "2026-12-12",
@@ -24,6 +29,7 @@
     "613ffa1e59cee63a008b9f7f7e8896c51f01dc6a929074a4cd052b3867c424bf": "2026-12-04",
     "655b9ba1bffb1ecb675281caadf698ec1087cd806b204461c65ef1161e8f713f": "2026-12-16",
     "68423659352587c02181542d6e17464d9ae49e184bd184baf55f2d6ecdc77bb4": "2026-12-12",
+    "6d9184f4d10e140a962a1bbd0ddc910a9fcbea1308f8c74e7d7a4894688bf55b": "2026-12-21",
     "724f5105758cf3f76c3c8341ef10319e5782d84a0602651a3b7aeb36f65e6fc4": "2026-12-15",
     "73362793060e8517ac1b6691bcbed37b9604fb58e54fee05e94500e729249aa3": "2026-12-04",
     "7ea1cc5e09f0507d76392234531b0a4f85522155b4b4eaab018fe4e10742bc78": "2026-12-10",
@@ -34,19 +40,25 @@
     "88321ea12eb70232e58d3fc5a8f74e815720f943c47435fa4efbd29e2f807d8b": "2026-12-05",
     "893ca53853c1db1ef72df67c1b8b10c1b6e4e4b8cd999575b5a6bcebe0beb9f3": "2026-12-15",
     "8e2193b64870d24c8cdee7dbfe8a4c6c77b007d9a9f31b5882904a0ce6d3b9f1": "2026-12-17",
+    "92eb2ec18bbb9e680c2bf798afb3ea6f1fe548f0ed4d81c6209d30e274ff2eec": "2026-12-21",
     "9666763bc52eca29e34b10316b019e899899e0a78df87052328644574272f3d5": "2026-12-05",
     "96f04d3117032d8bea9ba22adc73520c708bbecb4ac186024f1e3d47282c98ca": "2026-12-19",
     "980f23786043769b1be7c3c030fe3f3dc8354d1632ec974a6ce83f1548f73149": "2026-12-12",
     "9d2682357dc7a395228711a7825754e2d24c1a90ea60c62d7a6f1122fe895771": "2026-12-13",
+    "a1c5c2014a8b57c5287ada7e2dc8ac78546dd381450762dfaccb2344528f2c8d": "2026-12-21",
+    "a4771eaa35b4a3788d2f8ee7e0c98987ddbd508650fab003f2c1145409df0e2c": "2026-12-21",
     "a5533388b9e7e9f6cd45275fc0fab349d51c3c37bb30eea75611ddd8756e2ef0": "2026-12-13",
     "a589317e98fba7e061983a49240f4441e299f3b5ba5a75f1dfcdb7859554a2a3": "2026-12-10",
     "a78cbc4eeffcc146d26cd2264240087cb3fc9c1a49a55347f38df8555bbccb92": "2026-12-04",
     "b10991eab890eb037a21a47f071cd99ccf9e94e5649e17bf97eabeef1a7068e4": "2026-12-08",
     "bcf67c15a5e26753a931b7341265112faf7dcd23b8a631ffe76b1be653808282": "2026-12-16",
     "bcfe95740081181cbec521ae32328a77d2d6932b5a6e2946d1dcfebedd1e5093": "2026-12-12",
+    "c04433cffa5da75ceff54fea95cea7659c4c9d414ac2bef1e0e75af7a1f1eaa0": "2026-12-21",
     "c1c52f8fab14257d25748d92a610fee2f70755a55a46df7b11c9ac1d8a9e22c5": "2026-12-13",
+    "c26989a7b068d4c40c2cb9acb9e93261b410ffe0e7247e7660f1553e78dfca14": "2026-12-21",
     "c2e7c99fe36d273c209808c72b680c43e46584249c3b6c9bc827287a36bf8fc0": "2026-12-04",
     "ccad88c706adbaabdb99a9d7cbe6ce47af5eec956118e278e3f4f3a9f7d27fc8": "2026-12-19",
+    "d0a83558937eb3eafff72ab236bdf91da617a2a4d0b9b6f7a2401f8d8ead8794": "2026-12-21",
     "d5c9410cab87da05c9cc4534618cf9d5bb6e0b16aed603463bab5629a6ca311f": "2026-12-14",
     "e23c0a81305981ef68e458f430762ebe362415bba1f7dd1550da452702cc29a4": "2026-12-18",
     "e32a9b417653d18bdb2842410fa4b30804dffeea4c28810d312011b55e003e48": "2026-12-04",
@@ -58,7 +70,81 @@
     "f8674aa91e72ac47bffe354c50482b949b03c363acef011b312a52f895150446": "2026-12-06",
     "f991becd69fce0cead99ad408b8067e4f2ad37c3d6a4b1ad05308c3879219962": "2026-12-18"
   },
-  "pending": [],
+  "pending": [
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "qwen/qwen3.8-27b:tee · input_cache_read 单项费率（美元/API 计费单位） $0.0000000204",
+          "price_key": "26c4723f4c4da8a583ab5f0360ebe6f79fb76a8e5ae3040fb9dd9c4b43328c68",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "qwen/qwen3.8-27b:tee · input_cache_read 单项费率（美元/API 计费单位） $0.00000001632",
+          "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee"
+        }
+      ],
+      "keys": [
+        "26c4723f4c4da8a583ab5f0360ebe6f79fb76a8e5ae3040fb9dd9c4b43328c68"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "qwen/qwen3.8-27b:tee · prompt 单项费率（美元/API 计费单位） $0.000000075",
+          "price_key": "8ced2ffcb8a4f56f577efd73aa26fffa25ce3173d6d9904764c3496ec9c65838",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "qwen/qwen3.8-27b:tee · prompt 单项费率（美元/API 计费单位） $0.00000004",
+          "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee"
+        }
+      ],
+      "keys": [
+        "8ced2ffcb8a4f56f577efd73aa26fffa25ce3173d6d9904764c3496ec9c65838"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "",
+          "price_key": "",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "50% off Mistral 5 Flash & Mistral 5 Nano — exclusive on OpenRouter through Dec 31.",
+          "url": "https://openrouter.ai/models"
+        }
+      ],
+      "keys": [
+        "e82c303ae6eed2fb041c88c19834d2fa6397cb1238fff8de8d85e64f8293425b"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": true,
+          "detail": "",
+          "discussion_url": "https://news.ycombinator.com/item?id=50995838",
+          "previous": "",
+          "price_key": "",
+          "source": "Hacker News · AI discounts",
+          "source_type": "community",
+          "title": "Discounted AI Models",
+          "url": "https://www.canrouter.ai/discounted-models"
+        }
+      ],
+      "keys": [
+        "91c6c975e66f88ab02dde2444558d6bfeeeab91dbce21e1152c6d348a276eba0",
+        "ad840cf2010fb1bf9bbc83cadfa46ec81e5e8844daed0d8fac10a9e2aab63075"
+      ]
+    }
+  ],
   "snapshots": {
     "https://ai.google.dev/gemini-api/docs/pricing": [
       "* Billing is based on emitted video output tokens at 240 tokens per frame ( 5,760 tokens per second at 24 fps ), with 48 kHz stereo audio bundled into the video token rate. Under Standard pricing ( $17.50 per 1M video output tokens), this equates to an effective rate of approximately $0.10 per second ( ~$6.05 per minute). Always call complete() to end an active session and stop billing. Genie 4 does not support the Free tier, Batch API, Flex inference, or Priority inference.",
@@ -75,7 +161,6 @@
       "* Image output is priced at $30 per 1,000,000 tokens. Output images up to 1024x1024px consume 1290 tokens and are equivalent to $0.039 per image.",
       "* Image output is priced at $60 per 1,000,000 tokens. Output images at 0.5K (512px) consume 747 tokens and are equivalent to $0.045 per image. Output images at 1K (1024x1024px) consume 1120 tokens and are equivalent to $0.067 per image. Output images at 2K (2048x2048px) consume 1680 tokens and are equivalent to $0.101 per image. Output images at 4K (4096x4096px) consume 2520 tokens and are equivalent to $0.151 per image.",
       "** Image output is priced at $120 per 1,000,000 tokens. Output images from 1024x1024px (1K) and up to 2048x2048px (2K) consume 1120 tokens and are equivalent to $0.134 per image. Output images up to 4096x4096px (4K) consume 2000 tokens and are equivalent to $0.24 per image.",
-      "A lower standby rate ($0.02 per minute) is coming soon. You'll be able to opt in with an idle timeout: after the conversation has been quiet for that long, the session enters standby, and it wakes automatically when the user speaks or your app sends input. Standby will launch for WebRTC first, followed by WebSocket.",
       "Audio input price Free of charge $6.50 ($0.00016 per second)",
       "Context caching (thinking input) Free of charge $0.075 per 1M tokens (implicit caching only, 95% discount)",
       "Context caching price Free of charge $0.0375 (text) $0.15 (audio) $0.05 (image/video) Implicit caching only (95% discount; explicit caching is not supported).",
@@ -176,8 +261,9 @@
       "Output price Not available $9.00 (text) $17.50 (video, audio included) *",
       "Session time: audio + video (1 FPS) Free of charge $0.105 per minute, billed per second ($0.09 audio + $0.015 video) *",
       "Session time: audio Free of charge $0.09 per minute, billed per second *",
-      "Session time: standby Not available $0.02 per minute (coming soon; see Standby billing )",
+      "Session time: standby Not available $0.02 per minute (see Standby billing )",
       "Setup fails (capacity, auth, or invalid request) $0",
+      "Standby bills an idle session at a lower rate ($0.02 per minute). To opt in, set generation_config.audio_config.standby_config.idle_timeout_seconds (5 to 60 seconds). After the conversation has been quiet for that long, the session enters standby and emits media.standby . It wakes automatically and emits media.active when the user speaks or your app sends input. Standby is available for WebRTC sessions, with WebSocket support to follow.",
       "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). You can opt out of cache writes ahead of time. See Upcoming Gemini 4 caching and pricing changes .",
       "Text input price Free of charge $0.20",
       "Text output is priced at $2.50 per 1M tokens ($1.25 per 1M tokens for Batch and Flex, and $4.50 per 1M tokens for Priority).",
@@ -726,6 +812,14 @@
         "prompt": "0.000002",
         "web_search": "0.01"
       },
+      "anthropic/claude-opus-5.6": {
+        "completion": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000005",
+        "input_cache_write_1h": "0.000008",
+        "prompt": "0.000004",
+        "web_search": "0.01"
+      },
       "anthropic/claude-opus-5:batch": {
         "completion": "0.0000125",
         "input_cache_read": "0.00000025",
@@ -780,6 +874,14 @@
         "input_cache_write": "0.00000125",
         "input_cache_write_1h": "0.000002",
         "prompt": "0.000001",
+        "web_search": "0.01"
+      },
+      "anthropic/claude-sonnet-5.6": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "input_cache_write_1h": "0.000004",
+        "prompt": "0.000002",
         "web_search": "0.01"
       },
       "anthropic/claude-sonnet-5:batch": {
@@ -984,8 +1086,8 @@
         "prompt": "0.00000015"
       },
       "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-        "completion": "0.0000009",
-        "prompt": "0.0000002"
+        "completion": "0.00000045",
+        "prompt": "0.0000001"
       },
       "cohere/command-a": {
         "completion": "0.00001",
@@ -1125,9 +1227,9 @@
         "prompt": "0.0000002156"
       },
       "deepseek/deepseek-v4-pro": {
-        "completion": "0.0000015082",
-        "input_cache_read": "0.0000002",
-        "prompt": "0.000000881228"
+        "completion": "0.0000015099",
+        "input_cache_read": "0.00000021",
+        "prompt": "0.00000074543"
       },
       "deepseek/deepseek-v4-pro-0813": {
         "completion": "0.00000198",
@@ -1135,9 +1237,9 @@
         "prompt": "0.00000066"
       },
       "deepseek/deepseek-v4.1-flash": {
-        "completion": "0.00000048",
-        "input_cache_read": "0.000000018",
-        "prompt": "0.00000005"
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002",
+        "prompt": "0.00000013"
       },
       "deepseek/deepseek-v4.1-flash-1017": {
         "completion": "0.000000294",
@@ -1160,7 +1262,7 @@
         "prompt": "0.000000034"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
-        "completion": "0.0000002",
+        "completion": "0.000000196",
         "input_cache_read": "0.000000002",
         "prompt": "0.000000045"
       },
@@ -1217,6 +1319,10 @@
       "elevenlabs/scribe-v2-medical": {
         "completion": "0",
         "prompt": "0.0000611111111111"
+      },
+      "elevenlabs/scribe-v3": {
+        "completion": "0",
+        "prompt": "0.0000555555555556"
       },
       "elorian/glimpse": {
         "completion": "0.000003",
@@ -1766,19 +1872,19 @@
         "prompt": "0.00000005"
       },
       "google/gemma-3-27b-it": {
-        "completion": "0.00000045",
+        "completion": "0.00000016",
         "input_cache_read": "0.00000004",
         "prompt": "0.00000008"
       },
       "google/gemma-3-4b-it": {
-        "completion": "0.00000005",
+        "completion": "0.0000001",
         "input_cache_read": "0.00000002",
-        "prompt": "0.00000004"
+        "prompt": "0.00000005"
       },
       "google/gemma-4-26b-a4b-it": {
-        "completion": "0.00000016875",
-        "input_cache_read": "0.000000028125",
-        "prompt": "0.00000005625"
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875",
+        "prompt": "0.00000006375"
       },
       "google/gemma-4-26b-a4b-it:free": {
         "completion": "0",
@@ -2307,11 +2413,19 @@
         "completion": "0",
         "prompt": "0.0000291667"
       },
+      "mistralai/voxtral-mini-transcribe-3-1": {
+        "completion": "0",
+        "prompt": "0.0000583333"
+      },
       "mistralai/voxtral-mini-tts-2603": {
         "completion": "0",
         "prompt": "0.000016"
       },
       "mistralai/voxtral-mini-tts-3-0": {
+        "completion": "0",
+        "prompt": "0.000013"
+      },
+      "mistralai/voxtral-mini-tts-3-1": {
         "completion": "0",
         "prompt": "0.000013"
       },
@@ -2330,6 +2444,14 @@
         "prompt": "0.0000666667"
       },
       "mistralai/voxtral-small-transcribe-3-0:batch": {
+        "completion": "0",
+        "prompt": "0.0000333333"
+      },
+      "mistralai/voxtral-small-transcribe-3-1": {
+        "completion": "0",
+        "prompt": "0.0000666667"
+      },
+      "mistralai/voxtral-small-transcribe-3-1:batch": {
         "completion": "0",
         "prompt": "0.0000333333"
       },
@@ -2374,9 +2496,9 @@
         "prompt": "0.0000166667"
       },
       "moonshotai/kimi-k2.5": {
-        "completion": "0.0000025",
-        "input_cache_read": "0.00000015",
-        "prompt": "0.0000005"
+        "completion": "0.000003",
+        "input_cache_read": "0.0000001",
+        "prompt": "0.0000006"
       },
       "moonshotai/kimi-k2.6": {
         "completion": "0.00000341",
@@ -2394,14 +2516,19 @@
         "prompt": "0.000000192"
       },
       "moonshotai/kimi-k3.1-pro": {
-        "completion": "0.0000081",
-        "input_cache_read": "0.000000155",
-        "prompt": "0.000000207"
+        "completion": "0.000008991",
+        "input_cache_read": "0.00000017205",
+        "prompt": "0.0000002298"
       },
       "moonshotai/kimi-k3.1-pro:batch": {
         "completion": "0.000005583",
         "input_cache_read": "0.0000001",
         "prompt": "0.000000372"
+      },
+      "moonshotai/kimi-k3.1-pro:tee": {
+        "completion": "0.00002",
+        "input_cache_read": "0.0000004",
+        "prompt": "0.000004"
       },
       "moonshotai/kimi-k3:batch": {
         "completion": "0.0000114",
@@ -2502,9 +2629,9 @@
         "prompt": "0"
       },
       "nvidia/nemotron-3.5-lightning": {
-        "completion": "0.000000096",
-        "input_cache_read": "0.00000001",
-        "prompt": "0.00000002"
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000005",
+        "prompt": "0.000000025"
       },
       "nvidia/nemotron-3.5-lightning:free": {
         "completion": "0",
@@ -3195,6 +3322,16 @@
         "prompt@272000": "0.000008",
         "web_search": "0.01"
       },
+      "openai/gpt-6.2-cyber": {
+        "completion": "0.0002",
+        "completion@272000": "0.0003",
+        "input_cache_read": "0.000002",
+        "input_cache_read@272000": "0.000004",
+        "input_cache_write": "0.00005",
+        "input_cache_write@272000": "0.0001",
+        "prompt": "0.00004",
+        "prompt@272000": "0.00008"
+      },
       "openai/gpt-6.2-sol": {
         "completion": "0.00001",
         "completion@272000": "0.000015",
@@ -3587,8 +3724,9 @@
         "prompt": "0.00000012"
       },
       "qwen/qwen3-235b-a22b-2507": {
-        "completion": "0.00000055",
-        "prompt": "0.00000009"
+        "completion": "0.0000008",
+        "input_cache_read": "0.00000005",
+        "prompt": "0.00000014"
       },
       "qwen/qwen3-30b-a3b": {
         "completion": "0.0000005",
@@ -3702,9 +3840,9 @@
         "prompt": "0.00000045"
       },
       "qwen/qwen3.5-9b": {
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765",
-        "prompt": "0.000000085"
+        "completion": "0.000000119",
+        "input_cache_read": "0.000000073",
+        "prompt": "0.000000081"
       },
       "qwen/qwen3.5-flash-02-23": {
         "completion": "0.00000026",
@@ -3805,9 +3943,9 @@
         "prompt": "0.00000016"
       },
       "qwen/qwen3.8-27b:tee": {
-        "completion": "0.00000156",
-        "input_cache_read": "0.0000000204",
-        "prompt": "0.000000075"
+        "completion": "0.00000125",
+        "input_cache_read": "0.00000001632",
+        "prompt": "0.00000004"
       },
       "qwen/qwen3.8-flash": {
         "completion": "0.00000047",
@@ -4146,6 +4284,12 @@
         "completion": "0",
         "prompt": "0.000014"
       },
+      "subquadratic/subq-savant-1.5": {
+        "completion": "0.00000025",
+        "image_token": "0.0000001",
+        "input_cache_read": "0.000000005",
+        "prompt": "0.00000005"
+      },
       "tencent/hy-image-v3.5-preview": {
         "completion": "0",
         "image_output": "0.0000016",
@@ -4221,6 +4365,11 @@
         "completion": "0.0000005",
         "input_cache_read": "0.00000003",
         "prompt": "0.00000015"
+      },
+      "thinkingmachines/inkling-2-small:tee": {
+        "completion": "0.000001",
+        "input_cache_read": "0.00000003",
+        "prompt": "0.0000003"
       },
       "thinkingmachines/inkling-small": {
         "completion": "0.0000012",
@@ -4450,9 +4599,9 @@
         "prompt": "0.00000062"
       },
       "z-ai/glm-5.3": {
-        "completion": "0.0000014",
-        "input_cache_read": "0.0000000689",
-        "prompt": "0.0000000697"
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765",
+        "prompt": "0.0000000774"
       },
       "z-ai/glm-5.3-flash": {
         "completion": "0.000000184",
@@ -4492,6 +4641,11 @@
       "z-ai/glm-5.3:free": {
         "completion": "0",
         "prompt": "0"
+      },
+      "z-ai/glm-5.3:tee": {
+        "completion": "0.00000575",
+        "input_cache_read": "0.00000045",
+        "prompt": "0.0000018"
       },
       "z-ai/glm-5.4": {
         "completion": "0.0000044",
@@ -4634,9 +4788,14 @@
         "prompt": "0.00000185"
       },
       "~moonshotai/kimi-pro-latest": {
-        "completion": "0.0000081",
-        "input_cache_read": "0.000000155",
-        "prompt": "0.000000207"
+        "completion": "0.000008991",
+        "input_cache_read": "0.00000017205",
+        "prompt": "0.0000002298"
+      },
+      "~moonshotai/kimi-pro-latest:tee": {
+        "completion": "0.00002",
+        "input_cache_read": "0.0000004",
+        "prompt": "0.000004"
       },
       "~openai/gpt-astra-latest": {
         "completion": "0.00004",
@@ -4743,12 +4902,17 @@
       "~z-ai/glm-latest:free": {
         "completion": "0",
         "prompt": "0"
+      },
+      "~z-ai/glm-latest:tee": {
+        "completion": "0.00000575",
+        "input_cache_read": "0.00000045",
+        "prompt": "0.0000018"
       }
     },
     "https://openrouter.ai/models": [
+      "50% off Mistral 5 Flash & Mistral 5 Nano — exclusive on OpenRouter through Dec 31.",
       "Mistral: Mistral 5 Flash Mistral 5 Flash 50% off",
-      "Mistral: Mistral 5 Nano Mistral 5 Nano 50% off",
-      "TypeSafe: Jev 1.16 Jev 1.16 50% off"
+      "Mistral: Mistral 5 Nano Mistral 5 Nano 50% off"
     ],
     "https://platform.minimax.io/docs/pricing/overview": [
       "3-month Subscription (10% off) $13.5 $81 $267 $672 $2,697 /",
