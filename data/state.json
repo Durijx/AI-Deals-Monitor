@@ -11,6 +11,7 @@
     "1f71d1451c542be127b00de8b5df455cb3e8a527810c41765343e8eb72d0465f": "2026-12-21",
     "21a8f62488d17bfe4378a6b7979674989f8a821d33600a83854c61c54324fb25": "2026-12-05",
     "21be1d8161549aaf79b10c68667f3fcae74b31f8be3f9102beb19e4e935e47bb": "2026-12-17",
+    "26c4723f4c4da8a583ab5f0360ebe6f79fb76a8e5ae3040fb9dd9c4b43328c68": "2026-12-22",
     "2a7a320596aaf30d3c674e7d6c76a0a99689df2c1ed2480c9372cb43bdac20d7": "2026-12-19",
     "2c29e54c3bbbc02d2527bb2df0ecc2a14365ad56cb6a93645c5d0006c7aa2d3e": "2026-12-11",
     "2d4ca30eff2cb4ce7cd350d514c33f8c2bbacc5075bd2b645e4730af841444c5": "2026-12-04",
@@ -18,6 +19,7 @@
     "34b229b33dd64b90daf268daf98b97981b4f920a07d2a66fbdbaa4f837ee9106": "2026-12-15",
     "39bfb7be4a32cbb956b2b29fb249bff9dafacef73c146604db3f17a34429587f": "2026-12-11",
     "3f0ed6159939fa870b5b6a7239b34e4fd5e765fbee163ac0ca5e710e96632280": "2026-12-21",
+    "4575d2cab001a2075d006f595bbc28e448b4b7571e1e4f2d216db31ebc2b06db": "2026-12-22",
     "49b963b681c27a840d1f005edb85ae5e32277bbd459ecb52305ee313d6da6ccf": "2026-12-21",
     "52a87d58cb450140e83cb89fb2d738cea3824071cb77e14fb30260cf8a298ea4": "2026-12-18",
     "57fd19e927911f5518af509779baca27adf62a72718baa334e965eb912f04863": "2026-12-19",
@@ -27,8 +29,10 @@
     "5fbe373d656e75a9b152bbbadb2a0a877ef7e97c6c8d02d2134686af5bc97f46": "2026-12-12",
     "604038e588090ad37a696f624c8cc17090e7fb2b596b6a4a0412cafa00dbb382": "2026-12-04",
     "613ffa1e59cee63a008b9f7f7e8896c51f01dc6a929074a4cd052b3867c424bf": "2026-12-04",
+    "6433e9592de3418496bb437fec737f61167eeb55d16bc43f0580960c6b92bef2": "2026-12-22",
     "655b9ba1bffb1ecb675281caadf698ec1087cd806b204461c65ef1161e8f713f": "2026-12-16",
     "68423659352587c02181542d6e17464d9ae49e184bd184baf55f2d6ecdc77bb4": "2026-12-12",
+    "69f0c3a13533d7e38f6c11e097901878d5b1803c6b7cf77682978ffc70388418": "2026-12-22",
     "6d9184f4d10e140a962a1bbd0ddc910a9fcbea1308f8c74e7d7a4894688bf55b": "2026-12-21",
     "724f5105758cf3f76c3c8341ef10319e5782d84a0602651a3b7aeb36f65e6fc4": "2026-12-15",
     "73362793060e8517ac1b6691bcbed37b9604fb58e54fee05e94500e729249aa3": "2026-12-04",
@@ -39,8 +43,11 @@
     "87b13a5723e8f05d9f904e2d778f33a4bc7601baa9fd35758dbd0c4d1a18d8b8": "2026-12-05",
     "88321ea12eb70232e58d3fc5a8f74e815720f943c47435fa4efbd29e2f807d8b": "2026-12-05",
     "893ca53853c1db1ef72df67c1b8b10c1b6e4e4b8cd999575b5a6bcebe0beb9f3": "2026-12-15",
+    "8ced2ffcb8a4f56f577efd73aa26fffa25ce3173d6d9904764c3496ec9c65838": "2026-12-22",
     "8e2193b64870d24c8cdee7dbfe8a4c6c77b007d9a9f31b5882904a0ce6d3b9f1": "2026-12-17",
+    "91c6c975e66f88ab02dde2444558d6bfeeeab91dbce21e1152c6d348a276eba0": "2026-12-22",
     "92eb2ec18bbb9e680c2bf798afb3ea6f1fe548f0ed4d81c6209d30e274ff2eec": "2026-12-21",
+    "9466652e8010732e37ccbd4694a617c89e63a978bff25e49f6aba32f5081e6ca": "2026-12-22",
     "9666763bc52eca29e34b10316b019e899899e0a78df87052328644574272f3d5": "2026-12-05",
     "96f04d3117032d8bea9ba22adc73520c708bbecb4ac186024f1e3d47282c98ca": "2026-12-19",
     "980f23786043769b1be7c3c030fe3f3dc8354d1632ec974a6ce83f1548f73149": "2026-12-12",
@@ -50,7 +57,12 @@
     "a5533388b9e7e9f6cd45275fc0fab349d51c3c37bb30eea75611ddd8756e2ef0": "2026-12-13",
     "a589317e98fba7e061983a49240f4441e299f3b5ba5a75f1dfcdb7859554a2a3": "2026-12-10",
     "a78cbc4eeffcc146d26cd2264240087cb3fc9c1a49a55347f38df8555bbccb92": "2026-12-04",
+    "a7dde00806d50c8d06c7b15a2e33e794a0435ac63f98e3191d3314596d0a0558": "2026-12-22",
+    "ab51989476e909506e5ce288a6a13c3251094046fe1100faecacee6b1c19bf8b": "2026-12-22",
+    "ab65f6acdcd4070d5a575e9691c22c07e05c3cb3f79d8bec72c5f9347809e483": "2026-12-22",
+    "ad840cf2010fb1bf9bbc83cadfa46ec81e5e8844daed0d8fac10a9e2aab63075": "2026-12-22",
     "b10991eab890eb037a21a47f071cd99ccf9e94e5649e17bf97eabeef1a7068e4": "2026-12-08",
+    "b20737b809f07f4f106d5c8337d616c3a72836a92d555a83d6d1cd18f950777d": "2026-12-22",
     "bcf67c15a5e26753a931b7341265112faf7dcd23b8a631ffe76b1be653808282": "2026-12-16",
     "bcfe95740081181cbec521ae32328a77d2d6932b5a6e2946d1dcfebedd1e5093": "2026-12-12",
     "c04433cffa5da75ceff54fea95cea7659c4c9d414ac2bef1e0e75af7a1f1eaa0": "2026-12-21",
@@ -63,6 +75,7 @@
     "e23c0a81305981ef68e458f430762ebe362415bba1f7dd1550da452702cc29a4": "2026-12-18",
     "e32a9b417653d18bdb2842410fa4b30804dffeea4c28810d312011b55e003e48": "2026-12-04",
     "e577b8faaaac79757ee92595ac3d04e8dd6628d9cd6dd50b253b864fb377e5cb": "2026-12-04",
+    "e82c303ae6eed2fb041c88c19834d2fa6397cb1238fff8de8d85e64f8293425b": "2026-12-22",
     "e9dbcb1e7a71b3b379f200b09624e46d9969a35f6b78b3efbb44353a63a5b43c": "2026-12-19",
     "ea90bb75fb257d2551f52fafc0256985a21dce1cbbfc5d21102ce08a6f45fc84": "2026-12-04",
     "eb84cd0c7f5b7bc44247bcd593b9a8b316c947b7d5a2d67c625362fb9dc5e10d": "2026-12-17",
@@ -77,16 +90,16 @@
           "article": false,
           "detail": "",
           "discussion_url": "",
-          "previous": "qwen/qwen3.8-27b:tee · input_cache_read 单项费率（美元/API 计费单位） $0.0000000204",
-          "price_key": "26c4723f4c4da8a583ab5f0360ebe6f79fb76a8e5ae3040fb9dd9c4b43328c68",
+          "previous": "z-ai/glm-5.3-flash · input_cache_read 单项费率（美元/API 计费单位） $0.000000041",
+          "price_key": "c8daef215a3525bcba0056354e5d6922cc9aca2cd5edd682292c73881f151e8e",
           "source": "OpenRouter",
           "source_type": "official",
-          "title": "qwen/qwen3.8-27b:tee · input_cache_read 单项费率（美元/API 计费单位） $0.00000001632",
-          "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee"
+          "title": "z-ai/glm-5.3-flash · input_cache_read 单项费率（美元/API 计费单位） $0.00000002",
+          "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
         }
       ],
       "keys": [
-        "26c4723f4c4da8a583ab5f0360ebe6f79fb76a8e5ae3040fb9dd9c4b43328c68"
+        "c8daef215a3525bcba0056354e5d6922cc9aca2cd5edd682292c73881f151e8e"
       ]
     },
     {
@@ -95,16 +108,34 @@
           "article": false,
           "detail": "",
           "discussion_url": "",
-          "previous": "qwen/qwen3.8-27b:tee · prompt 单项费率（美元/API 计费单位） $0.000000075",
-          "price_key": "8ced2ffcb8a4f56f577efd73aa26fffa25ce3173d6d9904764c3496ec9c65838",
+          "previous": "~deepseek/deepseek-flash-latest · input_cache_read 单项费率（美元/API 计费单位） $0.0000000165",
+          "price_key": "0c12576b23edce01a3e80fa8b9673d4aae2fc9565906004c222484f32d6ee449",
           "source": "OpenRouter",
           "source_type": "official",
-          "title": "qwen/qwen3.8-27b:tee · prompt 单项费率（美元/API 计费单位） $0.00000004",
-          "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee"
+          "title": "~deepseek/deepseek-flash-latest · input_cache_read 单项费率（美元/API 计费单位） $0.000000003",
+          "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest"
         }
       ],
       "keys": [
-        "8ced2ffcb8a4f56f577efd73aa26fffa25ce3173d6d9904764c3496ec9c65838"
+        "0c12576b23edce01a3e80fa8b9673d4aae2fc9565906004c222484f32d6ee449"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "~z-ai/glm-flash-latest · input_cache_read 单项费率（美元/API 计费单位） $0.000000041",
+          "price_key": "b1fa59d86312fd73162b08d2bcecb047fd21d2c1967e977d94647aafc72e2a54",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "~z-ai/glm-flash-latest · input_cache_read 单项费率（美元/API 计费单位） $0.00000002",
+          "url": "https://openrouter.ai/~z-ai/glm-flash-latest"
+        }
+      ],
+      "keys": [
+        "b1fa59d86312fd73162b08d2bcecb047fd21d2c1967e977d94647aafc72e2a54"
       ]
     },
     {
@@ -117,31 +148,12 @@
           "price_key": "",
           "source": "OpenRouter",
           "source_type": "official",
-          "title": "50% off Mistral 5 Flash & Mistral 5 Nano — exclusive on OpenRouter through Dec 31.",
+          "title": "50% off Mistral 5 Flash & Mistral 5 Nano . Exclusive on OpenRouter through Dec 31. See all discounted models",
           "url": "https://openrouter.ai/models"
         }
       ],
       "keys": [
-        "e82c303ae6eed2fb041c88c19834d2fa6397cb1238fff8de8d85e64f8293425b"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": true,
-          "detail": "",
-          "discussion_url": "https://news.ycombinator.com/item?id=50995838",
-          "previous": "",
-          "price_key": "",
-          "source": "Hacker News · AI discounts",
-          "source_type": "community",
-          "title": "Discounted AI Models",
-          "url": "https://www.canrouter.ai/discounted-models"
-        }
-      ],
-      "keys": [
-        "91c6c975e66f88ab02dde2444558d6bfeeeab91dbce21e1152c6d348a276eba0",
-        "ad840cf2010fb1bf9bbc83cadfa46ec81e5e8844daed0d8fac10a9e2aab63075"
+        "e00a04a8e7d5780f314047a82e0542b114c2cfbb6965527c4ac9e2304003ef15"
       ]
     }
   ],
@@ -475,6 +487,7 @@
       "$14.99",
       "$24.99",
       "$50",
+      "$74.99",
       "Most models are priced per million tokens, with both input (your prompts) and output (responses) counted separately. For example, Mistral Large costs $0.5 /M tokens in and $1.5 /M tokens out. Batch processing, for high-volume work, reduces the price by 50%, and cached input tokens reduce input cost by up to 90% for repeated prompts. A few APIs are priced differently: OCR is per 1,000 pages, speech models are per minute, and tool APIs are priced per call."
     ],
     "https://one.google.com/about/google-ai-plans/": [
@@ -547,9 +560,9 @@
         "web_search": "0.012"
       },
       "amazon/ergo-1.0:batch": {
-        "completion": "0.0000015",
+        "completion": "0.000001357",
         "input_cache_read": "0.000000015",
-        "prompt": "0.0000005"
+        "prompt": "0.000000448"
       },
       "amazon/ergo-1.0:tee": {
         "completion": "0.00000265",
@@ -820,6 +833,14 @@
         "prompt": "0.000004",
         "web_search": "0.01"
       },
+      "anthropic/claude-opus-5.6:batch": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "input_cache_write_1h": "0.000004",
+        "prompt": "0.000002",
+        "web_search": "0.01"
+      },
       "anthropic/claude-opus-5:batch": {
         "completion": "0.0000125",
         "input_cache_read": "0.00000025",
@@ -882,6 +903,14 @@
         "input_cache_write": "0.0000025",
         "input_cache_write_1h": "0.000004",
         "prompt": "0.000002",
+        "web_search": "0.01"
+      },
+      "anthropic/claude-sonnet-5.6:batch": {
+        "completion": "0.000005",
+        "input_cache_read": "0.00000005",
+        "input_cache_write": "0.00000125",
+        "input_cache_write_1h": "0.000002",
+        "prompt": "0.000001",
         "web_search": "0.01"
       },
       "anthropic/claude-sonnet-5:batch": {
@@ -1071,7 +1100,7 @@
       },
       "cloudflare/clef": {
         "completion": "0",
-        "prompt": "0.000000192"
+        "prompt": "0.00000024"
       },
       "cloudflare/clef-2": {
         "completion": "0",
@@ -1227,9 +1256,9 @@
         "prompt": "0.0000002156"
       },
       "deepseek/deepseek-v4-pro": {
-        "completion": "0.0000015099",
+        "completion": "0.0000015028",
         "input_cache_read": "0.00000021",
-        "prompt": "0.00000074543"
+        "prompt": "0.00000075388"
       },
       "deepseek/deepseek-v4-pro-0813": {
         "completion": "0.00000198",
@@ -1258,11 +1287,11 @@
       },
       "deepseek/deepseek-v4.1-flash-1214": {
         "completion": "0.0000006",
-        "input_cache_read": "0.0000000165",
-        "prompt": "0.000000034"
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000015"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
-        "completion": "0.000000196",
+        "completion": "0.000000141",
         "input_cache_read": "0.000000002",
         "prompt": "0.000000045"
       },
@@ -1877,9 +1906,9 @@
         "prompt": "0.00000008"
       },
       "google/gemma-3-4b-it": {
-        "completion": "0.0000001",
+        "completion": "0.00000005",
         "input_cache_read": "0.00000002",
-        "prompt": "0.00000005"
+        "prompt": "0.00000004"
       },
       "google/gemma-4-26b-a4b-it": {
         "completion": "0.00000019125",
@@ -2002,6 +2031,18 @@
       "intfloat/multilingual-e5-large": {
         "completion": "0",
         "prompt": "0.00000001"
+      },
+      "inworld/inworld-stt-1.5": {
+        "completion": "0",
+        "prompt": "0.0000277778"
+      },
+      "inworld/inworld-tts-2": {
+        "completion": "0",
+        "prompt": "0.00002"
+      },
+      "inworld/inworld-tts-2-flash": {
+        "completion": "0",
+        "prompt": "0.000015"
       },
       "jaredpalmer/kev-4b": {
         "completion": "0",
@@ -2416,6 +2457,10 @@
       "mistralai/voxtral-mini-transcribe-3-1": {
         "completion": "0",
         "prompt": "0.0000583333"
+      },
+      "mistralai/voxtral-mini-transcribe-3-1:batch": {
+        "completion": "0",
+        "prompt": "0.0000291667"
       },
       "mistralai/voxtral-mini-tts-2603": {
         "completion": "0",
@@ -3477,9 +3522,9 @@
         "prompt": "0.000004"
       },
       "openai/gpt-oss-120b": {
-        "completion": "0.00000017",
+        "completion": "0.00000036",
         "input_cache_read": "0.0000000185",
-        "prompt": "0.000000037"
+        "prompt": "0.00000009"
       },
       "openai/gpt-oss-120b:batch": {
         "completion": "0.000000136",
@@ -3548,6 +3593,10 @@
         "completion": "0.0000005",
         "input_cache_read": "0.00000003",
         "prompt": "0.00000007"
+      },
+      "particle-ai/particle-1:free": {
+        "completion": "0",
+        "prompt": "0"
       },
       "perceptron/perceptron-mk1": {
         "completion": "0.0000015",
@@ -3840,9 +3889,9 @@
         "prompt": "0.00000045"
       },
       "qwen/qwen3.5-9b": {
-        "completion": "0.000000119",
-        "input_cache_read": "0.000000073",
-        "prompt": "0.000000081"
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765",
+        "prompt": "0.000000085"
       },
       "qwen/qwen3.5-flash-02-23": {
         "completion": "0.00000026",
@@ -4200,6 +4249,10 @@
         "completion": "0",
         "prompt": "0.00000004"
       },
+      "scaledown/toolcall-fast": {
+        "completion": "0",
+        "prompt": "0.00000004"
+      },
       "scaledown/toolcall-fast:free": {
         "completion": "0",
         "prompt": "0"
@@ -4262,6 +4315,12 @@
         "image_token": "0.0000311377245508982",
         "prompt": "0"
       },
+      "sourceful/riverflow-v2.7-pro": {
+        "completion": "0",
+        "image_output": "0.0000311377245508982",
+        "image_token": "0.0000311377245508982",
+        "prompt": "0"
+      },
       "speechify/simba-3.5": {
         "completion": "0",
         "prompt": "0.000015"
@@ -4289,6 +4348,12 @@
         "image_token": "0.0000001",
         "input_cache_read": "0.000000005",
         "prompt": "0.00000005"
+      },
+      "subquadratic/subq-snap-1.3": {
+        "completion": "0",
+        "image_token": "0.00000004",
+        "input_cache_read": "0.00000002",
+        "prompt": "0.00000002"
       },
       "tencent/hy-image-v3.5-preview": {
         "completion": "0",
@@ -4584,9 +4649,9 @@
         "prompt": "0.0000006"
       },
       "z-ai/glm-5.1": {
-        "completion": "0.000003036",
-        "input_cache_read": "0.0000001794",
-        "prompt": "0.000000966"
+        "completion": "0.000004",
+        "input_cache_read": "0.0000002",
+        "prompt": "0.00000125"
       },
       "z-ai/glm-5.1:tee": {
         "completion": "0.000004",
@@ -4604,9 +4669,9 @@
         "prompt": "0.0000000774"
       },
       "z-ai/glm-5.3-flash": {
-        "completion": "0.000000184",
-        "input_cache_read": "0.000000041",
-        "prompt": "0.000000042"
+        "completion": "0.0000006",
+        "input_cache_read": "0.00000002",
+        "prompt": "0.00000011"
       },
       "z-ai/glm-5.3-flash:batch": {
         "completion": "0.000000068",
@@ -4696,8 +4761,8 @@
       },
       "~deepseek/deepseek-flash-latest": {
         "completion": "0.0000006",
-        "input_cache_read": "0.0000000165",
-        "prompt": "0.000000034"
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000015"
       },
       "~deepseek/deepseek-flash-latest:tee": {
         "completion": "0.0000014",
@@ -4885,9 +4950,9 @@
         "web_search": "0.005"
       },
       "~z-ai/glm-flash-latest": {
-        "completion": "0.000000184",
-        "input_cache_read": "0.000000041",
-        "prompt": "0.000000042"
+        "completion": "0.0000006",
+        "input_cache_read": "0.00000002",
+        "prompt": "0.00000011"
       },
       "~z-ai/glm-flash-latest:tee": {
         "completion": "0.0000005",
@@ -4910,9 +4975,7 @@
       }
     },
     "https://openrouter.ai/models": [
-      "50% off Mistral 5 Flash & Mistral 5 Nano — exclusive on OpenRouter through Dec 31.",
-      "Mistral: Mistral 5 Flash Mistral 5 Flash 50% off",
-      "Mistral: Mistral 5 Nano Mistral 5 Nano 50% off"
+      "50% off Mistral 5 Flash & Mistral 5 Nano . Exclusive on OpenRouter through Dec 31. See all discounted models"
     ],
     "https://platform.minimax.io/docs/pricing/overview": [
       "3-month Subscription (10% off) $13.5 $81 $267 $672 $2,697 /",
