@@ -7,6 +7,7 @@
     "06c972e503f5e32570f07ad20cd88b6e93b1ee17fe9f3f2270afbe5667cb0898": "2026-12-16",
     "0854af075eb715ac8ddcf98bfb17ad2595f07332259f6e221809e44342ca29c6": "2026-12-16",
     "0c12576b23edce01a3e80fa8b9673d4aae2fc9565906004c222484f32d6ee449": "2026-12-23",
+    "100ccabea09a1397c9e5fc03862268c6a8325d23ca2d6a863a0b9589eacbe618": "2026-12-28",
     "15233dfe91eae823c0f8e4792c66eaea4732d12a7625277041575b2f871d3d7a": "2026-12-10",
     "15a7bef0ca84e4bdaf9270115feb1d406bdca64a29e5a57c7e7baa7f044235d1": "2026-12-17",
     "16265df42a0023df4b2f108414985a0a15caca45b46a3553b754a9a1af91d1b9": "2026-12-27",
@@ -26,6 +27,7 @@
     "26c4723f4c4da8a583ab5f0360ebe6f79fb76a8e5ae3040fb9dd9c4b43328c68": "2026-12-22",
     "2a7a320596aaf30d3c674e7d6c76a0a99689df2c1ed2480c9372cb43bdac20d7": "2026-12-19",
     "2c29e54c3bbbc02d2527bb2df0ecc2a14365ad56cb6a93645c5d0006c7aa2d3e": "2026-12-11",
+    "2c41144649c0e192c3fdf62ab3b6ed567880fce1f01788ff0c0e7a8fe00d10c2": "2026-12-28",
     "2d4ca30eff2cb4ce7cd350d514c33f8c2bbacc5075bd2b645e4730af841444c5": "2026-12-04",
     "3112a31460edddbdf74ed53d81d0eec36376c61f0932aa27ddb3afd87f5cc95e": "2026-12-21",
     "34b229b33dd64b90daf268daf98b97981b4f920a07d2a66fbdbaa4f837ee9106": "2026-12-15",
@@ -61,10 +63,13 @@
     "6b6a0ce9513a92fdc07ab148945395646208c336e6abb9fb9d9e5c9c96616822": "2026-12-27",
     "6c5fe7033ab9d99f7abed7e9d9285d546d2db5da00d35fecb4e322cd19b1d651": "2026-12-24",
     "6d9184f4d10e140a962a1bbd0ddc910a9fcbea1308f8c74e7d7a4894688bf55b": "2026-12-21",
+    "72087dc784257dde13dec5ed302241766c0e8f8a71f43b172eebbe70e1be4607": "2026-12-28",
     "724f5105758cf3f76c3c8341ef10319e5782d84a0602651a3b7aeb36f65e6fc4": "2026-12-15",
     "73362793060e8517ac1b6691bcbed37b9604fb58e54fee05e94500e729249aa3": "2026-12-04",
     "7bd6b5208a5814ee5069d2e24a4b8939c7065a5e4a0760d4d99a49a4d999be17": "2026-12-23",
+    "7bfff45007551ebd9efcaaf93294516b97bfeac62b976de816569271422e60b6": "2026-12-28",
     "7ce1b7b3dfab3e47bfc85a06b7ee01d89d8733c624a01b90e3fb5bdf2a2c6517": "2026-12-27",
+    "7dbfaf25749278208f2d11e12dedfbc76c50186e0c9e80699677083af45d32f0": "2026-12-28",
     "7ea1cc5e09f0507d76392234531b0a4f85522155b4b4eaab018fe4e10742bc78": "2026-12-10",
     "80c34e00a175aaf39a877e1eba058e7b582e5017c3931e97a34fd522b7203f80": "2026-12-26",
     "8104c82423e2be5586fc423f6ded525519ef936440c0753fef7b358f16f53f3f": "2026-12-16",
@@ -96,6 +101,7 @@
     "a5533388b9e7e9f6cd45275fc0fab349d51c3c37bb30eea75611ddd8756e2ef0": "2026-12-13",
     "a589317e98fba7e061983a49240f4441e299f3b5ba5a75f1dfcdb7859554a2a3": "2026-12-10",
     "a5be3ac9a57acae675c8462596358db80bba47fc4c2ecbb107e48977acf90d6a": "2026-12-25",
+    "a788f15ddfa9b2e4aeff0137908e9e76129e0840a69fd15c852e77ae0e503c0e": "2026-12-28",
     "a78cbc4eeffcc146d26cd2264240087cb3fc9c1a49a55347f38df8555bbccb92": "2026-12-04",
     "a7dde00806d50c8d06c7b15a2e33e794a0435ac63f98e3191d3314596d0a0558": "2026-12-22",
     "ab51989476e909506e5ce288a6a13c3251094046fe1100faecacee6b1c19bf8b": "2026-12-22",
@@ -104,8 +110,10 @@
     "ac00916724e7a4982f06856694d139050253ac57e6a53cea011c01d90e5d8aee": "2026-12-27",
     "ad840cf2010fb1bf9bbc83cadfa46ec81e5e8844daed0d8fac10a9e2aab63075": "2026-12-22",
     "b10991eab890eb037a21a47f071cd99ccf9e94e5649e17bf97eabeef1a7068e4": "2026-12-08",
+    "b1c123c030d204727629f4163f1d8c1d3aa8cc8e3a7c39d669e2bd2f634627a4": "2026-12-28",
     "b1fa59d86312fd73162b08d2bcecb047fd21d2c1967e977d94647aafc72e2a54": "2026-12-23",
     "b20737b809f07f4f106d5c8337d616c3a72836a92d555a83d6d1cd18f950777d": "2026-12-22",
+    "b8f72c03c2134d0a375a0a8fe40958f9aff620c0456177c5f3a3a6a40c298e64": "2026-12-28",
     "b985b41b4b6b2094ea38632ec83b4951d807cd412675c9546b4f31b72774cd0f": "2026-12-25",
     "ba89970c76f6b2e3e2e835e441491a6eac7269d8cb3d4fcb38a712abf99d88a0": "2026-12-26",
     "bcf67c15a5e26753a931b7341265112faf7dcd23b8a631ffe76b1be653808282": "2026-12-16",
@@ -114,6 +122,7 @@
     "c04433cffa5da75ceff54fea95cea7659c4c9d414ac2bef1e0e75af7a1f1eaa0": "2026-12-21",
     "c1c52f8fab14257d25748d92a610fee2f70755a55a46df7b11c9ac1d8a9e22c5": "2026-12-13",
     "c26989a7b068d4c40c2cb9acb9e93261b410ffe0e7247e7660f1553e78dfca14": "2026-12-21",
+    "c272c895862c6629f38a15ba6531d3353e9719801c6d3480a98522e578c0796f": "2026-12-28",
     "c2e7c99fe36d273c209808c72b680c43e46584249c3b6c9bc827287a36bf8fc0": "2026-12-04",
     "c5441ba26f413a24d925c9909a966fc6c7529ca0385974c9716fbe89c25d73b9": "2026-12-26",
     "c69e9eee719552c581ed19c6d88b446c970dafc2c4d00eea161a9a8ca47e03f1": "2026-12-25",
@@ -124,6 +133,8 @@
     "cff499ca35ee7b3523578153baebc39845dc0cf79c24b81d024c181a37228384": "2026-12-25",
     "d0a83558937eb3eafff72ab236bdf91da617a2a4d0b9b6f7a2401f8d8ead8794": "2026-12-21",
     "d26639459a88de6f67c4414f8da74e1c6ff6a212b6bebfb4cd99dd3a1fdf3b0c": "2026-12-27",
+    "d3bf9cecb9b7b3a624473e652b5852fa9df2134c2068008a1f5f032a6b57adeb": "2026-12-28",
+    "d3f48a3454839cab6e2ca13b2ce51aecc481b4220effbe1811d3f304d1f7f6e5": "2026-12-28",
     "d5c9410cab87da05c9cc4534618cf9d5bb6e0b16aed603463bab5629a6ca311f": "2026-12-14",
     "e00a04a8e7d5780f314047a82e0542b114c2cfbb6965527c4ac9e2304003ef15": "2026-12-23",
     "e21b1f504d51cae3e6c2e6c00465aa1dfa299856575915af3bef61a12ea21333": "2026-12-26",
@@ -140,227 +151,12 @@
     "f58eb84b241e1e05487116249ede1f4f3ebc4d7dfdc09e851568aca6a3b76dde": "2026-12-24",
     "f801b391d24d8f0cd016bf76e7351336dfd9d6078bdc49c6de4fd7fc271d2fa1": "2026-12-18",
     "f8674aa91e72ac47bffe354c50482b949b03c363acef011b312a52f895150446": "2026-12-06",
+    "f8de01622baf2a229c1f4bb2542df0e1a3bef87177f037a3827b229e59358c5b": "2026-12-28",
     "f991becd69fce0cead99ad408b8067e4f2ad37c3d6a4b1ad05308c3879219962": "2026-12-18",
-    "f9c1c55bd0a60eca85f062342dd093edbbdd846c7f69821ead6ca8a1a6740b11": "2026-12-26"
+    "f9c1c55bd0a60eca85f062342dd093edbbdd846c7f69821ead6ca8a1a6740b11": "2026-12-26",
+    "fd70fdfc0925d8ac58f35fa24f0eada43f7a0f6f3ba6e093ab05c55965d4a0dd": "2026-12-28"
   },
   "pending": [
-    {
-      "evidence": [
-        {
-          "article": true,
-          "detail": "Half price sounds simple. With batch API pricing, the discount is the easy part and the deadline is...",
-          "discussion_url": "https://dev.to/bunmaska/batch-api-pricing-openai-vs-claude-vs-gemini-and-when-the-wait-is-worth-it-410f",
-          "previous": "",
-          "price_key": "",
-          "source": "DEV · LLM",
-          "source_type": "community",
-          "title": "Batch API pricing: OpenAI vs Claude vs Gemini, and when the wait is worth it",
-          "url": "https://bunmaska.tech/blog/batch-api-pricing-openai-vs-claude-vs-gemini"
-        }
-      ],
-      "keys": [
-        "100ccabea09a1397c9e5fc03862268c6a8325d23ca2d6a863a0b9589eacbe618",
-        "7dbfaf25749278208f2d11e12dedfbc76c50186e0c9e80699677083af45d32f0"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "amazon/ergo-1.0:batch · completion 单项费率（美元/API 计费单位） $0.000001466",
-          "price_key": "c272c895862c6629f38a15ba6531d3353e9719801c6d3480a98522e578c0796f",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "amazon/ergo-1.0:batch · completion 单项费率（美元/API 计费单位） $0.000001286",
-          "url": "https://openrouter.ai/amazon/ergo-1.0:batch"
-        }
-      ],
-      "keys": [
-        "c272c895862c6629f38a15ba6531d3353e9719801c6d3480a98522e578c0796f"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1017 · completion 单项费率（美元/API 计费单位） $0.0000003",
-          "price_key": "72087dc784257dde13dec5ed302241766c0e8f8a71f43b172eebbe70e1be4607",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1017 · completion 单项费率（美元/API 计费单位） $0.00000025",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
-        }
-      ],
-      "keys": [
-        "72087dc784257dde13dec5ed302241766c0e8f8a71f43b172eebbe70e1be4607"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1017 · input_cache_read 单项费率（美元/API 计费单位） $0.0000000111",
-          "price_key": "f8de01622baf2a229c1f4bb2542df0e1a3bef87177f037a3827b229e59358c5b",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1017 · input_cache_read 单项费率（美元/API 计费单位） $0.0000000025",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
-        }
-      ],
-      "keys": [
-        "f8de01622baf2a229c1f4bb2542df0e1a3bef87177f037a3827b229e59358c5b"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1214:batch · completion 单项费率（美元/API 计费单位） $0.000000159",
-          "price_key": "b8f72c03c2134d0a375a0a8fe40958f9aff620c0456177c5f3a3a6a40c298e64",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1214:batch · completion 单项费率（美元/API 计费单位） $0.000000151",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
-        }
-      ],
-      "keys": [
-        "b8f72c03c2134d0a375a0a8fe40958f9aff620c0456177c5f3a3a6a40c298e64"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1214:batch · prompt 单项费率（美元/API 计费单位） $0.000000027",
-          "price_key": "a788f15ddfa9b2e4aeff0137908e9e76129e0840a69fd15c852e77ae0e503c0e",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1214:batch · prompt 单项费率（美元/API 计费单位） $0.000000026",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
-        }
-      ],
-      "keys": [
-        "a788f15ddfa9b2e4aeff0137908e9e76129e0840a69fd15c852e77ae0e503c0e"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "moonshotai/kimi-k3.1-pro:tee · completion 单项费率（美元/API 计费单位） $0.00002",
-          "price_key": "fd70fdfc0925d8ac58f35fa24f0eada43f7a0f6f3ba6e093ab05c55965d4a0dd",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "moonshotai/kimi-k3.1-pro:tee · completion 单项费率（美元/API 计费单位） $0.00001",
-          "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee"
-        }
-      ],
-      "keys": [
-        "fd70fdfc0925d8ac58f35fa24f0eada43f7a0f6f3ba6e093ab05c55965d4a0dd"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "moonshotai/kimi-k3.1-pro:tee · input_cache_read 单项费率（美元/API 计费单位） $0.0000004",
-          "price_key": "b1c123c030d204727629f4163f1d8c1d3aa8cc8e3a7c39d669e2bd2f634627a4",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "moonshotai/kimi-k3.1-pro:tee · input_cache_read 单项费率（美元/API 计费单位） $0.0000002",
-          "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee"
-        }
-      ],
-      "keys": [
-        "b1c123c030d204727629f4163f1d8c1d3aa8cc8e3a7c39d669e2bd2f634627a4"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "moonshotai/kimi-k3.1-pro:tee · prompt 单项费率（美元/API 计费单位） $0.000004",
-          "price_key": "7bfff45007551ebd9efcaaf93294516b97bfeac62b976de816569271422e60b6",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "moonshotai/kimi-k3.1-pro:tee · prompt 单项费率（美元/API 计费单位） $0.000002",
-          "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee"
-        }
-      ],
-      "keys": [
-        "7bfff45007551ebd9efcaaf93294516b97bfeac62b976de816569271422e60b6"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "qwen/qwen3-30b-a3b-instruct-2507 · prompt 单项费率（美元/API 计费单位） $0.0000001",
-          "price_key": "2c41144649c0e192c3fdf62ab3b6ed567880fce1f01788ff0c0e7a8fe00d10c2",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "qwen/qwen3-30b-a3b-instruct-2507 · prompt 单项费率（美元/API 计费单位） $0.00000009",
-          "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
-        }
-      ],
-      "keys": [
-        "2c41144649c0e192c3fdf62ab3b6ed567880fce1f01788ff0c0e7a8fe00d10c2"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "~moonshotai/kimi-pro-latest:tee · completion 单项费率（美元/API 计费单位） $0.00002",
-          "price_key": "d3bf9cecb9b7b3a624473e652b5852fa9df2134c2068008a1f5f032a6b57adeb",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "~moonshotai/kimi-pro-latest:tee · completion 单项费率（美元/API 计费单位） $0.00001",
-          "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee"
-        }
-      ],
-      "keys": [
-        "d3bf9cecb9b7b3a624473e652b5852fa9df2134c2068008a1f5f032a6b57adeb"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "~moonshotai/kimi-pro-latest:tee · input_cache_read 单项费率（美元/API 计费单位） $0.0000004",
-          "price_key": "d3f48a3454839cab6e2ca13b2ce51aecc481b4220effbe1811d3f304d1f7f6e5",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "~moonshotai/kimi-pro-latest:tee · input_cache_read 单项费率（美元/API 计费单位） $0.0000002",
-          "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee"
-        }
-      ],
-      "keys": [
-        "d3f48a3454839cab6e2ca13b2ce51aecc481b4220effbe1811d3f304d1f7f6e5"
-      ]
-    },
     {
       "evidence": [
         {
@@ -593,6 +389,97 @@
       ],
       "keys": [
         "e7d19a57cba580b5fdeea3be0056740ee662cf1d4246d02aca2e3f137b916738"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "deepseek/deepseek-v4-pro · prompt 单项费率（美元/API 计费单位） $0.00000089",
+          "price_key": "6df0d6718d235b63f5456f9af9c8befbaaefcc724ab6e1c2e049b9bb8f1d5006",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "deepseek/deepseek-v4-pro · prompt 单项费率（美元/API 计费单位） $0.00000085866",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
+        }
+      ],
+      "keys": [
+        "6df0d6718d235b63f5456f9af9c8befbaaefcc724ab6e1c2e049b9bb8f1d5006"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "qwen/qwen3-coder-30b-a3b-instruct · completion 单项费率（美元/API 计费单位） $0.0000006",
+          "price_key": "9f3b81fe127cc8309fb5d6b5649cdb77225b1f97c7ffc75969f8c0883426e6f9",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "qwen/qwen3-coder-30b-a3b-instruct · completion 单项费率（美元/API 计费单位） $0.00000028",
+          "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
+        }
+      ],
+      "keys": [
+        "9f3b81fe127cc8309fb5d6b5649cdb77225b1f97c7ffc75969f8c0883426e6f9"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "qwen/qwen3-coder-30b-a3b-instruct · prompt 单项费率（美元/API 计费单位） $0.00000015",
+          "price_key": "b226ab488f65b17cd45b972befbaabcd30a8a505d5cfe62d3f549a9cc9d573f2",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "qwen/qwen3-coder-30b-a3b-instruct · prompt 单项费率（美元/API 计费单位） $0.00000007",
+          "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
+        }
+      ],
+      "keys": [
+        "b226ab488f65b17cd45b972befbaabcd30a8a505d5cfe62d3f549a9cc9d573f2"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "qwen/qwen3.8-27b · completion 单项费率（美元/API 计费单位） $0.0000023",
+          "price_key": "ae036559de830c3cd0a02edcb1c8c0cba443ba224320dd5ef18d35ba779933aa",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "qwen/qwen3.8-27b · completion 单项费率（美元/API 计费单位） $0.00000196",
+          "url": "https://openrouter.ai/qwen/qwen3.8-27b"
+        }
+      ],
+      "keys": [
+        "ae036559de830c3cd0a02edcb1c8c0cba443ba224320dd5ef18d35ba779933aa"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": true,
+          "detail": "Offer levels fell from 653 to 405 (-38.0%) and seller seats from 788 to 499 in 48 hours on the model plaza while zero of 108 surviving listings changed a list price. Rungs at 90% off or deeper dropped 56.3%; the median deepest discount slid from 91.2% to 87.9%.",
+          "discussion_url": "https://dev.to/dijinlong/the-ladder-lost-248-rungs-in-48-hours-653-offer-levels-fell-to-405-while-zero-list-prices-moved-5802",
+          "previous": "",
+          "price_key": "",
+          "source": "DEV · LLM",
+          "source_type": "community",
+          "title": "The ladder lost 248 rungs in 48 hours: 653 offer levels fell to 405 while zero list prices moved",
+          "url": "https://dijinlong.github.io/quotes-pulled.html"
+        }
+      ],
+      "keys": [
+        "18e4de3912867f13431e9e9bf7a46dc2abf7a906b935e1a0d17cc5570ca2c242",
+        "5b602ca89c82efb84305aeb9ffc96ac14c07ff3383213868ece0ebddbd0f92aa"
       ]
     }
   ],
@@ -1700,9 +1587,9 @@
         "prompt": "0.0000002156"
       },
       "deepseek/deepseek-v4-pro": {
-        "completion": "0.0000015069",
+        "completion": "0.0000015217",
         "input_cache_read": "0.0000002",
-        "prompt": "0.00000089"
+        "prompt": "0.00000085866"
       },
       "deepseek/deepseek-v4-pro-0813": {
         "completion": "0.00000396",
@@ -1730,14 +1617,14 @@
         "prompt": "0.0000003"
       },
       "deepseek/deepseek-v4.1-flash-1214": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "prompt": "0.00000015"
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018",
+        "prompt": "0.00000002"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
-        "completion": "0.000000086",
+        "completion": "0.000000135",
         "input_cache_read": "0.000000001",
-        "prompt": "0.000000015"
+        "prompt": "0.000000023"
       },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
         "completion": "0.0000011",
@@ -2363,9 +2250,9 @@
         "prompt": "0.00000005"
       },
       "google/gemma-4-26b-a4b-it": {
-        "completion": "0.00000016875",
-        "input_cache_read": "0.000000028125",
-        "prompt": "0.00000005625"
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875",
+        "prompt": "0.00000006375"
       },
       "google/gemma-4-26b-a4b-it:free": {
         "completion": "0",
@@ -2377,9 +2264,9 @@
         "prompt": "0.000000032"
       },
       "google/gemma-4-31b-it": {
-        "completion": "0.000000116",
+        "completion": "0.0000004",
         "input_cache_read": "0.000000034",
-        "prompt": "0.000000069"
+        "prompt": "0.0000002"
       },
       "google/gemma-4-31b-it:free": {
         "completion": "0",
@@ -2444,9 +2331,9 @@
         "prompt": "0.000000021"
       },
       "inclusionai/ling-3.1-flash": {
-        "completion": "0.000000225",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.000000075"
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000008",
+        "prompt": "0.0000004"
       },
       "inclusionai/ling-3.2-air": {
         "completion": "0.000001",
@@ -2619,8 +2506,8 @@
       },
       "meta/muse-glimmer-1.5": {
         "completion": "0.0000012",
-        "input_cache_read": "0.000000039",
-        "prompt": "0.00000029"
+        "input_cache_read": "0.00000004",
+        "prompt": "0.0000003"
       },
       "meta/muse-glimmer-1.5:tee": {
         "completion": "0.0000012",
@@ -3144,9 +3031,9 @@
         "prompt": "0"
       },
       "nvidia/nemotron-3.5-lightning": {
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000005",
-        "prompt": "0.000000025"
+        "completion": "0.00000016",
+        "input_cache_read": "0.00000001",
+        "prompt": "0.00000005"
       },
       "nvidia/nemotron-3.5-lightning:free": {
         "completion": "0",
@@ -4284,8 +4171,8 @@
         "prompt": "0.0000003"
       },
       "qwen/qwen3-coder-30b-a3b-instruct": {
-        "completion": "0.0000006",
-        "prompt": "0.00000015"
+        "completion": "0.00000028",
+        "prompt": "0.00000007"
       },
       "qwen/qwen3-coder-flash": {
         "completion": "0.000000975",
@@ -4478,9 +4365,9 @@
         "prompt": "0.000002"
       },
       "qwen/qwen3.8-27b": {
-        "completion": "0.0000023",
-        "input_cache_read": "0.00000002",
-        "prompt": "0.00000004"
+        "completion": "0.00000196",
+        "input_cache_read": "0.000000059",
+        "prompt": "0.00000006"
       },
       "qwen/qwen3.8-27b:batch": {
         "completion": "0.000002",
@@ -5274,9 +5161,9 @@
         "web_search": "0.01"
       },
       "~deepseek/deepseek-flash-latest": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "prompt": "0.00000015"
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018",
+        "prompt": "0.00000002"
       },
       "~deepseek/deepseek-flash-latest:tee": {
         "completion": "0.0000011",
