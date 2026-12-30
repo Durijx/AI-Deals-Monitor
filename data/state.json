@@ -7,6 +7,7 @@
     "06c972e503f5e32570f07ad20cd88b6e93b1ee17fe9f3f2270afbe5667cb0898": "2026-12-16",
     "0854af075eb715ac8ddcf98bfb17ad2595f07332259f6e221809e44342ca29c6": "2026-12-16",
     "0a1a7b672d16fe1301caf4fd6e0c630c7d38e7e192af2955b09bd0789ccd84f8": "2026-12-29",
+    "0b673d383050aa01bd0a618b687ae6306657d47671f157be55e69de1e58b03ba": "2026-12-30",
     "0c12576b23edce01a3e80fa8b9673d4aae2fc9565906004c222484f32d6ee449": "2026-12-23",
     "100ccabea09a1397c9e5fc03862268c6a8325d23ca2d6a863a0b9589eacbe618": "2026-12-28",
     "122fe34553c2d7f4490a57d39fabc9a4548b7901e19d48967ce0a7e27ef3471c": "2026-12-29",
@@ -14,6 +15,7 @@
     "1576c65ab7dd4134d7049f33958e45f54471b7675e9d80a6f88d19d63aeea557": "2026-12-29",
     "15a7bef0ca84e4bdaf9270115feb1d406bdca64a29e5a57c7e7baa7f044235d1": "2026-12-17",
     "16265df42a0023df4b2f108414985a0a15caca45b46a3553b754a9a1af91d1b9": "2026-12-27",
+    "18e4de3912867f13431e9e9bf7a46dc2abf7a906b935e1a0d17cc5570ca2c242": "2026-12-30",
     "1a4fd8ae3bc38c14744833348b72029a294200319c50655de4f142c502d7d782": "2026-12-16",
     "1b172327f7894e0f655e33a3d361fc81230c4cd656bb13d3309d9e5c73f29e00": "2026-12-27",
     "1cae3794d05c825adc56e199cb19e5fbaf7116c08c0ac51e965af0844198fa84": "2026-12-05",
@@ -43,6 +45,7 @@
     "3f0ed6159939fa870b5b6a7239b34e4fd5e765fbee163ac0ca5e710e96632280": "2026-12-21",
     "427dc5c6dc2861c55b3a90f4d1ad043be9cc3a994c8d8fb80c0e45ce6a16db81": "2026-12-25",
     "4575d2cab001a2075d006f595bbc28e448b4b7571e1e4f2d216db31ebc2b06db": "2026-12-22",
+    "469fda554a696c902fbddf89c8d9c113c41f726dbf5887d2e361a1cf366e19bd": "2026-12-30",
     "481c9283cd30bb74570f154720ea8a02c88ccb0a124decedd17a40d33620e54f": "2026-12-25",
     "482475422968211fcaff8e59d0a79a9992ce3ab92e1ee3ad97da3a39f02cf77f": "2026-12-27",
     "48fd1aa3445a8ee6524b133d4e263241314341d943069ea2075d970279f80614": "2026-12-24",
@@ -55,6 +58,7 @@
     "5a77e175ad097023172886e8de5bc134ccb6cf9e50a0ebff6eae3da0005b2cbb": "2026-12-26",
     "5aba81cc6c4051d818307e2248c4aea8304bdfd49dc2b735126b291c84ee331f": "2026-12-24",
     "5b01ef99cef37eb6fd49cb7803f382e6c27d955188803cd7be89d95da1c6d600": "2026-12-04",
+    "5b602ca89c82efb84305aeb9ffc96ac14c07ff3383213868ece0ebddbd0f92aa": "2026-12-30",
     "5c3f915381dd98cb29807a2a42f436f2d70b8a9f7c062fd519a707f23fccbd66": "2026-12-29",
     "5c4c33209e8349c18fe5a4bcb05f332ced22a4f0b51b23ae90681ae54a983cdf": "2026-12-11",
     "5fbe373d656e75a9b152bbbadb2a0a877ef7e97c6c8d02d2134686af5bc97f46": "2026-12-12",
@@ -64,14 +68,17 @@
     "6433e9592de3418496bb437fec737f61167eeb55d16bc43f0580960c6b92bef2": "2026-12-22",
     "655b9ba1bffb1ecb675281caadf698ec1087cd806b204461c65ef1161e8f713f": "2026-12-16",
     "68423659352587c02181542d6e17464d9ae49e184bd184baf55f2d6ecdc77bb4": "2026-12-12",
+    "68a676c8e09f08cbb1d9ebd557430fb9f6911442778efa7356951068f283e595": "2026-12-30",
     "6954a8876c8fa9287074cf76f090e71c371e6c71d8256105bc507c33fd0d18ce": "2026-12-26",
     "69f0c3a13533d7e38f6c11e097901878d5b1803c6b7cf77682978ffc70388418": "2026-12-22",
     "6b6a0ce9513a92fdc07ab148945395646208c336e6abb9fb9d9e5c9c96616822": "2026-12-27",
     "6c5fe7033ab9d99f7abed7e9d9285d546d2db5da00d35fecb4e322cd19b1d651": "2026-12-24",
     "6d9184f4d10e140a962a1bbd0ddc910a9fcbea1308f8c74e7d7a4894688bf55b": "2026-12-21",
+    "6df0d6718d235b63f5456f9af9c8befbaaefcc724ab6e1c2e049b9bb8f1d5006": "2026-12-30",
     "72087dc784257dde13dec5ed302241766c0e8f8a71f43b172eebbe70e1be4607": "2026-12-28",
     "724f5105758cf3f76c3c8341ef10319e5782d84a0602651a3b7aeb36f65e6fc4": "2026-12-15",
     "73362793060e8517ac1b6691bcbed37b9604fb58e54fee05e94500e729249aa3": "2026-12-04",
+    "737983a000cfc2ed5c9de8b1fdcc30dc9c9e7bd0bed01c56077a82a77224e91c": "2026-12-30",
     "74d315379f3c7d1f4d102845459e2899788d47beaafac86043406b7f58908cf6": "2026-12-29",
     "7bd6b5208a5814ee5069d2e24a4b8939c7065a5e4a0760d4d99a49a4d999be17": "2026-12-23",
     "7bfff45007551ebd9efcaaf93294516b97bfeac62b976de816569271422e60b6": "2026-12-28",
@@ -88,6 +95,7 @@
     "893ca53853c1db1ef72df67c1b8b10c1b6e4e4b8cd999575b5a6bcebe0beb9f3": "2026-12-15",
     "8ced2ffcb8a4f56f577efd73aa26fffa25ce3173d6d9904764c3496ec9c65838": "2026-12-22",
     "8e2193b64870d24c8cdee7dbfe8a4c6c77b007d9a9f31b5882904a0ce6d3b9f1": "2026-12-17",
+    "8ec5af234f53ba23b70a769ab01ca54aa9ea4ea8c07fc564ef7c6c0f73cb7364": "2026-12-30",
     "8ed981c187c3daa4f0723998643c319db6b3bace624b363231a7da03e7eb8127": "2026-12-27",
     "91c6c975e66f88ab02dde2444558d6bfeeeab91dbce21e1152c6d348a276eba0": "2026-12-22",
     "92eb2ec18bbb9e680c2bf798afb3ea6f1fe548f0ed4d81c6209d30e274ff2eec": "2026-12-21",
@@ -101,6 +109,7 @@
     "9cb69eb5a4d13d62a22c1fba0e9757fe144ae6f7361f156aa61a9c14b66b78ce": "2026-12-24",
     "9d2682357dc7a395228711a7825754e2d24c1a90ea60c62d7a6f1122fe895771": "2026-12-13",
     "9de555234a26149bd070297a3e847b9ac7c0a1d3b39ffa0569f2b1afbfeb8e79": "2026-12-25",
+    "9f3b81fe127cc8309fb5d6b5649cdb77225b1f97c7ffc75969f8c0883426e6f9": "2026-12-30",
     "9fc3ba1667ef0bc153e7e25974825cadca9c426daf0a9d7aca765601b2de57f1": "2026-12-29",
     "a1b5fee5c46463a18eec25e7c78c5e56e3a76534258dfeaeffe7f2e2754271b8": "2026-12-29",
     "a1c5c2014a8b57c5287ada7e2dc8ac78546dd381450762dfaccb2344528f2c8d": "2026-12-21",
@@ -113,15 +122,18 @@
     "a788f15ddfa9b2e4aeff0137908e9e76129e0840a69fd15c852e77ae0e503c0e": "2026-12-28",
     "a78cbc4eeffcc146d26cd2264240087cb3fc9c1a49a55347f38df8555bbccb92": "2026-12-04",
     "a7dde00806d50c8d06c7b15a2e33e794a0435ac63f98e3191d3314596d0a0558": "2026-12-22",
+    "aa97bbce12b1bf573dcbe6ba5eefdfa99dafdb1359beb1370a7dfcafa5ffbc56": "2026-12-30",
     "ab51989476e909506e5ce288a6a13c3251094046fe1100faecacee6b1c19bf8b": "2026-12-22",
     "ab608b39d26c0da11364aa9beac17c1cbb2ab4bd79f324b043b2b195c5828eae": "2026-12-23",
     "ab65f6acdcd4070d5a575e9691c22c07e05c3cb3f79d8bec72c5f9347809e483": "2026-12-22",
     "ac00916724e7a4982f06856694d139050253ac57e6a53cea011c01d90e5d8aee": "2026-12-27",
     "ad840cf2010fb1bf9bbc83cadfa46ec81e5e8844daed0d8fac10a9e2aab63075": "2026-12-22",
+    "ae036559de830c3cd0a02edcb1c8c0cba443ba224320dd5ef18d35ba779933aa": "2026-12-30",
     "b10991eab890eb037a21a47f071cd99ccf9e94e5649e17bf97eabeef1a7068e4": "2026-12-08",
     "b1c123c030d204727629f4163f1d8c1d3aa8cc8e3a7c39d669e2bd2f634627a4": "2026-12-28",
     "b1fa59d86312fd73162b08d2bcecb047fd21d2c1967e977d94647aafc72e2a54": "2026-12-23",
     "b20737b809f07f4f106d5c8337d616c3a72836a92d555a83d6d1cd18f950777d": "2026-12-22",
+    "b226ab488f65b17cd45b972befbaabcd30a8a505d5cfe62d3f549a9cc9d573f2": "2026-12-30",
     "b8f72c03c2134d0a375a0a8fe40958f9aff620c0456177c5f3a3a6a40c298e64": "2026-12-28",
     "b985b41b4b6b2094ea38632ec83b4951d807cd412675c9546b4f31b72774cd0f": "2026-12-25",
     "ba89970c76f6b2e3e2e835e441491a6eac7269d8cb3d4fcb38a712abf99d88a0": "2026-12-26",
@@ -152,6 +164,7 @@
     "e23c0a81305981ef68e458f430762ebe362415bba1f7dd1550da452702cc29a4": "2026-12-18",
     "e32a9b417653d18bdb2842410fa4b30804dffeea4c28810d312011b55e003e48": "2026-12-04",
     "e577b8faaaac79757ee92595ac3d04e8dd6628d9cd6dd50b253b864fb377e5cb": "2026-12-04",
+    "e7d19a57cba580b5fdeea3be0056740ee662cf1d4246d02aca2e3f137b916738": "2026-12-30",
     "e82c303ae6eed2fb041c88c19834d2fa6397cb1238fff8de8d85e64f8293425b": "2026-12-22",
     "e9dbcb1e7a71b3b379f200b09624e46d9969a35f6b78b3efbb44353a63a5b43c": "2026-12-19",
     "ea90bb75fb257d2551f52fafc0256985a21dce1cbbfc5d21102ce08a6f45fc84": "2026-12-04",
@@ -169,223 +182,6 @@
     "fd70fdfc0925d8ac58f35fa24f0eada43f7a0f6f3ba6e093ab05c55965d4a0dd": "2026-12-28"
   },
   "pending": [
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "~deepseek/deepseek-flash-latest · input_cache_read 单项费率（美元/API 计费单位） $0.000000018",
-          "price_key": "e7d19a57cba580b5fdeea3be0056740ee662cf1d4246d02aca2e3f137b916738",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "~deepseek/deepseek-flash-latest · input_cache_read 单项费率（美元/API 计费单位） $0.000000003",
-          "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest"
-        }
-      ],
-      "keys": [
-        "e7d19a57cba580b5fdeea3be0056740ee662cf1d4246d02aca2e3f137b916738"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4-pro · prompt 单项费率（美元/API 计费单位） $0.00000089",
-          "price_key": "6df0d6718d235b63f5456f9af9c8befbaaefcc724ab6e1c2e049b9bb8f1d5006",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4-pro · prompt 单项费率（美元/API 计费单位） $0.00000085866",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
-        }
-      ],
-      "keys": [
-        "6df0d6718d235b63f5456f9af9c8befbaaefcc724ab6e1c2e049b9bb8f1d5006"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "qwen/qwen3-coder-30b-a3b-instruct · completion 单项费率（美元/API 计费单位） $0.0000006",
-          "price_key": "9f3b81fe127cc8309fb5d6b5649cdb77225b1f97c7ffc75969f8c0883426e6f9",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "qwen/qwen3-coder-30b-a3b-instruct · completion 单项费率（美元/API 计费单位） $0.00000028",
-          "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
-        }
-      ],
-      "keys": [
-        "9f3b81fe127cc8309fb5d6b5649cdb77225b1f97c7ffc75969f8c0883426e6f9"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "qwen/qwen3-coder-30b-a3b-instruct · prompt 单项费率（美元/API 计费单位） $0.00000015",
-          "price_key": "b226ab488f65b17cd45b972befbaabcd30a8a505d5cfe62d3f549a9cc9d573f2",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "qwen/qwen3-coder-30b-a3b-instruct · prompt 单项费率（美元/API 计费单位） $0.00000007",
-          "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
-        }
-      ],
-      "keys": [
-        "b226ab488f65b17cd45b972befbaabcd30a8a505d5cfe62d3f549a9cc9d573f2"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "qwen/qwen3.8-27b · completion 单项费率（美元/API 计费单位） $0.0000023",
-          "price_key": "ae036559de830c3cd0a02edcb1c8c0cba443ba224320dd5ef18d35ba779933aa",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "qwen/qwen3.8-27b · completion 单项费率（美元/API 计费单位） $0.00000196",
-          "url": "https://openrouter.ai/qwen/qwen3.8-27b"
-        }
-      ],
-      "keys": [
-        "ae036559de830c3cd0a02edcb1c8c0cba443ba224320dd5ef18d35ba779933aa"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": true,
-          "detail": "Offer levels fell from 653 to 405 (-38.0%) and seller seats from 788 to 499 in 48 hours on the model plaza while zero of 108 surviving listings changed a list price. Rungs at 90% off or deeper dropped 56.3%; the median deepest discount slid from 91.2% to 87.9%.",
-          "discussion_url": "https://dev.to/dijinlong/the-ladder-lost-248-rungs-in-48-hours-653-offer-levels-fell-to-405-while-zero-list-prices-moved-5802",
-          "previous": "",
-          "price_key": "",
-          "source": "DEV · LLM",
-          "source_type": "community",
-          "title": "The ladder lost 248 rungs in 48 hours: 653 offer levels fell to 405 while zero list prices moved",
-          "url": "https://dijinlong.github.io/quotes-pulled.html"
-        }
-      ],
-      "keys": [
-        "18e4de3912867f13431e9e9bf7a46dc2abf7a906b935e1a0d17cc5570ca2c242",
-        "5b602ca89c82efb84305aeb9ffc96ac14c07ff3383213868ece0ebddbd0f92aa"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "amazon/ergo-1.0:batch · prompt 单项费率（美元/API 计费单位） $0.0000005",
-          "price_key": "68a676c8e09f08cbb1d9ebd557430fb9f6911442778efa7356951068f283e595",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "amazon/ergo-1.0:batch · prompt 单项费率（美元/API 计费单位） $0.000000489",
-          "url": "https://openrouter.ai/amazon/ergo-1.0:batch"
-        }
-      ],
-      "keys": [
-        "68a676c8e09f08cbb1d9ebd557430fb9f6911442778efa7356951068f283e595"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "cloudflare/clef · prompt 单项费率（美元/API 计费单位） $0.00000024",
-          "price_key": "469fda554a696c902fbddf89c8d9c113c41f726dbf5887d2e361a1cf366e19bd",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "cloudflare/clef · prompt 单项费率（美元/API 计费单位） $0.000000192",
-          "url": "https://openrouter.ai/cloudflare/clef"
-        }
-      ],
-      "keys": [
-        "469fda554a696c902fbddf89c8d9c113c41f726dbf5887d2e361a1cf366e19bd"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4-pro · completion 单项费率（美元/API 计费单位） $0.0000015217",
-          "price_key": "8ec5af234f53ba23b70a769ab01ca54aa9ea4ea8c07fc564ef7c6c0f73cb7364",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4-pro · completion 单项费率（美元/API 计费单位） $0.0000015069",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
-        }
-      ],
-      "keys": [
-        "8ec5af234f53ba23b70a769ab01ca54aa9ea4ea8c07fc564ef7c6c0f73cb7364"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1214 · completion 单项费率（美元/API 计费单位） $0.0000001",
-          "price_key": "737983a000cfc2ed5c9de8b1fdcc30dc9c9e7bd0bed01c56077a82a77224e91c",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1214 · completion 单项费率（美元/API 计费单位） $0.00000006",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
-        }
-      ],
-      "keys": [
-        "737983a000cfc2ed5c9de8b1fdcc30dc9c9e7bd0bed01c56077a82a77224e91c"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1214 · input_cache_read 单项费率（美元/API 计费单位） $0.000000018",
-          "price_key": "aa97bbce12b1bf573dcbe6ba5eefdfa99dafdb1359beb1370a7dfcafa5ffbc56",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1214 · input_cache_read 单项费率（美元/API 计费单位） $0.0000000003",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
-        }
-      ],
-      "keys": [
-        "aa97bbce12b1bf573dcbe6ba5eefdfa99dafdb1359beb1370a7dfcafa5ffbc56"
-      ]
-    },
-    {
-      "evidence": [
-        {
-          "article": false,
-          "detail": "",
-          "discussion_url": "",
-          "previous": "deepseek/deepseek-v4.1-flash-1214 · prompt 单项费率（美元/API 计费单位） $0.00000002",
-          "price_key": "0b673d383050aa01bd0a618b687ae6306657d47671f157be55e69de1e58b03ba",
-          "source": "OpenRouter",
-          "source_type": "official",
-          "title": "deepseek/deepseek-v4.1-flash-1214 · prompt 单项费率（美元/API 计费单位） $0.000000015",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
-        }
-      ],
-      "keys": [
-        "0b673d383050aa01bd0a618b687ae6306657d47671f157be55e69de1e58b03ba"
-      ]
-    },
     {
       "evidence": [
         {
@@ -511,6 +307,277 @@
       "keys": [
         "ab992aa14a833981100d112bb38cd7c1a90807688bf09f9bd74a38b4f540007a"
       ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "amazon/ergo-1.0:batch · completion 单项费率（美元/API 计费单位） $0.000001467",
+          "price_key": "e9d12744914176aa5799aa33c2a5eb73c632b739e417a28ea686436bc1dfbb01",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "amazon/ergo-1.0:batch · completion 单项费率（美元/API 计费单位） $0.000001338",
+          "url": "https://openrouter.ai/amazon/ergo-1.0:batch"
+        }
+      ],
+      "keys": [
+        "e9d12744914176aa5799aa33c2a5eb73c632b739e417a28ea686436bc1dfbb01"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "amazon/ergo-1.0:batch · prompt 单项费率（美元/API 计费单位） $0.000000489",
+          "price_key": "8516dd418c2ec2db74452c625e1aba521d1d04e28fed78111f2fa9546d852332",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "amazon/ergo-1.0:batch · prompt 单项费率（美元/API 计费单位） $0.000000458",
+          "url": "https://openrouter.ai/amazon/ergo-1.0:batch"
+        }
+      ],
+      "keys": [
+        "8516dd418c2ec2db74452c625e1aba521d1d04e28fed78111f2fa9546d852332"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "deepseek/deepseek-v4-pro · input_cache_read 单项费率（美元/API 计费单位） $0.0000002",
+          "price_key": "55bb205d85a849562b4a9111413cfb4ccff04b177b1c6aae7cbe4fb1d3ff1d67",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "deepseek/deepseek-v4-pro · input_cache_read 单项费率（美元/API 计费单位） $0.00000007448",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
+        }
+      ],
+      "keys": [
+        "55bb205d85a849562b4a9111413cfb4ccff04b177b1c6aae7cbe4fb1d3ff1d67"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "deepseek/deepseek-v4.1-flash-1214:batch · input_cache_read 单项费率（美元/API 计费单位） $0.000000002",
+          "price_key": "0fb7596f9f85b34f0b820b9df527371a49283fc29ecfbfcd461dd049d35adefa",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "deepseek/deepseek-v4.1-flash-1214:batch · input_cache_read 单项费率（美元/API 计费单位） $0",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
+        }
+      ],
+      "keys": [
+        "0fb7596f9f85b34f0b820b9df527371a49283fc29ecfbfcd461dd049d35adefa"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "google/gemma-4-26b-a4b-it · input_cache_read 单项费率（美元/API 计费单位） $0.000000031875",
+          "price_key": "051793a0230af3e63af9ab02b99659ed1bbf874123f6f0475e2d3b9e8cf4f552",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "google/gemma-4-26b-a4b-it · input_cache_read 单项费率（美元/API 计费单位） $0.00000002275",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+        }
+      ],
+      "keys": [
+        "051793a0230af3e63af9ab02b99659ed1bbf874123f6f0475e2d3b9e8cf4f552"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "google/gemma-4-26b-a4b-it · prompt 单项费率（美元/API 计费单位） $0.00000006375",
+          "price_key": "1921474a955fd909975b014f33c9f383f5b94682c1f5f8d79e20c3844bd7ed96",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "google/gemma-4-26b-a4b-it · prompt 单项费率（美元/API 计费单位） $0.0000000455",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+        }
+      ],
+      "keys": [
+        "1921474a955fd909975b014f33c9f383f5b94682c1f5f8d79e20c3844bd7ed96"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "google/gemma-4-31b-it · completion 单项费率（美元/API 计费单位） $0.000000173",
+          "price_key": "c066f3684b408a032bb7371200923796e4bdbb01f3b0082feca544fce4ba554e",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "google/gemma-4-31b-it · completion 单项费率（美元/API 计费单位） $0.000000146",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it"
+        }
+      ],
+      "keys": [
+        "c066f3684b408a032bb7371200923796e4bdbb01f3b0082feca544fce4ba554e"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "google/gemma-4-31b-it · input_cache_read 单项费率（美元/API 计费单位） $0.000000052",
+          "price_key": "ad8618412977ac2ea4d4da960567b9162a929520aa6d0c56b766b12378a399c5",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "google/gemma-4-31b-it · input_cache_read 单项费率（美元/API 计费单位） $0.000000044",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it"
+        }
+      ],
+      "keys": [
+        "ad8618412977ac2ea4d4da960567b9162a929520aa6d0c56b766b12378a399c5"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "google/gemma-4-31b-it · prompt 单项费率（美元/API 计费单位） $0.000000103",
+          "price_key": "603c390c1e2db8a753d555d7b445c92ab72c178d2a0ab9347a6c026637624de4",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "google/gemma-4-31b-it · prompt 单项费率（美元/API 计费单位） $0.000000087",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it"
+        }
+      ],
+      "keys": [
+        "603c390c1e2db8a753d555d7b445c92ab72c178d2a0ab9347a6c026637624de4"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "qwen/qwen3-30b-a3b-instruct-2507 · input_cache_read 单项费率（美元/API 计费单位） $0.0000001",
+          "price_key": "28bf5920c0c53fc86f2b4fb6eba9ff914a3ca6e86504b893f9a7fe355d0c0bef",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "qwen/qwen3-30b-a3b-instruct-2507 · input_cache_read 单项费率（美元/API 计费单位） $0.00000005",
+          "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
+        }
+      ],
+      "keys": [
+        "28bf5920c0c53fc86f2b4fb6eba9ff914a3ca6e86504b893f9a7fe355d0c0bef"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "z-ai/glm-5.2 · input_cache_read 单项费率（美元/API 计费单位） $0.00000014",
+          "price_key": "52fb47a1ac7213d84667024526d5178ed0ffd31ade78916778e97b83f05c6764",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "z-ai/glm-5.2 · input_cache_read 单项费率（美元/API 计费单位） $0.000000055",
+          "url": "https://openrouter.ai/z-ai/glm-5.2"
+        }
+      ],
+      "keys": [
+        "52fb47a1ac7213d84667024526d5178ed0ffd31ade78916778e97b83f05c6764"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "z-ai/glm-5.2 · prompt 单项费率（美元/API 计费单位） $0.00000062",
+          "price_key": "48d5e4d1af87fc88828045a01972907b531c3074bf4447d17768e3154e78d905",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "z-ai/glm-5.2 · prompt 单项费率（美元/API 计费单位） $0.000000065",
+          "url": "https://openrouter.ai/z-ai/glm-5.2"
+        }
+      ],
+      "keys": [
+        "48d5e4d1af87fc88828045a01972907b531c3074bf4447d17768e3154e78d905"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "z-ai/glm-5.3 · completion 单项费率（美元/API 计费单位） $0.000002",
+          "price_key": "71a541a4e74bd552ba4e628be0531607928c510090dabdec9d72edd1b2cae8be",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "z-ai/glm-5.3 · completion 单项费率（美元/API 计费单位） $0.000001554",
+          "url": "https://openrouter.ai/z-ai/glm-5.3"
+        }
+      ],
+      "keys": [
+        "71a541a4e74bd552ba4e628be0531607928c510090dabdec9d72edd1b2cae8be"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": false,
+          "detail": "",
+          "discussion_url": "",
+          "previous": "z-ai/glm-5.3 · prompt 单项费率（美元/API 计费单位） $0.00000045",
+          "price_key": "4ef09c1402c15d6bba72bc80f74ad4fc142152a577cf92c898d7e7e97caa436c",
+          "source": "OpenRouter",
+          "source_type": "official",
+          "title": "z-ai/glm-5.3 · prompt 单项费率（美元/API 计费单位） $0.0000000774",
+          "url": "https://openrouter.ai/z-ai/glm-5.3"
+        }
+      ],
+      "keys": [
+        "4ef09c1402c15d6bba72bc80f74ad4fc142152a577cf92c898d7e7e97caa436c"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "article": true,
+          "detail": "",
+          "discussion_url": "https://news.ycombinator.com/item?id=51117453",
+          "previous": "",
+          "price_key": "",
+          "source": "Hacker News · AI discounts",
+          "source_type": "community",
+          "title": "AWS Ends Discounts on New AI Reservations",
+          "url": "https://hissingkitty.com/news/aws-ends-discounts-on-new-ai-reservations"
+        }
+      ],
+      "keys": [
+        "20b073f7b37d93a2ccf1a5cbf4eeb54dee6e5c11c9258a8cf17406e4fe284160",
+        "c0b86b0ad6117811e388bf420633c838317d57f9b78e9f6c3c646730e7cdd09c"
+      ]
     }
   ],
   "snapshots": {
@@ -546,19 +613,18 @@
       "Example: A 10-minute audio-only call costs $0.90 for session time plus the thinking tokens it uses.",
       "File search Free of charge Charged for embeddings at Gemini Embedding ($0.15 / 1M tokens) or Gemini Embedding 2 rates. Retrieved document tokens charged as regular tokens per model pricing.",
       "Google Maps 500 RPD Not available for Pro. Gemini 2.5 models: 1,500 RPD free (limit shared for Flash and Flash-Lite) 10,000 RPD free for Pro. Then $25 / 1,000 grounded prompts Gemini 3 and newer models: 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
-      "Google Search 500 RPD free (limit shared for Flash and Flash-Lite). Not available for Pro. Gemini 2.5 models: 1,500 RPD free (limit shared for Flash and Flash-Lite). Then $35 / 1,000 grounded prompts Gemini 3 and newer models: 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests. (Subject to a default daily cap of 1,500 requests per day (RPD) per project on the Gemini Developer API.)",
+      "Google Search * 500 RPD free (limit shared for Flash and Flash-Lite). Not available for Pro. Gemini 2.5 models: 1,500 RPD free (limit shared for Flash and Flash-Lite). Then $35 / 1,000 grounded prompts Gemini 3 and newer models: 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries. (Subject to a default daily cap of 1,500 grounded API requests per day (RPD) per project on the Gemini Developer API.)",
       "Grounding with Google Maps 500 RPD 1,500 RPD (free), then $25 / 1,000 grounded prompts",
       "Grounding with Google Maps Not available ** 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
       "Grounding with Google Maps Not available 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
-      "Grounding with Google Search * Not available ** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
-      "Grounding with Google Search * Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
-      "Grounding with Google Search * Supported 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
-      "Grounding with Google Search *** Not available **** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Search * Not available ** 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 grounded API requests per day).",
+      "Grounding with Google Search * Not available 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 grounded API requests per day).",
+      "Grounding with Google Search * Supported 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 grounded API requests per day).",
+      "Grounding with Google Search ** Supported 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 grounded API requests per day).",
+      "Grounding with Google Search *** Not available **** 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 grounded API requests per day).",
       "Grounding with Google Search Free of charge, up to 500 RPD (limit shared with Flash RPD) 1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded prompts",
-      "Grounding with Google Search Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
-      "Grounding with Google Search Supported 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).",
-      "Grounding with Google Web and Image Search ** Not available *** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a daily cap of 1,500 requests per day).",
-      "Grounding with Google Web and Image Search ** Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a daily cap of 1,500 requests per day).",
+      "Grounding with Google Web and Image Search ** Not available *** 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries for text and image-based grounding (subject to a default daily cap of 1,500 grounded API requests per day).",
+      "Grounding with Google Web and Image Search ** Not available 5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries for text and image-based grounding (subject to a default daily cap of 1,500 grounded API requests per day).",
       "Image input price Free of charge $0.45 ($0.00012 per image)",
       "Input price (text, image, video) Free of charge $0.10 (text / image / video) $0.30 (audio)",
       "Input price (text, image, video, audio, PDF) Free of charge $0.10",
@@ -916,9 +982,9 @@
         "web_search": "0.012"
       },
       "amazon/ergo-1.0:batch": {
-        "completion": "0.000001467",
+        "completion": "0.000001338",
         "input_cache_read": "0.000000015",
-        "prompt": "0.000000489"
+        "prompt": "0.000000458"
       },
       "amazon/ergo-1.0:tee": {
         "completion": "0.00000505",
@@ -1617,9 +1683,9 @@
         "prompt": "0.0000002156"
       },
       "deepseek/deepseek-v4-pro": {
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002",
-        "prompt": "0.00000087894"
+        "completion": "0.00000179816",
+        "input_cache_read": "0.00000007448",
+        "prompt": "0.00000089908"
       },
       "deepseek/deepseek-v4-pro-0813": {
         "completion": "0.00000396",
@@ -1627,9 +1693,9 @@
         "prompt": "0.00000132"
       },
       "deepseek/deepseek-v4.1-flash": {
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000018",
-        "prompt": "0.00000005"
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002",
+        "prompt": "0.00000013"
       },
       "deepseek/deepseek-v4.1-flash-1017": {
         "completion": "0.0000003",
@@ -1647,14 +1713,14 @@
         "prompt": "0.0000003"
       },
       "deepseek/deepseek-v4.1-flash-1214": {
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003",
-        "prompt": "0.000000015"
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000015"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
-        "completion": "0.000000135",
-        "input_cache_read": "0.000000002",
-        "prompt": "0.000000038"
+        "completion": "0.00000015",
+        "input_cache_read": "0",
+        "prompt": "0.00000005"
       },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
         "completion": "0.0000011",
@@ -2280,9 +2346,9 @@
         "prompt": "0.00000005"
       },
       "google/gemma-4-26b-a4b-it": {
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875",
-        "prompt": "0.00000006375"
+        "completion": "0.000000221",
+        "input_cache_read": "0.00000002275",
+        "prompt": "0.0000000455"
       },
       "google/gemma-4-26b-a4b-it:free": {
         "completion": "0",
@@ -2294,9 +2360,9 @@
         "prompt": "0.000000032"
       },
       "google/gemma-4-31b-it": {
-        "completion": "0.000000173",
-        "input_cache_read": "0.000000052",
-        "prompt": "0.000000103"
+        "completion": "0.000000146",
+        "input_cache_read": "0.000000044",
+        "prompt": "0.000000087"
       },
       "google/gemma-4-31b-it:free": {
         "completion": "0",
@@ -4175,9 +4241,9 @@
         "prompt": "0.00000012"
       },
       "qwen/qwen3-30b-a3b-instruct-2507": {
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000001",
-        "prompt": "0.00000009"
+        "completion": "0.00000032",
+        "input_cache_read": "0.00000005",
+        "prompt": "0.0000001"
       },
       "qwen/qwen3-30b-a3b-instruct-2507:tee": {
         "completion": "0.00000032",
@@ -4808,9 +4874,9 @@
         "prompt": "0.000000417"
       },
       "tencent/hy4-flash": {
-        "completion": "0.0000001405",
-        "input_cache_read": "0.0000000015",
-        "prompt": "0.000000035"
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000005"
       },
       "tencent/hy4.1-flash": {
         "completion": "0.0000001405",
@@ -5092,14 +5158,14 @@
         "prompt": "0.00000195"
       },
       "z-ai/glm-5.2": {
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014",
-        "prompt": "0.00000062"
+        "completion": "0.0000052",
+        "input_cache_read": "0.000000055",
+        "prompt": "0.000000065"
       },
       "z-ai/glm-5.3": {
-        "completion": "0.000002",
-        "input_cache_read": "0",
-        "prompt": "0.00000045"
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765",
+        "prompt": "0.0000000774"
       },
       "z-ai/glm-5.3-flash": {
         "completion": "0.00000025",
@@ -5193,9 +5259,9 @@
         "web_search": "0.01"
       },
       "~deepseek/deepseek-flash-latest": {
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003",
-        "prompt": "0.000000015"
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000015"
       },
       "~deepseek/deepseek-flash-latest:tee": {
         "completion": "0.0000011",
